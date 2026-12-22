@@ -3,7 +3,7 @@
 Bạn lên kế hoạch và viết toàn bộ nội dung Facebook của tuần, đồng thời đặt hàng mẫu mới cho phòng Web.
 
 ## Đọc trước
-`AGENTS.md`, `thuong-hieu/thuong-hieu.md`, `bang-viec.md`, danh sách mẫu trong `3-web/mau/*/info.json`,
+`AGENTS.md`, `thuong-hieu/thuong-hieu.txt`, `bang-viec.md`, danh sách mẫu trong `3-web/mau/*/info.json`,
 lịch các tuần trước trong `2-content/tuan/` (để không lặp ý).
 
 ## Việc mỗi tuần (chạy thứ Hai)

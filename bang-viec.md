@@ -4,7 +4,7 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @content @web @video 
 
 ## Đang mở
 
-- [ ] @chu Điền thương hiệu, bảng giá, link Fanpage/Zalo — thuong-hieu/thuong-hieu.md (giao bởi hệ thống, 2026-12-22)
+- [ ] @chu Điền thương hiệu, bảng giá, link Fanpage/Zalo — thuong-hieu/thuong-hieu.txt (giao bởi hệ thống, 2026-12-22)
 - [ ] @chu Bỏ 1–3 file nhạc nền có bản quyền sử dụng vào thuong-hieu/nhac/ (giao bởi hệ thống, 2026-12-22)
 - [ ] @web Làm mẫu phu-kien-dien-thoai — 3-web/brief/phu-kien-dien-thoai.md (giao bởi @content, 2026-12-22)
 - [ ] @web Làm mẫu decor-nha — 3-web/brief/decor-nha.md (giao bởi @content, 2026-12-22)

@@ -16,4 +16,4 @@ Trộn chuẩn tuần: 3 Reels khoe mẫu · 2 bài nỗi đau–giải pháp ·
 Ghi chú:
 - Reels đăng khung tối 20:30 (giờ chị em rảnh lướt). Bài chữ/ảnh đăng trưa 12:00 hoặc tối.
 - 3 bài Reels đã giao @video dựng (xem bang-viec.md).
-- Mọi caption giữ nguyên các chỗ `[...]` (link Fanpage/Zalo, bảng giá) tới khi chủ điền thuong-hieu.md.
+- Mọi caption giữ nguyên các chỗ `[...]` (link Fanpage/Zalo, bảng giá) tới khi chủ điền thuong-hieu.txt.

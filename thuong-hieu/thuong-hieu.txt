@@ -1,0 +1,40 @@
+=====================================================================
+  THÔNG TIN THƯƠNG HIỆU — CHỦ ĐIỀN
+  Cách điền: gõ thông tin vào SAU dấu hai chấm (:) rồi bấm Ctrl + S để lưu.
+  Dòng nào chưa biết thì cứ để trống — nhân viên AI sẽ để chỗ đó là [...], không tự bịa.
+=====================================================================
+
+----- THÔNG TIN CHUNG -----
+Tên Fanpage / thương hiệu:
+Link Fanpage:
+Số Zalo:
+Link trang danh mục mẫu (nếu có):
+Màu chủ đạo (vd: xanh lá, hoặc mã #16a34a):
+
+----- BẢNG GIÁ (nhân viên AI chỉ được dùng đúng giá ở đây) -----
+Gói 1 - Tên gói: Cơ bản
+Gói 1 - Giá: 200.000đ
+Gói 1 - Gồm những gì: Chọn 1 mẫu có sẵn, thay chữ, ảnh, giá, SĐT/Zalo
+
+Gói 2 - Tên gói:
+Gói 2 - Giá:
+Gói 2 - Gồm những gì:
+
+Gói 3 - Tên gói:
+Gói 3 - Giá:
+Gói 3 - Gồm những gì:
+
+Thời gian giao landing (vd: 24 giờ):
+Số lần sửa miễn phí:
+Có làm tên miền / hosting không, giá bao nhiêu:
+
+----- KHÁCH HÀNG MỤC TIÊU (đã điền sẵn, sửa nếu muốn) -----
+Khách là ai: Người bán hàng online nhỏ lẻ trên Facebook, TikTok Shop, Zalo; mẹ bỉm bán thêm; đại lý, cộng tác viên.
+Nỗi đau của khách: Chạy ads về inbox bị trôi tin nhắn; khách hỏi giá rồi im; thuê làm web quá đắt; không biết code; muốn có trang để gửi link cho khách tin tưởng hơn.
+
+----- PHẢN HỒI KHÁCH THẬT -----
+(Dán phản hồi thật của khách vào dưới đây, mỗi phản hồi 1 dòng. Chỉ những gì ở đây mới được dùng trong bài đăng.)
+
+
+----- NHẠC NỀN -----
+Bỏ file nhạc (.mp3) có quyền sử dụng vào thư mục "nhac" nằm cùng chỗ với file này.
