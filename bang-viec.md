@@ -10,7 +10,7 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @web Thay ảnh Unsplash của mẫu gia-dung-bep bằng ảnh tự tạo — 3-web/mau/gia-dung-bep/ (giao bởi @chu, 2026-12-22)
 - [x] @web Thay ảnh Unsplash của mẫu dac-san-que bằng ảnh tự tạo — 3-web/mau/dac-san-que/ (giao bởi @chu, 2026-12-22) → 3-web/mau/dac-san-que/anh/
 - [ ] @web Thay ảnh Unsplash của mẫu me-be-mam bằng ảnh tự tạo — 3-web/mau/me-be-mam/ (giao bởi @chu, 2026-12-22)
-- [ ] @web Thay ảnh Unsplash của mẫu nuoc-hoa-noir bằng ảnh tự tạo — 3-web/mau/nuoc-hoa-noir/ (giao bởi @chu, 2026-12-22)
+- [x] @web Thay ảnh Unsplash của mẫu nuoc-hoa-noir bằng ảnh tự tạo — 3-web/mau/nuoc-hoa-noir/ (giao bởi @chu, 2026-12-22) → 3-web/mau/nuoc-hoa-noir/anh/
 - [ ] @web Thay ảnh Unsplash của mẫu halloween-hoa-trang bằng ảnh tự tạo — 3-web/mau/halloween-hoa-trang/ (giao bởi @chu, 2026-12-22)
 - [x] @web GẤP Làm mẫu noel-qua-tang — 3-web/brief/noel-qua-tang.md (giao bởi @chu, 2026-12-22) → 3-web/mau/noel-qua-tang/
 - [x] @web Làm LẠI mẫu halloween-hoa-trang từ đầu (bản trước là mẫu Noel đổi màu, info.json lỗi mã hoá) — 3-web/brief/halloween-hoa-trang.md (giao bởi @chu, 2026-12-22) → 3-web/mau/halloween-hoa-trang/
