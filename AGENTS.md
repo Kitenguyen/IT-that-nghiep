@@ -59,6 +59,13 @@ Xưng "mình" – gọi "bạn"/"các chị em" tuỳ bài. Viết tiếng Việ
 5. Không chèn chữ/nhãn kiểu "video tạo bởi AI" vào sản phẩm.
 6. Không sửa `thuong-hieu/`, `tools/`, `AGENTS.md`, việc của phòng khác.
 
+## Quy tắc kỹ thuật
+
+- Mọi file ghi bằng **UTF-8** (tiếng Việt có dấu). Trên Windows không dùng `Set-Content`/`Out-File`/`>` của PowerShell để ghi file chữ —
+  dùng công cụ sửa file của agent hoặc Node (`fs.writeFileSync(path, text, 'utf8')`). Ghi xong đọc lại để chắc không có `?` thay chữ có dấu.
+- Mẫu mới phải viết riêng theo brief, không sao chép mẫu khác rồi đổi màu.
+- **Chưa đạt thì không đánh dấu `[x]`.** Tự thấy lỗi mà hết thời gian: để `[ ]`, ghi thêm `(dở: <lỗi còn lại>)`.
+
 ## Kết thúc mỗi lượt làm việc
 
 1. Cập nhật `bang-viec.md`.
