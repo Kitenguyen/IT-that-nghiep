@@ -4,8 +4,9 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 
 ## Đang mở
 
-- [ ] @chu Điền thương hiệu, bảng giá, link Fanpage/Zalo — thuong-hieu/thuong-hieu.txt (giao bởi hệ thống, 2026-12-22)
-- [ ] @chu Bỏ 1–3 file nhạc nền có bản quyền sử dụng vào thuong-hieu/nhac/ (giao bởi hệ thống, 2026-12-22)
+- [ ] @web GẤP Làm mẫu noel-qua-tang — 3-web/brief/noel-qua-tang.md (giao bởi @chu, 2026-12-22)
+- [ ] @web Làm mẫu halloween-hoa-trang — 3-web/brief/halloween-hoa-trang.md (giao bởi @chu, 2026-12-22)
+- [ ] @content GẤP Viết bài chiến dịch Noel 23–26/12 — 2-content/chien-dich/noel-2026/brief.md (giao bởi @chu, 2026-12-22)
 - [ ] @web Làm mẫu phu-kien-dien-thoai — 3-web/brief/phu-kien-dien-thoai.md (giao bởi @content, 2026-12-22)
 - [ ] @web Làm mẫu decor-nha — 3-web/brief/decor-nha.md (giao bởi @content, 2026-12-22)
 - [ ] @video Dựng Reels my-pham-glow — 2-content/tuan/2026-W52/t2-reels-serum.md (giao bởi @content, 2026-12-22)
@@ -15,4 +16,6 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 
 ## Lưu trữ
 
+- [x] @chu Điền thương hiệu, bảng giá, link Fanpage/Zalo → thuong-hieu/thuong-hieu.txt (2026-12-22)
+- [x] @chu Nhạc nền: dùng ACE Music trên máy (D:\tool\ACE-Music-Songs) → thuong-hieu/nhac/ (2026-12-22)
 - [x] @web Làm 6 mẫu đầu tiên (my-pham-glow, thoi-trang-linen, gia-dung-bep, dac-san-que, me-be-mam, nuoc-hoa-noir) → 3-web/mau/ (2026-12-22)
