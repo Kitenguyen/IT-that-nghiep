@@ -7,13 +7,19 @@ Trộn chuẩn tuần: 3 Reels khoe mẫu · 2 bài nỗi đau–giải pháp ·
 |---|---|---|---|---|---|
 | T2 21/12 | 20:30 | Reels | my-pham-glow | Thu hút | t2-reels-serum.md |
 | T3 22/12 | 12:00 | Ảnh + chữ | gia-dung-bep | Tin tưởng (nỗi đau–giải pháp) | t3-noidau-troi-inbox.md |
-| T4 23/12 | 20:30 | Reels | thoi-trang-linen | Thu hút | t4-reels-linen.md |
-| T5 24/12 | 12:00 | Ảnh + chữ | dac-san-que | Chốt (so sánh giá) | t5-sosanh-gia.md |
-| T6 25/12 | 20:30 | Reels | nuoc-hoa-noir | Thu hút | t6-reels-nuoc-hoa.md |
-| T7 26/12 | 19:30 | Ảnh + chữ | me-be-mam | Tin tưởng (nỗi đau–giải pháp) | t7-noidau-hoi-gia-im.md |
+| T4 23/12 | 20:30 | Reels (CHIẾN DỊCH NOEL) | noel-qua-tang | Thu hút | chien-dich/noel-2026/t4-reels-noel-banh-khuc-cay.md |
+| T5 24/12 | 11:30 | Ảnh + chữ (CHIẾN DỊCH NOEL) | noel-qua-tang | Tin tưởng + 3 gói | chien-dich/noel-2026/t5-ong-it-don-noel.md |
+| T6 25/12 | 20:30 | Reels (CHIẾN DỊCH NOEL) | noel-qua-tang | Thu hút (Noel → Tết) | chien-dich/noel-2026/t6-reels-noel-toi-tet.md |
+| T7 26/12 | 19:30 | Bài chữ (CHIẾN DỊCH NOEL) | noel-qua-tang | Tin tưởng (nhìn lại Noel) | chien-dich/noel-2026/t7-nhin-lai-noel.md |
 | CN 27/12 | 20:00 | Bài chữ dài | (nhiều mẫu) | Tin tưởng (hậu trường) | cn-hau-truong.md |
 
 Ghi chú:
-- Reels đăng khung tối 20:30 (giờ chị em rảnh lướt). Bài chữ/ảnh đăng trưa 12:00 hoặc tối.
-- 3 bài Reels đã giao @video dựng (xem bang-viec.md).
-- Mọi caption giữ nguyên các chỗ `[...]` (link Fanpage/Zalo, bảng giá) tới khi chủ điền thuong-hieu.txt.
+- Reels đăng khung tối 20:30 (giờ chị em rảnh lướt). Bài chữ/ảnh đăng trưa 11:30–12:00 hoặc tối.
+- **Chiến dịch Noel 23–26/12** (giao bởi @chu): 4 bài ngày 23–26/12 đã thay bằng bài chiến dịch, file trong `2-content/chien-dich/noel-2026/`. Chờ @chu duyệt chiến dịch (xem bang-viec.md).
+- **Bài thường bị dời sang tuần sau (2026-W53)** để nhường chỗ cho chiến dịch Noel:
+  - `t4-reels-linen.md` (thoi-trang-linen, Reels, Thu hút) → dời sang W53.
+  - `t5-sosanh-gia.md` (dac-san-que, so sánh giá, Chốt) → dời sang W53.
+  - `t6-reels-nuoc-hoa.md` (nuoc-hoa-noir, Reels, Thu hút) → dời sang W53.
+  - `t7-noidau-hoi-gia-im.md` (me-be-mam, nỗi đau–giải pháp, Tin tưởng) → dời sang W53.
+- 2 Reels chiến dịch Noel (23/12 và 25/12) đã giao @video dựng GẤP (xem bang-viec.md). 3 Reels thường trước đó (linen, nuoc-hoa) dời theo bài sang W53.
+- Mọi caption giữ nguyên các chỗ `[...]` (link Fanpage, link trang danh mục mẫu) tới khi chủ điền thuong-hieu.txt. Zalo 0369626933 và bảng giá đã có trong thuong-hieu.txt.
