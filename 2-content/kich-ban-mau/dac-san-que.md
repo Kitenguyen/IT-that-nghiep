@@ -3,7 +3,7 @@ Hook (0–3s, chữ to trên màn hình): Landing shop đặc sản, từ 200 c�
 Lời thoại / chữ chạy theo đoạn cuộn: Đây là mẫu landing hộp quà Mộc Quê với màu giấy kem, xanh rêu và họa tiết thổ cẩm. Khách xem được thành phần, hành trình từ bản làng đến bàn ăn, ba mức quà biếu và form đặt hàng trên cùng một trang. Một mẫu trình bày chỉn chu giúp shop giới thiệu sản phẩm rõ ràng hơn. Chi phí làm landing bắt đầu từ 200 cá, tùy phần nội dung và yêu cầu.
 CTA cuối: Chủ shop đặc sản cần mẫu riêng? Nhắn mình xem thử nhé.
 Caption: Demo landing cho shop bán đặc sản và quà biếu online.
-Hashtag: #landingpage #dacsanvungmien #banhangonline #quabieu #shoponline #thietkewebsite
+Hashtag: #landingpage #dacsanvungmien #banhangonline #quabieu #shoponline #thietkelandingsite
 
 ## Kịch bản 2 — Nỗi đau thông tin rời rạc
 Hook (0–3s, chữ to trên màn hình): Khách hỏi thành phần, nguồn gốc, giá… ở đâu?
@@ -17,4 +17,4 @@ Hook (0–3s, chữ to trên màn hình): Shop đặc sản có thể trưng bà
 Lời thoại / chữ chạy theo đoạn cuộn: Hộp Mộc Quê kết hợp thịt trâu gác bếp, mắc khén và chè shan tuyết trong ba lựa chọn quà. Mẫu landing có timeline hành trình từ bản làng đến bàn ăn, phần chứng nhận minh họa được ghi rõ là mẫu, cùng đánh giá giả lập để shop thay bằng phản hồi thật. Tông màu ấm áp, bố cục gọn và nút đặt hàng rõ ràng khi cuộn.
 CTA cuối: Muốn xem bản demo cho ngành hàng của bạn? Nhắn mình nhé, từ 200 cá.
 Caption: Mẫu landing quà đặc sản Tây Bắc — nội dung thay theo sản phẩm shop.
-Hashtag: #landingpage #quabieu #dacsantaybac #shopdacsan #banhangonline #thietkeweb
+Hashtag: #landingpage #quabieu #dacsantaybac #shopdacsan #banhangonline #thietkelanding

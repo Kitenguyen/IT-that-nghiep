@@ -46,6 +46,16 @@ Với mỗi việc `@video` chưa xong:
    - `HUONG-DAN.txt`: giờ đăng gợi ý, đăng dạng Reels, nhắc chủ kiểm tra trước khi đăng.
 6. Đánh dấu xong việc `@video`, ghi `→ 6-cho-dang/<thư mục>/`. Thêm việc `- [ ] @chu Duyệt & đăng <thư mục>`. Commit.
 
+## TikTok kể chuyện (việc `@video Dựng TikTok ...`)
+1. `npm run tiktok -- 2-content/tiktok/<tuan>/<file>.json` — công cụ tự đọc giọng Hải Đăng từng cảnh, tự kéo dài cảnh cho vừa
+   lời, tự làm phụ đề, quay và ghép nhạc. Ra `5-video/xuat/tiktok/<id>.mp4` + `.jpg`.
+2. Đọc cảnh báo của công cụ (chữ "web"/"noel", thiếu câu tủ, thiếu phác thảo) — sửa kịch bản rồi chạy lại.
+3. Trích 1 khung hình giữa mỗi cảnh (dòng "Dòng thời gian" in ra mốc từng cảnh) và xem: chữ không tràn, phác thảo vẽ ra
+   đủ khối + ghi chú, tin nhắn đọc được, phụ đề đúng dấu.
+4. Đóng gói `6-cho-dang/<ngay>-tiktok-<ten-ngan>/`: `video.mp4`, `bia.jpg`, `caption.txt` (chép từ file `.caption.txt`),
+   `HUONG-DAN.txt` (đăng lên TikTok, giờ gợi ý, có thể chọn nhạc thịnh hành của TikTok ở mức nhỏ). Không có CTA.
+5. Đánh dấu xong + thêm việc `@chu Duyệt & đăng TikTok ...`.
+
 ## Tiêu chuẩn
 - Video dọc 1080x1920, 25–40 giây, hook hiện ngay giây đầu.
 - Nhạc nền nằm trong `thuong-hieu/nhac/` (tạo bằng ACE Music trên máy của chủ). Nếu thư mục trống: vẫn xuất video,

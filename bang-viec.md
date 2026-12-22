@@ -27,6 +27,11 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @video Dựng Reels nuoc-hoa-noir — 2-content/tuan/2026-W52/t6-reels-nuoc-hoa.md (giao bởi @content, 2026-12-22)
 - [ ] @chu Duyệt lịch đăng tuần 2026-W52 — 2-content/tuan/2026-W52/lich-dang.md (giao bởi @content, 2026-12-22)
 
+- [x] @video Dựng TikTok 01-khoi-bep, 02-tuyet-am, 03-ngui-qua-dien-thoai — 2-content/tiktok/2026-W52/ (giao bởi @chu, 2026-12-23) → 6-cho-dang/*-tiktok-*
+- [ ] @chu Duyệt & đăng TikTok 24/12 tuyet-am — 6-cho-dang/2026-12-24-tiktok-tuyet-am/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 26/12 khoi-bep — 6-cho-dang/2026-12-26-tiktok-khoi-bep/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 28/12 ngui-qua-dien-thoai — 6-cho-dang/2026-12-28-tiktok-ngui-qua-dien-thoai/ (giao bởi @video, 2026-12-23)
+
 ## Lưu trữ
 
 - [x] @chu Điền thương hiệu, bảng giá, link Fanpage/Zalo → thuong-hieu/thuong-hieu.txt (2026-12-22)

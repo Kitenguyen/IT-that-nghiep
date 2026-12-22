@@ -17,9 +17,9 @@
 
 **CTA cuối:** "Thả 'serum' để mình gửi mẫu này về cho shop bạn nha."
 
-**Caption:** Landing skincare sang như web hãng mà giá bằng 1 đơn khách lẻ. Inbox 'serum' nhé 💛
+**Caption:** Landing skincare sang như landing hãng mà giá bằng 1 đơn khách lẻ. Inbox 'serum' nhé 💛
 
-**Hashtag:** #landingpage #banhangonline #myphamsach #skincarevietnam #tiktokshop #chushop #thietkeweb #banmypham
+**Hashtag:** #landingpage #banhangonline #myphamsach #skincarevietnam #tiktokshop #chushop #thietkelanding #banmypham
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## Kịch bản 3 — Khoe mẫu theo ngành ("shop skincare phải có landing kiểu này")
 
-**Hook (0–3s, chữ to trên màn hình):** "Shop skincare mà web xấu là mất nửa khách rồi."
+**Hook (0–3s, chữ to trên màn hình):** "Shop skincare mà landing xấu là mất nửa khách rồi."
 
 **Lời thoại / chữ chạy theo đoạn cuộn:**
 - (dừng ở hero) "Tông kem ngà, vàng champagne, chữ có chân — nhìn là thấy "hàng xịn"."

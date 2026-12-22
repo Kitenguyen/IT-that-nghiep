@@ -1,7 +1,7 @@
 Dạng: Chữ     Mẫu: noel-qua-tang     Giờ đăng: T7 26/12 19:30
 
 ## Caption
-Mùa Noel vừa qua, mình ngồi lại ghi ra 3 điều cho mấy anh em bán hàng nhỏ, trước khi bước vào mùa Tết 🎄➡️🧧
+Mùa Giáng sinh vừa qua, mình ngồi lại ghi ra 3 điều cho mấy anh em bán hàng nhỏ, trước khi bước vào mùa Tết 🎄➡️🧧
 
 Mùa lễ nào cũng vậy: đơn về nhiều nhất, mà shop cũng rối nhất. Mình kể lại chuyện của mấy chị khách tuần này để bạn khỏi vấp lại trước Tết:
 
@@ -14,8 +14,8 @@ Khách mùa lễ không chờ. Họ hỏi giá mà mình trả lời chậm là 
 3) Soạn sẵn câu trả lời hay gặp.
 Giá bao nhiêu, ship mấy ngày, còn hàng không — ba câu này hỏi hoài. Ghim sẵn, hoặc để luôn trên trang, bạn đỡ gõ tay cả trăm lần.
 
-Mình là ông IT thất nghiệp, việc của mình chỉ là làm cái trang đẹp – rẻ – gửi link được, để bạn bán đỡ mệt. Noel xong rồi, giờ tới lượt chuẩn bị cho Tết.
-Muốn làm trang cho mùa Tết? Nhắn mình "TET" nha 👉 [link Fanpage]
+Mình là ông IT thất nghiệp, việc của mình chỉ là làm cái trang đẹp – rẻ – gửi link được, để bạn bán đỡ mệt. Giáng sinh xong rồi, giờ tới lượt chuẩn bị cho Tết.
+Muốn làm trang cho mùa Tết? Nhắn mình "TET" nha 👉 https://www.facebook.com/it.that.nghiep.2026
 (Câu chuyện minh hoạ)
 #landingpage #banhangonline #kinhnghiembanhang #hangtet #trangbanhang
 

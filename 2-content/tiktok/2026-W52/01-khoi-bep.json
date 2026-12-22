@@ -1,0 +1,37 @@
+{
+  "id": "tt-2026-W52-01-khoi-bep",
+  "mau": "dac-san-que",
+  "kieu": "so-tay",
+  "khach": { "ten": "Chị Thảo · đặc sản bản" },
+  "canh": [
+    { "loai": "hook", "chu": "Khách đòi landing|có mùi khói bếp", "phu": "(thật đấy, không đùa)",
+      "loi": "Có chị khách nhắn mình: em ơi, làm cho chị cái landing, khách lướt vào là ngửi thấy mùi khói bếp." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Em ơi, chị bán thịt trâu gác bếp ở trên bản" },
+        { "ai": "khach", "chu": "Bao năm chị ước có cái trang bán riêng mà không biết nhờ ai" },
+        { "ai": "khach", "chu": "Hỏi chỗ khác toàn báo mấy triệu" },
+        { "ai": "khach", "chu": "Chị muốn khách lướt vào là ngửi thấy mùi khói bếp nhà ngoại" },
+        { "ai": "minh", "chu": "Dạ… mùi khói ạ?" } ],
+      "loi": "Chị Thảo bán thịt trâu gác bếp trên bản. Bao năm chị ước có một trang bán riêng, mà không biết nhờ ai, hỏi đâu cũng mấy triệu. Giờ chị nhắn mình, kèm một yêu cầu: khách phải ngửi thấy mùi khói." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Làm sao cho landing|có mùi khói?", "y": [
+        { "chu": "Gửi kèm nắm khói qua tin nhắn", "bo": true },
+        { "chu": "Quay video bếp hai tiếng", "bo": true },
+        { "chu": "Xịt nước hoa lên màn hình", "bo": true },
+        { "chu": "Ảnh gác bếp thật gần + chữ kể chuyện → đọc là thèm", "chon": true } ],
+      "loi": "Gửi khói qua tin nhắn thì chịu. Quay video bếp hai tiếng, khách ngủ mất. Thôi, mùi thì không gửi được, nhưng cảm giác thì kể được. Ảnh gác bếp thật gần, chữ kể chuyện bản làng, đọc là thèm." },
+    { "loai": "phac-thao", "chu": "Phác thảo ra giấy trước", "khoi": [1, 3, 4, 7, 10], "ghi_chu": [
+        { "khoi": 1, "chu": "Mở ra là thấy gác bếp, khói lững lờ" },
+        { "khoi": 3, "chu": "Ảnh cận thớ thịt, nhìn là thèm" },
+        { "khoi": 4, "chu": "Kể chuyện từ bản làng tới bàn ăn" },
+        { "khoi": 7, "chu": "Ba hộp quà theo túi tiền" },
+        { "khoi": 10, "chu": "Đặt hàng 3 bước, mẹ chị cũng làm được" } ],
+      "loi": "Mình phác thảo ra giấy trước. Đầu trang phải là căn gác bếp, khói bay lững lờ. Ảnh chụp cận thớ thịt, nhìn là thấy thèm. Rồi kể chuyện từ bản làng tới bàn ăn. Ba hộp quà theo túi tiền. Cuối cùng là chỗ đặt hàng, ba bước thôi, mẹ chị cũng tự đặt được." },
+    { "loai": "dung", "chu": "Từ trang giấy lên landing thật", "loi": "Rồi mới bắt tay làm landing, từng khúc một." },
+    { "loai": "ket", "tin": [
+        { "ai": "khach", "chu": "Trời ơi nhìn ảnh mà chị chảy nước miếng" },
+        { "ai": "khach", "chu": "Bao năm giờ mới có trang của riêng mình" } ],
+      "chu": "Chưa ngửi được khói|nhưng thèm thì tới rồi",
+      "loi": "Gửi link cho chị Thảo. Chị bảo nhìn ảnh mà chảy nước miếng. Mùi khói thì chưa gửi được, nhưng cái thèm thì tới nơi rồi." }
+  ]
+}

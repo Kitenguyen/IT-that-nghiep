@@ -1,0 +1,37 @@
+{
+  "id": "tt-2026-W52-03-ngui-qua-dien-thoai",
+  "mau": "nuoc-hoa-noir",
+  "kieu": "bang-trang",
+  "khach": { "ten": "Chị Ngân · nước hoa chiết" },
+  "canh": [
+    { "loai": "hook", "chu": "Làm landing|chắc phải chục triệu?", "anh": "anh/hero-noir.jpg",
+      "loi": "Có người nghĩ làm landing phải tốn cả chục triệu. Chị Ngân là một người như vậy." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Em ơi landing là cái gì mà nghe sang dữ" },
+        { "ai": "khach", "chu": "Chị tưởng phải mấy chục triệu, hãng lớn mới làm" },
+        { "ai": "minh", "chu": "Dạ từ hai trăm cá thôi chị" },
+        { "ai": "khach", "chu": "Thật hả? Vậy chị muốn khách ngửi được mùi qua điện thoại" },
+        { "ai": "khach", "chu": "Vào trang phải sang như đi tiệm bên Pháp nha" },
+        { "ai": "minh", "chu": "Ngửi… qua điện thoại ạ?" } ],
+      "loi": "Chị bán nước hoa chiết, cứ tưởng landing là đồ xa xỉ. Biết chỉ hai trăm cá, chị chơi lớn luôn: khách phải ngửi được mùi qua điện thoại, và vào trang phải sang như tiệm bên Pháp." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Ngửi qua|điện thoại???", "y": [
+        { "chu": "Gửi kèm tờ giấy thơm", "bo": true },
+        { "chu": "Bảo khách hít màn hình", "bo": true },
+        { "chu": "Mở loa đọc tên mùi thật to", "bo": true },
+        { "chu": "Vẽ tầng hương + 3 câu hỏi chọn mùi hợp mình", "chon": true } ],
+      "loi": "Gửi kèm giấy thơm? Tốn tem. Bảo khách hít màn hình? Bị chửi. Mở loa đọc tên mùi? Càng kỳ. Ủa, mũi không ngửi được, thì để mắt ngửi. Vẽ ra từng tầng hương, thêm ba câu hỏi để khách tự tìm ra mùi hợp mình." },
+    { "loai": "phac-thao", "chu": "Phác lên bảng trước", "khoi": [1, 3, 4, 5, 8], "cao_khoi": 760, "ghi_chu": [
+        { "khoi": 1, "chu": "Nền đen, khói mờ, vào là thấy sang" },
+        { "khoi": 3, "chu": "Kim tự tháp hương: đầu – giữa – cuối" },
+        { "khoi": 4, "chu": "3 câu hỏi: bạn hợp mùi nào?" },
+        { "khoi": 5, "chu": "Bộ sưu tập theo dịp" },
+        { "khoi": 8, "chu": "Đặt hàng kèm hộp quà dấu sáp" } ],
+      "loi": "Phác lên bảng. Đầu trang nền đen, khói mờ, vào là thấy sang. Tiếp theo là kim tự tháp hương, tầng đầu, tầng giữa, tầng cuối, đọc là tưởng tượng ra mùi. Rồi ba câu hỏi nhỏ, trả lời xong là biết mình hợp mùi nào. Bộ sưu tập theo dịp. Cuối cùng là đặt hàng, kèm hộp quà dấu sáp." },
+    { "loai": "ket", "nhan": "Lên landing thật", "tin": [
+        { "ai": "khach", "chu": "Chưa ngửi mà chị thấy thơm rồi" },
+        { "ai": "khach", "chu": "Hai trăm cá thật hả em? Chị tưởng chục triệu" } ],
+      "chu": "Không ngửi được|nhưng ai xem cũng muốn thử",
+      "loi": "Landing xong. Chị Ngân bảo chưa ngửi mà thấy thơm rồi. Rồi hỏi lại lần nữa: hai trăm cá thật hả em?" }
+  ]
+}

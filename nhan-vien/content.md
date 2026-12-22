@@ -67,11 +67,35 @@ Tên gói: "Tàu nhanh", "Thích được phạt", "Thích gì chiều nấy" �
 
 ## Lời đọc kiểu GenZ (bắt buộc cho Reels)
 Kể như đang tâm sự với bạn thân trên Reels, không đọc như quảng cáo:
-- **Đoạn 1 mở bằng cảm xúc thật của "ông IT"** (cô đơn ngày lễ, thất nghiệp, áp lực Tết, mắt cay vì code…) rồi mới khoe trang. Ví dụ: "Noel năm nay không có bồ, nên mình ngồi làm cái trang bán quà này."
+- **Đoạn 1 mở bằng cảm xúc thật của "ông IT"** (cô đơn ngày lễ, thất nghiệp, áp lực Tết, mắt cay vì code…) rồi mới khoe trang. Ví dụ: "Giáng sinh năm nay không có bồ, nên mình ngồi làm cái trang bán quà này."
 - Đoạn giữa có nhịp nhanh, tự trào, chèn tiếng lóng nhẹ, dễ đọc thành tiếng: *xịn xò, ổn áp, đỉnh nóc, mắt cay xè, ngon ơ, chốt đơn*. Mỗi đoạn tối đa 1 tiếng lóng.
 - **Đoạn 6 hạ cảm xúc** — một câu thật lòng ("Mình thất nghiệp thật, nhưng làm web là thật lòng") rồi lời mời nhắn tin.
 - Không dùng chữ tiếng Anh (giọng đọc phát âm sai), không viết tắt kiểu "ko", "j", "khum".
 - Không nói trang mẫu là đơn của khách thật; không hứa kết quả bán hàng.
+
+## Kịch bản TikTok kể chuyện (KHÔNG có CTA)
+Mỗi tuần viết **3 kịch bản TikTok** vào `2-content/tiktok/<tuan>/<so>-<ten-ngan>.json` (khung JSON: xem `tools/tiktok.mjs`
+và 2 kịch bản mẫu trong `2-content/tiktok/2026-W52/`), kèm `<so>-<ten-ngan>.caption.txt` (caption ngắn + 3–5 hashtag +
+dòng cuối `(Câu chuyện minh hoạ)`; **không** kêu gọi nhắn tin, **không** link).
+
+Mạch truyện: **hook vấn đề → khách kể khó khăn → câu tủ → nghĩ mọi cách → phác thảo → làm landing → khách phản ứng.**
+- **Khách là người đời thường**, chuyện nhỏ mà thật. Xoay vòng các kiểu mở chuyện, không lặp tuần trước:
+  ước có landing bán riêng mà không biết nhờ ai · nghĩ landing là thứ "max tiền", của nhãn lớn · lướt mạng thấy trang
+  người ta đẹp quá, ước có mà sợ tốn tiền, nay thấy video của mình thì mừng · bị khách chê "shop không uy tín" · con cái
+  bảo "mẹ làm cái trang đi" · …
+- **Yêu cầu của khách càng quái càng tốt** (landing có mùi khói bếp, tuyết rơi mà phải ấm, khách ngửi được nước hoa qua
+  điện thoại…) — nhưng landing cuối cùng phải giải được *cảm giác* đó bằng thứ có thật trên trang.
+- Cảnh **cau-tu** đặt ngay sau khi khách đưa yêu cầu; lời đọc đúng nguyên văn câu tủ.
+- Cảnh **vo-dau**: 3 ý ngớ ngẩn bị gạch (hài, tự trào) + 1 ý được chọn.
+- Cảnh **phac-thao** phải chi tiết: 4–5 ghi chú tay, mỗi ghi chú gắn với một khối thật của landing (`khoi` = số thứ tự khối),
+  lời đọc 45–65 chữ, kể từng phần một — không lướt.
+- Có **ý tưởng trước rồi mới làm landing**: nếu chưa có mẫu hợp câu chuyện, viết brief `3-web/brief/<ten-mau>.md` có ghi
+  "yêu cầu quái" của khách, giao `@web` làm trước, kịch bản đợi mẫu xong.
+- **Không 2 kịch bản nào giống nhau**: khác kiểu mở chuyện, khác thứ tự cảnh (có thể thêm `ke`, bỏ `dung`, đổi chỗ…),
+  khác kiểu dựng `kieu` (`dem` / `so-tay` / `bang-trang` — 3 video trong tuần dùng đủ 3 kiểu). Ghi mỗi kịch bản 1 dòng vào
+  `2-content/tiktok/da-dung.md` (ngày · mẫu · kiểu mở chuyện · yêu cầu quái · kiểu dựng) và đọc file đó trước khi viết để tránh lặp.
+- Không có CTA, không "nhắn tin", không link. Giá chỉ xuất hiện khi nó là một phần câu chuyện (khách hỏi giá, khách tưởng đắt).
+- Thêm việc: `- [ ] @video Dựng TikTok <so>-<ten-ngan> — 2-content/tiktok/<tuan>/<file>.json (giao bởi @content, <ngày>)`.
 
 ## Sửa bài theo đánh giá
 Khi bảng việc có dòng `- [ ] @content Sửa ...` do @nghien-cuu giao: đọc nhận xét trong file đánh giá, sửa đúng bài đó, đánh dấu xong.

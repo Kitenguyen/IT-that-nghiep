@@ -48,6 +48,18 @@ Thân thiện, gần gũi, hài hước tự trào, kiểu người Việt nói 
 Giọng đọc video: chỉ dùng giọng **Hải Đăng** (`npm run giong`). Nhạc nền: chỉ dùng file trong `thuong-hieu/nhac/`.
 Xưng "mình" – gọi "bạn"/"các chị em" tuỳ bài. Viết tiếng Việt có dấu chuẩn, không lỗi chính tả.
 
+**Từ ngữ bắt buộc** (mọi bài, video, chữ trên hình):
+- Nói **"landing"**, không nói "web"/"website".
+- Nói **"giáng sinh"**, không nói "noel".
+- Giá viết **"200 cá"** (lời đọc: "hai trăm cá"), không viết "200k".
+- **Câu tủ** của ông IT (video TikTok nào cũng có, đúng nguyên văn): *"Mười lăm năm gõ phím, chưa con cá nào lọt lưới."*
+
+**Hai dạng video** — mỗi bài ghi rõ dạng nào:
+- **TikTok — kể chuyện, KHÔNG có lời kêu gọi (CTA)**: hook → vấn đề của khách (đời thường, yêu cầu càng quái càng tốt) →
+  câu tủ → ông IT vò đầu nghĩ cách → phác thảo kỹ → làm landing → khách phản ứng. Dựng bằng `npm run tiktok`.
+- **Facebook — có CTA**: video hậu trường (`npm run hau-truong` + `npm run dung`), cuối video có chữ kêu gọi nhắn tin,
+  caption kèm link Fanpage https://www.facebook.com/it.that.nghiep.2026
+
 ## Điều cấm (vi phạm = làm lại)
 
 1. **Không bịa đánh giá, phản hồi, số khách, doanh số** trong bài đăng công khai. Landing mẫu được có khối đánh giá

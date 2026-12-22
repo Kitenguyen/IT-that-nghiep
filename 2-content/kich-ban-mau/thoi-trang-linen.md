@@ -7,7 +7,7 @@
 
 ## Kịch bản 1 — So sánh giá (agency vs 200 cá)
 
-**Hook (0–3s, chữ to trên màn hình):** "Shop thời trang bỏ 4 triệu thuê web — mà đây chỉ 200 cá."
+**Hook (0–3s, chữ to trên màn hình):** "Shop thời trang bỏ 4 triệu thuê landing — mà đây chỉ 200 cá."
 
 **Lời thoại / chữ chạy theo đoạn cuộn:**
 - (cuộn hero tràn viền) "Ảnh lớn kiểu tạp chí, chữ in hoa giãn rộng — nhìn là thấy đẳng cấp."
@@ -17,9 +17,9 @@
 
 **CTA cuối:** "Shop thời trang nào muốn mẫu này, nhắn mình 'linen' nha."
 
-**Caption:** Web bán váy đẹp như lookbook mà giá bằng 1 chiếc đầm. Inbox 'linen' 👗
+**Caption:** Landing bán váy đẹp như lookbook mà giá bằng 1 chiếc đầm. Inbox 'linen' 👗
 
-**Hashtag:** #landingpage #banhangonline #thoitrangnu #shopquanao #tiktokshop #thietkeweb #vaylinen #chushop
+**Hashtag:** #landingpage #banhangonline #thoitrangnu #shopquanao #tiktokshop #thietkelanding #vaylinen #chushop
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## Kịch bản 3 — Khoe mẫu theo ngành ("shop váy phải có trang kiểu này")
 
-**Hook (0–3s, chữ to trên màn hình):** "Shop váy mà web nhìn 'chợ' là rớt giá ngay."
+**Hook (0–3s, chữ to trên màn hình):** "Shop váy mà landing nhìn 'chợ' là rớt giá ngay."
 
 **Lời thoại / chữ chạy theo đoạn cuộn:**
 - (dừng hero) "Tông be – nâu đất – trắng, phong cách tối giản sang trọng."

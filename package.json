@@ -1,15 +1,16 @@
 {
-    "name":  "phong-sang-tao",
-    "private":  true,
-    "type":  "module",
-    "scripts":  {
-                    "record":  "node tools/record.mjs",
-                    "gallery":  "node tools/gallery.mjs",
-                    "dung":  "node tools/dung-video.mjs",
-                    "giong":  "node tools/doc-giong.mjs",
-                    "hau-truong":  "node tools/hau-truong.mjs"
-                },
-    "dependencies":  {
-                         "playwright-core":  "^1.49.0"
-                     }
+  "name": "phong-sang-tao",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "record": "node tools/record.mjs",
+    "gallery": "node tools/gallery.mjs",
+    "dung": "node tools/dung-video.mjs",
+    "giong": "node tools/doc-giong.mjs",
+    "hau-truong": "node tools/hau-truong.mjs",
+    "tiktok": "node tools/tiktok.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
 }

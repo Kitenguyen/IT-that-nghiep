@@ -1,0 +1,41 @@
+{
+  "id": "tt-2026-W52-02-tuyet-am",
+  "mau": "noel-qua-tang",
+  "kieu": "dem",
+  "khach": { "ten": "Chị Vy · bánh giáng sinh" },
+  "canh": [
+    { "loai": "hook", "chu": "Tuyết rơi|nhưng phải ấm?",
+      "loi": "Có ai từng bị khách đặt tuyết rơi, mà tuyết phải ấm chưa?" },
+    { "loai": "ke", "chu": "Tối qua chị Vy lướt mạng…", "ten": "Một shop quà trên mạng",
+      "anh": "/3-web/mau/dac-san-que/anh/hop-qua-thiep-tet.jpg", "mo_ta": "Trang bán hàng xinh xỉu, bấm một cái là đặt được.",
+      "loi": "Chị Vy bán bánh khúc cây. Tối qua lướt mạng, thấy một bà có trang bán hàng xinh xỉu. Chị ước có một cái, mà nghĩ tới tiền là thôi." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Nay thấy video của em mà chị vui quá trời" },
+        { "ai": "khach", "chu": "Landing hai trăm cá thật hả em?" },
+        { "ai": "minh", "chu": "Dạ thật ạ" },
+        { "ai": "khach", "chu": "Vậy chị muốn mở trang ra là có tuyết rơi" },
+        { "ai": "khach", "chu": "Nhưng tuyết phải ẤM nha, đừng có lạnh lẽo" },
+        { "ai": "minh", "chu": "Tuyết… ấm ạ?" } ],
+      "loi": "Rồi chị thấy video của mình, nhắn liền, hỏi hai trăm cá thật không. Thật. Xong chị đặt hàng: mở trang ra phải có tuyết rơi. Nhưng tuyết phải ấm, không được lạnh lẽo." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Tuyết mà ấm|là tuyết gì?", "y": [
+        { "chu": "Tuyết màu cam", "bo": true },
+        { "chu": "Cho tuyết đội mũ len", "bo": true },
+        { "chu": "Bỏ tuyết, đốt lửa trại", "bo": true },
+        { "chu": "Tuyết lấm tấm rơi chậm trên nền đỏ nhung, ánh nến vàng", "chon": true } ],
+      "loi": "Tuyết màu cam? Kỳ. Cho tuyết đội mũ len? Càng kỳ. Ủa, ấm là do màu chứ đâu phải do tuyết. Tuyết lấm tấm rơi thật chậm, trên nền đỏ nhung với ánh nến vàng. Vậy là ấm." },
+    { "loai": "phac-thao", "chu": "Vẽ bản thiết kế cho chắc", "khoi": [1, 2, 3, 4, 7], "ghi_chu": [
+        { "khoi": 1, "chu": "Tuyết rơi chậm, nhìn mà muốn ôm" },
+        { "khoi": 2, "chu": "Kể nỗi khổ chọn quà cuối năm" },
+        { "khoi": 3, "chu": "Bánh khúc cây thật to" },
+        { "khoi": 4, "chu": "3 hộp: bạn gái, sếp, cả nhà" },
+        { "khoi": 7, "chu": "Ô lời chúc: viết gì in thiệp nấy" } ],
+      "loi": "Lên bản vẽ. Đầu trang là tuyết rơi, chậm thôi, nhìn là muốn ôm. Rồi kể nỗi khổ chọn quà cuối năm. Bánh khúc cây phải thật to. Ba hộp quà cho bạn gái, cho sếp, cho cả nhà. Và một ô ghi lời chúc, khách viết gì thì in lên thiệp nấy." },
+    { "loai": "dung", "chu": "Ráp landing thật", "loi": "Giờ mới ráp landing thật, từng khúc." },
+    { "loai": "ket", "tin": [
+        { "ai": "khach", "chu": "Ấm thật em ơi" },
+        { "ai": "khach", "chu": "Chị khoe cả xóm rồi đó" } ],
+      "chu": "Tuyết ấm|có thật nha",
+      "loi": "Gửi chị Vy. Chị nhắn đúng ba chữ: ấm thật em. Rồi đi khoe cả xóm." }
+  ]
+}

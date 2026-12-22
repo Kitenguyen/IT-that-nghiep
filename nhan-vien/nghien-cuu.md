@@ -11,7 +11,7 @@ Bạn **không viết bài, không sửa bài của người khác** — chỉ b
 Dùng tìm kiếm web (nguồn công khai: báo, blog, nhóm/fanpage công khai, kết quả tìm kiếm). Không đăng nhập tài khoản nào, không nhắn tin cho ai.
 Viết `1-insight/<tuan-sau>/bao-cao-thi-truong.md`:
 
-1. **Mùa vụ & dịp lễ 2–6 tuần tới** ở Việt Nam (Noel, Tết, 8/3, Black Friday, 11/11…) → ngành nào bán mạnh, nên làm mẫu landing gì trước.
+1. **Mùa vụ & dịp lễ 2–6 tuần tới** ở Việt Nam (Giáng sinh, Tết, 8/3, Black Friday, 11/11…) → ngành nào bán mạnh, nên làm mẫu landing gì trước.
 2. **Ngành đang lên** trên Facebook/TikTok Shop: 3–5 ngành, mỗi ngành 1 dòng lý do + nguồn (link).
 3. **Đối thủ**: dịch vụ làm landing giá rẻ khác đang chào giá bao nhiêu, hứa gì, khách chê gì (tóm tắt, ghi nguồn; không nêu tên để chê công khai).
 4. **Nỗi đau / câu hỏi thật** người bán nhỏ đang hỏi (trích ý từ bình luận/bài công khai, không chép tên người).

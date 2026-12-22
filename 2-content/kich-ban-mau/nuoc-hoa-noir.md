@@ -28,16 +28,16 @@ Hashtag: #landingpage #shopnuochoa #banhangonline #thietkelandingpage #nuochoa #
 Hook (0–3s, chữ to trên màn hình): **GIAO DIỆN ĐẲNG CẤP NHƯ BOUTIQUE CHÂU ÂU — LÀM CHỈ TỪ 200 CÁ!**
 
 Lời thoại / chữ chạy theo đoạn cuộn:
-- [0–4s — Hero]: Nhìn lướt qua tưởng website chục triệu của hãng niche, nhưng thật ra chủ shop online hoàn toàn có thể sở hữu mẫu landing page này chỉ từ 200 cá.
+- [0–4s — Hero]: Nhìn lướt qua tưởng landing chục triệu của hãng niche, nhưng thật ra chủ shop online hoàn toàn có thể sở hữu mẫu landing page này chỉ từ 200 cá.
 - [5–12s — Cuộn qua Nỗi đau & Kim tự tháp hương]: Đầy đủ 10 khối bán hàng chuẩn thương mại điện tử: hiệu ứng khói mờ chuyển động chậm, sơ đồ 3 tầng hương tương tác, 6 điểm nổi bật sắc nét.
 - [13–21s — Cuộn qua Quiz chọn mùi & Combo]: Thậm chí có luôn mini quiz 3 câu gợi ý mùi và tự động điền vào form đặt hàng — tính năng mà đi thuê làm riêng bình thường đã tốn tiền triệu.
 - [22–28s — Cuộn qua FAQ & Form]: Chạy gọn trong 1 file duy nhất, mở trên điện thoại siêu nhanh, có sẵn đồng hồ đếm ngược, nút gọi và Zalo nổi.
 
 CTA cuối: **Không cần bỏ 3–5 triệu khi mới bắt đầu — nhắn tin ngay để nhận báo giá làm landing theo ngành hàng của bạn chỉ từ 200 cá nhé!**
 
-Caption: Tiết kiệm hàng triệu đồng thiết kế web mà vẫn có trang bán hàng sang trọng, tương tác mượt mà trên điện thoại. Đổi màu, đổi font, thay ảnh sản phẩm và thông tin shop trong một nốt nhạc. Inbox nhận mẫu ngay!
+Caption: Tiết kiệm hàng triệu đồng thiết kế landing mà vẫn có trang bán hàng sang trọng, tương tác mượt mà trên điện thoại. Đổi màu, đổi font, thay ảnh sản phẩm và thông tin shop trong một nốt nhạc. Inbox nhận mẫu ngay!
 
-Hashtag: #landing200ca #lamwebbanhang #chushop #kinhdoanhonline #banhangfacebook #thietkewebgiare #phukiencaocap
+Hashtag: #landing200ca #lamlandingbanhang #chushop #kinhdoanhonline #banhangfacebook #thietkelandinggiare #phukiencaocap
 
 ---
 

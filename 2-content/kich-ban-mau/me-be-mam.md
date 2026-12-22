@@ -35,9 +35,9 @@ Lời thoại / chữ chạy theo đoạn cuộn:
 
 CTA cuối: **Chi phí làm mẫu tương tự chỉ từ 200 cá — nhận file dùng ngay, không mất phí duy trì hàng tháng. Nhắn tin "TƯ VẤN" để xem thêm mẫu theo ngành của bạn!**
 
-Caption: Thay vì bỏ vài triệu làm web cồng kềnh, chủ shop mới hoàn toàn có thể bắt đầu bằng một landing page gọn nhẹ, tải nhanh và đầy đủ bố cục bán hàng chỉ từ 200 cá. Đổi màu, đổi chữ, thay ảnh sản phẩm của shop siêu nhanh!
+Caption: Thay vì bỏ vài triệu làm landing cồng kềnh, chủ shop mới hoàn toàn có thể bắt đầu bằng một landing page gọn nhẹ, tải nhanh và đầy đủ bố cục bán hàng chỉ từ 200 cá. Đổi màu, đổi chữ, thay ảnh sản phẩm của shop siêu nhanh!
 
-Hashtag: #landing200ca #lamwebgiare #chushop #banhangfacebook #banhangzalo #landingpagebanhang #khoinghieponline
+Hashtag: #landing200ca #lamlandinggiare #chushop #banhangfacebook #banhangzalo #landingpagebanhang #khoinghieponline
 
 ---
 
