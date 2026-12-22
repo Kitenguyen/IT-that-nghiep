@@ -8,7 +8,7 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @web Thay ảnh Unsplash của mẫu my-pham-glow bằng ảnh tự tạo — 3-web/mau/my-pham-glow/ (giao bởi @chu, 2026-12-22)
 - [ ] @web Thay ảnh Unsplash của mẫu thoi-trang-linen bằng ảnh tự tạo — 3-web/mau/thoi-trang-linen/ (giao bởi @chu, 2026-12-22)
 - [ ] @web Thay ảnh Unsplash của mẫu gia-dung-bep bằng ảnh tự tạo — 3-web/mau/gia-dung-bep/ (giao bởi @chu, 2026-12-22)
-- [ ] @web Thay ảnh Unsplash của mẫu dac-san-que bằng ảnh tự tạo — 3-web/mau/dac-san-que/ (giao bởi @chu, 2026-12-22)
+- [x] @web Thay ảnh Unsplash của mẫu dac-san-que bằng ảnh tự tạo — 3-web/mau/dac-san-que/ (giao bởi @chu, 2026-12-22) → 3-web/mau/dac-san-que/anh/
 - [ ] @web Thay ảnh Unsplash của mẫu me-be-mam bằng ảnh tự tạo — 3-web/mau/me-be-mam/ (giao bởi @chu, 2026-12-22)
 - [ ] @web Thay ảnh Unsplash của mẫu nuoc-hoa-noir bằng ảnh tự tạo — 3-web/mau/nuoc-hoa-noir/ (giao bởi @chu, 2026-12-22)
 - [ ] @web Thay ảnh Unsplash của mẫu halloween-hoa-trang bằng ảnh tự tạo — 3-web/mau/halloween-hoa-trang/ (giao bởi @chu, 2026-12-22)
