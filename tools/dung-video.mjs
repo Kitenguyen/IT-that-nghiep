@@ -84,8 +84,8 @@ if (mix.length === 2) graph.push('[g]asplit=2[g1][g2]', '[m][g1]sidechaincompres
   '[md][g2]amix=inputs=2:duration=first:normalize=0[a]');
 else if (mix.length === 1) graph.push(`${mix[0]}anull[a]`);
 args.push('-filter_complex', graph.join(';'), '-map', '[v]');
-if (mix.length) args.push('-map', '[a]', '-c:a', 'aac', '-b:a', '192k');
-args.push('-t', dur.toFixed(2), '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', `${base}.mp4`);
+if (mix.length) args.push('-map', '[a]', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-ac', '2');
+args.push('-t', dur.toFixed(2), '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-profile:v', 'high', '-level', '4.1', '-movflags', '+faststart', `${base}.mp4`);
 
 const run = spawnSync('ffmpeg', args, { stdio: 'inherit' });
 if (run.status !== 0) { rmSync(tmp, { recursive: true, force: true }); console.error('ffmpeg lỗi.'); process.exit(1); }
