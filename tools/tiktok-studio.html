@@ -236,7 +236,7 @@ function bHook(c, el) {
 
 function bGoi(c, el) {
   const ten = c.ten || (KB.khach || {}).ten || 'Khách';
-  el.innerHTML = '<div class="call"><small>' + esc(c.nhan || 'Cuộc gọi đến') + '</small><div class="av"><i></i><i></i>' + esc(ten.replace(/^(Chị|Cô|Bé|Anh|Em|Mẹ)\s+/i, '')[0]) + '</div><b>' + esc(ten) + '</b><div class="tm"></div>' +
+  el.innerHTML = '<div class="call"><small>' + esc(c.nhan || 'Cuộc gọi đến') + '</small><div class="av"><i></i><i></i>' + esc((ten.trim().split(/\s+/).pop() || '?')[0].toUpperCase()) + '</div><b>' + esc(ten) + '</b><div class="tm"></div>' +
     '<div class="say">' + (c.tin || []).map(m => '<p>' + esc(m.chu) + '</p>').join('') + '</div><div class="btns"><span style="background:#e5484d"></span><span style="background:#30a46c"></span></div></div>';
   const rings = [...el.querySelectorAll('.av i')], tm = el.querySelector('.tm'), btns = el.querySelector('.btns'), ps = [...el.querySelectorAll('.say p')];
   const pick = Math.min(1.6, c.dur * .2);

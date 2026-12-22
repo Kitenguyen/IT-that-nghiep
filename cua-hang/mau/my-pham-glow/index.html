@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LUMIÈRE Glow Serum — Dưỡng sáng da, căng mọng rạng rỡ</title>
+<meta name="description" content="Serum dưỡng sáng da LUMIÈRE Glow — làn da căng bóng, đều màu sau 4 tuần. Freeship, đổi trả 7 ngày, COD toàn quốc." />
+<!-- SỬA: đổi tiêu đề trang & mô tả theo thương hiệu của bạn -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   BIẾN THƯƠNG HIỆU — đổi ở đây là đổi toàn trang trong 1 phút
+   ============================================================ */
+:root{
+  /* SỬA: màu thương hiệu */
+  --kem: #f8f2e8;          /* nền kem ngà */
+  --kem-dam: #efe4d2;      /* nền khối phụ */
+  --vang: #c7a456;         /* vàng champagne điểm nhấn */
+  --vang-sang: #e4cd8f;    /* vàng nhạt */
+  --than: #30291f;         /* chữ đậm */
+  --than-nhat: #6c6253;    /* chữ phụ */
+  --trang: #fffdf9;
+  --vien: #e6d9c3;
+  --do-sale: #b4442f;      /* màu giá khuyến mãi / sale */
+  /* Font */
+  --font-tieu-de: "Playfair Display", Georgia, serif;
+  --font-than: "Be Vietnam Pro", system-ui, sans-serif;
+  /* Bo góc & bóng */
+  --bo: 18px;
+  --bo-nho: 12px;
+  --bong: 0 18px 50px -24px rgba(48,41,31,.45);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-than);
+  color:var(--than);
+  background:var(--kem);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-tieu-de);font-weight:600;line-height:1.18;color:var(--than)}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;color:var(--vang);font-weight:600}
+
+/* Nút */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  font-family:var(--font-than);font-weight:600;font-size:1rem;
+  padding:15px 30px;border-radius:999px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--vang),var(--vang-sang));
+  color:#3a2f16;box-shadow:0 10px 26px -10px rgba(199,164,86,.9);
+  transition:transform .2s ease,box-shadow .2s ease;text-align:center;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(199,164,86,1)}
+.btn-vien{background:transparent;border:1.5px solid var(--than);color:var(--than);box-shadow:none}
+.btn-nhip{animation:nhip 2.2s ease-in-out infinite}
+@keyframes nhip{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+
+/* Hiện dần khi cuộn */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.vao{opacity:1;transform:none}
+
+/* ============ 1. THANH THÔNG BÁO + HEADER ============ */
+.thongbao{
+  background:var(--than);color:var(--kem);text-align:center;
+  font-size:.82rem;letter-spacing:.02em;padding:9px 16px;
+}
+.thongbao b{color:var(--vang-sang)}
+header{
+  position:sticky;top:0;z-index:50;background:rgba(248,242,232,.86);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--vien);
+}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--font-tieu-de);font-size:1.5rem;font-weight:700;letter-spacing:.04em}
+.logo span{color:var(--vang)}
+.header-cta{padding:10px 20px;font-size:.9rem}
+@media(max-width:560px){.header-cta{padding:9px 16px;font-size:.82rem}.logo{font-size:1.25rem}}
+
+/* ============ 2. HERO ============ */
+.hero{position:relative;padding:54px 0 60px;background:
+  radial-gradient(120% 90% at 85% 10%,rgba(228,205,143,.35),transparent 60%),
+  radial-gradient(90% 80% at 5% 90%,rgba(228,205,143,.22),transparent 55%),var(--kem)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.hero h1{font-size:2.5rem;margin:14px 0 6px}
+.hero h1 .anhkim{
+  background:linear-gradient(100deg,var(--vang) 0%,#8a7a3d 20%,var(--vang-sang) 40%,#fff6df 50%,var(--vang-sang) 60%,var(--vang) 80%);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;animation:chay 4.5s linear infinite;
+}
+@keyframes chay{to{background-position:-220% 0}}
+.hero p.sub{font-size:1.08rem;color:var(--than-nhat);max-width:30ch;margin-bottom:22px}
+.gia{display:flex;align-items:baseline;gap:14px;margin:4px 0 22px;flex-wrap:wrap}
+.gia .km{font-family:var(--font-tieu-de);font-size:2.1rem;font-weight:700;color:var(--do-sale)}
+.gia .goc{font-size:1.15rem;color:var(--than-nhat);text-decoration:line-through}
+.gia .phantram{background:var(--do-sale);color:#fff;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.huyhieu{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px}
+.huyhieu div{display:flex;align-items:center;gap:7px;font-size:.84rem;font-weight:500;color:var(--than-nhat)}
+.huyhieu svg{width:20px;height:20px;color:var(--vang);flex-shrink:0}
+.hero-anh{position:relative}
+.hero-anh img{width:100%;border-radius:var(--bo);box-shadow:var(--bong);aspect-ratio:4/5;object-fit:cover}
+.hero-anh .vien-sang{position:absolute;inset:-8px;border:1px solid var(--vang);border-radius:calc(var(--bo) + 8px);pointer-events:none;opacity:.5}
+.hero-tem{position:absolute;bottom:18px;left:-10px;background:var(--trang);border-radius:14px;padding:12px 16px;box-shadow:var(--bong);display:flex;align-items:center;gap:10px}
+.hero-tem .cham{font-family:var(--font-tieu-de);font-size:1.4rem;font-weight:700;color:var(--vang)}
+.hero-tem small{font-size:.72rem;color:var(--than-nhat);line-height:1.3;display:block}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}
+  .hero h1{font-size:3.3rem}
+  .hero{padding:72px 0 80px}
+}
+
+/* ============ 3. NỖI ĐAU → GIẢI PHÁP ============ */
+.section{padding:62px 0}
+.section-head{text-align:center;max-width:620px;margin:0 auto 42px}
+.section-head h2{font-size:2rem;margin:10px 0 12px}
+.section-head p{color:var(--than-nhat)}
+.noidau{background:var(--kem-dam)}
+.noidau-grid{display:grid;gap:20px;grid-template-columns:1fr}
+.the-dau{background:var(--trang);border-radius:var(--bo);padding:26px 24px;border:1px solid var(--vien)}
+.the-dau .x{width:38px;height:38px;border-radius:10px;background:#f3e2dc;color:var(--do-sale);display:grid;place-items:center;margin-bottom:14px}
+.the-dau h3{font-size:1.14rem;margin-bottom:6px}
+.the-dau p{font-size:.94rem;color:var(--than-nhat)}
+.mui-ten{text-align:center;font-size:.86rem;color:var(--vang);font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin:30px 0 14px}
+.giaiphap{background:linear-gradient(135deg,var(--than),#241e16);color:var(--kem);border-radius:var(--bo);padding:34px 28px;text-align:center}
+.giaiphap h3{color:var(--trang);font-size:1.5rem;margin-bottom:10px}
+.giaiphap p{color:#d9cfbd;max-width:46ch;margin:0 auto}
+@media(min-width:760px){.noidau-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ 4. ĐIỂM NỔI BẬT ============ */
+.noibat-grid{display:grid;gap:22px;grid-template-columns:1fr}
+.the-nb{display:flex;gap:16px;align-items:flex-start;background:var(--trang);border:1px solid var(--vien);border-radius:var(--bo);padding:24px}
+.the-nb .ic{width:48px;height:48px;flex-shrink:0;border-radius:12px;background:linear-gradient(135deg,var(--vang-sang),#f4e7c6);display:grid;place-items:center}
+.the-nb .ic svg{width:26px;height:26px;color:#6b5420}
+.the-nb h3{font-size:1.1rem;margin-bottom:5px}
+.the-nb p{font-size:.92rem;color:var(--than-nhat)}
+@media(min-width:680px){.noibat-grid{grid-template-columns:1fr 1fr}}
+
+/* ============ 4b. THÀNH PHẦN (thẻ) ============ */
+.thanhphan{background:var(--kem-dam)}
+.tp-grid{display:grid;gap:18px;grid-template-columns:repeat(2,1fr)}
+.tp{background:var(--trang);border-radius:var(--bo);padding:22px 18px;text-align:center;border:1px solid var(--vien)}
+.tp .vong{width:58px;height:58px;margin:0 auto 12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--vang-sang),var(--vang));display:grid;place-items:center;color:#4a3a12;font-family:var(--font-tieu-de);font-weight:700;font-size:1.3rem}
+.tp h3{font-size:1rem;margin-bottom:4px}
+.tp p{font-size:.82rem;color:var(--than-nhat)}
+@media(min-width:760px){.tp-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ============ 5. TRƯỚC–SAU (thanh kéo) + THƯ VIỆN ============ */
+.ba-wrap{max-width:560px;margin:0 auto}
+.ba{position:relative;border-radius:var(--bo);overflow:hidden;box-shadow:var(--bong);aspect-ratio:3/4;user-select:none;touch-action:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .sau{filter:saturate(1.08) brightness(1.06)}
+.ba .truoc{filter:saturate(.55) brightness(.9) contrast(.95);clip-path:inset(0 50% 0 0)}
+.ba .nhan{position:absolute;top:12px;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:rgba(48,41,31,.78);color:#fff;padding:5px 11px;border-radius:999px}
+.ba .nhan.l{left:12px}
+.ba .nhan.r{right:12px;background:rgba(199,164,86,.92);color:#3a2f16}
+.ba .keo{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.ba .nut{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:var(--bong);display:grid;place-items:center;cursor:ew-resize}
+.ba .nut svg{width:22px;height:22px;color:var(--than)}
+.ba-note{text-align:center;font-size:.8rem;color:var(--than-nhat);margin-top:12px}
+.thuvien-grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin-top:46px}
+.thuvien-grid img{border-radius:var(--bo-nho);aspect-ratio:1;object-fit:cover;box-shadow:0 10px 30px -20px rgba(48,41,31,.6)}
+.thuvien-grid a:first-child{grid-column:1/-1}
+.thuvien-grid a:first-child img{aspect-ratio:16/10}
+@media(min-width:760px){
+  .thuvien-grid{grid-template-columns:repeat(3,1fr)}
+  .thuvien-grid a:first-child{grid-column:1/3;grid-row:1/3}
+  .thuvien-grid a:first-child img{aspect-ratio:auto;height:100%}
+}
+
+/* ============ 6. BẢNG COMBO GIÁ ============ */
+.combo{background:var(--kem-dam)}
+.combo-grid{display:grid;gap:22px;grid-template-columns:1fr;align-items:stretch}
+.goi{background:var(--trang);border:1px solid var(--vien);border-radius:var(--bo);padding:30px 26px;display:flex;flex-direction:column;position:relative}
+.goi.noi{border:2px solid var(--vang);box-shadow:var(--bong);transform:translateY(-4px)}
+.goi .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--vang);color:#3a2f16;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 16px;border-radius:999px;white-space:nowrap}
+.goi h3{font-size:1.3rem;margin-bottom:4px}
+.goi .mo{font-size:.86rem;color:var(--than-nhat);margin-bottom:16px;min-height:38px}
+.goi .gia-goi{font-family:var(--font-tieu-de);font-size:2rem;font-weight:700;color:var(--than)}
+.goi .gia-goi small{font-size:.9rem;font-weight:400;color:var(--than-nhat)}
+.goi .goc-goi{font-size:.92rem;color:var(--than-nhat);text-decoration:line-through;margin-bottom:16px}
+.goi ul{list-style:none;margin:6px 0 22px;display:flex;flex-direction:column;gap:9px}
+.goi li{font-size:.9rem;display:flex;gap:9px;align-items:flex-start;color:var(--than-nhat)}
+.goi li svg{width:18px;height:18px;color:var(--vang);flex-shrink:0;margin-top:2px}
+.goi .btn{margin-top:auto}
+@media(min-width:820px){.combo-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ 7. ĐÁNH GIÁ ============ */
+.dg-grid{display:grid;gap:20px;grid-template-columns:1fr}
+.dg{background:var(--trang);border:1px solid var(--vien);border-radius:var(--bo);padding:26px 24px}
+.dg .sao{color:var(--vang);letter-spacing:2px;margin-bottom:10px}
+.dg p{font-size:.95rem;color:var(--than);margin-bottom:16px;font-style:italic}
+.dg .nguoi{display:flex;align-items:center;gap:12px}
+.dg .avt{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--vang-sang),var(--vang));display:grid;place-items:center;font-weight:700;color:#4a3a12}
+.dg .nguoi b{font-size:.9rem}
+.dg .nguoi span{font-size:.78rem;color:var(--than-nhat)}
+.mau-note{text-align:center;font-size:.76rem;color:var(--than-nhat);margin-top:22px;font-style:italic}
+@media(min-width:760px){.dg-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ 8. FAQ ============ */
+.faq-wrap{max-width:720px;margin:0 auto}
+.faq{border:1px solid var(--vien);border-radius:var(--bo-nho);margin-bottom:12px;background:var(--trang);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:none;padding:18px 22px;font-family:var(--font-than);font-size:1rem;font-weight:600;color:var(--than);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq button span.dau{font-size:1.4rem;color:var(--vang);transition:transform .3s ease;flex-shrink:0}
+.faq.mo button span.dau{transform:rotate(45deg)}
+.faq .noi{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq .noi p{padding:0 22px 18px;color:var(--than-nhat);font-size:.93rem}
+
+/* ============ 9. FORM + ĐẾM NGƯỢC ============ */
+.dathang{background:linear-gradient(135deg,var(--than),#241e16);color:var(--kem)}
+.dathang .section-head h2{color:var(--trang)}
+.dathang .section-head p{color:#cfc5b2}
+.dem{display:flex;gap:10px;justify-content:center;margin:22px 0 40px}
+.dem .o{background:rgba(255,255,255,.08);border:1px solid rgba(228,205,143,.35);border-radius:14px;padding:12px 8px;min-width:68px;text-align:center}
+.dem .o b{font-family:var(--font-tieu-de);font-size:1.9rem;font-weight:700;color:var(--vang-sang);display:block;line-height:1}
+.dem .o span{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:#cfc5b2}
+.form-box{background:var(--trang);color:var(--than);border-radius:var(--bo);padding:30px 26px;max-width:560px;margin:0 auto;box-shadow:var(--bong)}
+.form-box .tt{font-family:var(--font-tieu-de);font-size:1.4rem;margin-bottom:4px}
+.form-box .tt-sub{font-size:.88rem;color:var(--than-nhat);margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.84rem;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px 15px;border:1.5px solid var(--vien);border-radius:var(--bo-nho);
+  font-family:var(--font-than);font-size:.95rem;color:var(--than);background:var(--kem);transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--vang)}
+.field textarea{resize:vertical;min-height:72px}
+.field .loi{color:var(--do-sale);font-size:.8rem;margin-top:5px;display:none}
+.field.sai input,.field.sai textarea{border-color:var(--do-sale)}
+.field.sai .loi{display:block}
+.form-box .btn{width:100%;margin-top:6px;font-size:1.05rem;padding:16px}
+.tomtat{display:flex;justify-content:space-between;align-items:center;background:var(--kem-dam);border-radius:var(--bo-nho);padding:12px 16px;margin-bottom:18px;font-size:.9rem}
+.tomtat b{color:var(--do-sale);font-family:var(--font-tieu-de);font-size:1.3rem}
+
+/* Hộp thành công */
+.modal{position:fixed;inset:0;background:rgba(30,25,18,.6);display:none;place-items:center;z-index:100;padding:20px;backdrop-filter:blur(3px)}
+.modal.hien{display:grid}
+.modal-box{background:var(--trang);border-radius:var(--bo);padding:34px 28px;max-width:400px;text-align:center;box-shadow:var(--bong);animation:pop .35s ease}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box .tick{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(135deg,var(--vang),var(--vang-sang));display:grid;place-items:center}
+.modal-box .tick svg{width:34px;height:34px;color:#fff}
+.modal-box h3{font-size:1.5rem;margin-bottom:8px}
+.modal-box p{color:var(--than-nhat);font-size:.94rem;margin-bottom:20px}
+
+/* ============ 10. FOOTER ============ */
+footer{background:#241e16;color:#cfc5b2;padding:50px 0 120px;font-size:.9rem}
+.foot-grid{display:grid;gap:30px;grid-template-columns:1fr}
+.foot-grid h4{color:var(--trang);font-family:var(--font-tieu-de);font-size:1.3rem;margin-bottom:10px}
+.foot-grid .logo{color:var(--kem);margin-bottom:8px}
+.foot-grid a{display:block;margin-bottom:7px;color:#cfc5b2}
+.foot-grid a:hover{color:var(--vang-sang)}
+.foot-duoi{border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:20px;text-align:center;font-size:.8rem;color:#9a9080}
+@media(min-width:760px){.foot-grid{grid-template-columns:2fr 1fr 1fr}}
+
+/* Thanh CTA dính đáy (mobile) */
+.cta-day{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(248,242,232,.96);backdrop-filter:blur(10px);border-top:1px solid var(--vien);padding:10px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 -10px 30px -20px rgba(0,0,0,.4)}
+.cta-day .gia-nho{flex-shrink:0}
+.cta-day .gia-nho b{display:block;color:var(--do-sale);font-family:var(--font-tieu-de);font-size:1.25rem;line-height:1}
+.cta-day .gia-nho s{font-size:.78rem;color:var(--than-nhat)}
+.cta-day .btn{flex:1;padding:13px}
+@media(min-width:760px){.cta-day{display:none}}
+
+/* Nút gọi / Zalo nổi */
+.noi-nut{position:fixed;right:16px;bottom:88px;z-index:61;display:flex;flex-direction:column;gap:12px}
+@media(min-width:760px){.noi-nut{bottom:24px}}
+.noi-nut a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--bong);color:#fff}
+.noi-nut .goi{background:#28a745;animation:rung 1.6s ease-in-out infinite}
+.noi-nut .zalo{background:#0068ff;font-weight:700;font-size:.72rem;font-family:var(--font-than)}
+.noi-nut svg{width:26px;height:26px}
+@keyframes rung{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(-12deg)}20%,40%{transform:rotate(12deg)}}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 1. THANH THÔNG BÁO + HEADER ============ -->
+<div class="thongbao">✨ Ưu đãi ra mắt: <b>GIẢM 30%</b> + Freeship toàn quốc — chỉ còn hôm nay</div>
+<!-- SỬA: nội dung khuyến mãi -->
+<header>
+  <div class="wrap header-in">
+    <div class="logo">LUMIÈRE<span>.</span></div>
+    <!-- SỬA: tên thương hiệu / logo -->
+    <a href="#dathang" class="btn header-cta">Đặt ngay</a>
+  </div>
+</header>
+
+<!-- ============ 2. HERO ============ -->
+<p>N?i dung m?u</p><section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow">Serum dưỡng sáng · Glow Edition</div>
+      <h1>Làn da <span class="anhkim">căng mọng rạng rỡ</span> chỉ sau 4 tuần</h1>
+      <p class="sub">LUMIÈRE Glow Serum nuôi dưỡng tầng sâu, cho da đều màu, bừng sáng tự nhiên như vừa bước ra từ spa.</p>
+      <div class="gia">
+        <span class="km">389.000đ</span>
+        <span class="goc">560.000đ</span>
+        <span class="phantram">-30%</span>
+      </div>
+      <!-- SỬA: giá bán của bạn -->
+      <div class="hero-cta">
+        <a href="#dathang" class="btn btn-nhip">Đặt ngay — nhận ưu đãi</a>
+        <a href="#thuvien" class="btn btn-vien">Xem kết quả</a>
+      </div>
+      <div class="huyhieu">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M5 12l4-4M5 12l4 4" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="7" width="3" height="10" rx="1"/></svg> Freeship toàn quốc</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9" stroke-linecap="round"/><path d="M3 4v5h5" stroke-linecap="round" stroke-linejoin="round"/></svg> Đổi trả 7 ngày</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M2.5 10h19" /></svg> Thanh toán COD</div>
+      </div>
+    </div>
+    <div class="hero-anh">
+      <span class="vien-sang"></span>
+      <!-- Ảnh hero: KHÔNG lazy để hiện ngay -->
+      <img src="anh/anh-1.jpg" alt="Chai serum dưỡng sáng LUMIÈRE Glow đặt trên bệ gỗ dưới ánh nắng dịu" />
+      <!-- SỬA: ảnh sản phẩm thật của bạn -->
+      <div class="hero-tem">
+        <div class="cham">4.9★</div>
+        <small>Hơn <b>12.000</b> nàng<br/>đã tin dùng</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. NỖI ĐAU → GIẢI PHÁP ============ -->
+<section class="section noidau">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Có phải bạn đang…</div>
+      <h2>Chăm da mãi mà da vẫn xỉn màu?</h2>
+      <p>Những vấn đề quen thuộc khiến làn da mất đi vẻ rạng rỡ vốn có.</p>
+    </div>
+    <div class="noidau-grid">
+      <div class="the-dau reveal">
+        <div class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg></div>
+        <h3>Da xỉn, kém sức sống</h3>
+        <p>Thức khuya, nắng và ô nhiễm khiến da ngả vàng, thiếu độ trong.</p>
+      </div>
+      <div class="the-dau reveal">
+        <div class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg></div>
+        <h3>Thâm, không đều màu</h3>
+        <p>Vết thâm mụn, nám nhẹ làm tông da loang lổ, trang điểm khó đều.</p>
+      </div>
+      <div class="the-dau reveal">
+        <div class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg></div>
+        <h3>Khô căng, thiếu ẩm</h3>
+        <p>Da mất nước nên bề mặt sần, kém mịn, lớp makeup dễ mốc.</p>
+      </div>
+    </div>
+    <div class="mui-ten reveal">↓ Giải pháp cho bạn ↓</div>
+    <div class="giaiphap reveal">
+      <h3>LUMIÈRE Glow Serum</h3>
+      <p>Công thức Niacinamide + Vitamin C ổn định cùng chiết xuất hoa cỏ, thẩm thấu nhanh — cấp ẩm, làm sáng và đều màu da mỗi ngày, không nhờn rít.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ĐIỂM NỔI BẬT ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Vì sao chọn LUMIÈRE</div>
+      <h2>Chăm da sang trọng, hiệu quả thấy rõ</h2>
+    </div>
+    <div class="noibat-grid">
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" stroke-linecap="round"/></svg></div>
+        <div><h3>Bừng sáng tự nhiên</h3><p>Niacinamide 5% làm mờ xỉn màu, trả lại độ trong rạng rỡ.</p></div>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3C8 8 6 11 6 14a6 6 0 0 0 12 0c0-3-2-6-6-11z" stroke-linejoin="round"/></svg></div>
+        <div><h3>Cấp ẩm chuyên sâu</h3><p>HA đa phân tử giữ nước 24h, da căng mịn suốt ngày dài.</p></div>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z" stroke-linejoin="round"/></svg></div>
+        <div><h3>Mờ thâm, đều màu</h3><p>Vitamin C ổn định hỗ trợ làm dịu vết thâm, tông da đều hơn.</p></div>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/><circle cx="18" cy="17" r="2.5"/></svg></div>
+        <div><h3>Thẩm thấu nhanh</h3><p>Kết cấu lỏng nhẹ, thấm tức thì, không nhờn rít, hợp mọi loại da.</p></div>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V5z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><h3>Lành tính, dịu nhẹ</h3><p>Không cồn khô, không hương liệu gắt, phù hợp cả da nhạy cảm.</p></div>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><h3>Kiểm nghiệm da liễu</h3><p>Thành phần đạt chuẩn, bảng công bố rõ ràng, an tâm dùng lâu dài.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4b. THÀNH PHẦN ============ -->
+<section class="section thanhphan">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Bảng thành phần</div>
+      <h2>Dưỡng chất chọn lọc trong từng giọt</h2>
+    </div>
+    <div class="tp-grid">
+      <div class="tp reveal"><div class="vong">B3</div><h3>Niacinamide 5%</h3><p>Làm sáng, se khít lỗ chân lông</p></div>
+      <div class="tp reveal"><div class="vong">C</div><h3>Vitamin C ổn định</h3><p>Mờ thâm, chống oxy hoá</p></div>
+      <div class="tp reveal"><div class="vong">HA</div><h3>Hyaluronic Acid</h3><p>Cấp ẩm, giữ nước đa tầng</p></div>
+      <div class="tp reveal"><div class="vong">✿</div><h3>Chiết xuất hoa cỏ</h3><p>Làm dịu, nuôi dưỡng da</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. TRƯỚC–SAU + THƯ VIỆN ============ -->
+<section class="section" id="thuvien">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Ảnh minh hoạ</div>
+      <h2>Kéo để xem làn da đổi thay</h2>
+      <p>Hình ảnh mô phỏng hiệu quả dưỡng sáng — kéo thanh ở giữa sang trái/phải.</p>
+    </div>
+    <div class="ba-wrap reveal">
+      <div class="ba" id="ba">
+        <img class="sau" src="anh/anh-2.jpg" alt="Làn da sau khi dùng serum: sáng, đều màu, căng mọng" loading="lazy" />
+        <img class="truoc" id="ba-truoc" src="anh/anh-2.jpg" alt="Làn da trước khi dùng serum: xỉn màu, kém sức sống" loading="lazy" />
+        <span class="nhan l">Ảnh minh hoạ</span>
+        <span class="nhan r">Ảnh minh hoạ</span>
+        <div class="keo" id="ba-keo"></div>
+        <div class="nut" id="ba-nut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 7l-4 5 4 5M15 7l4 5-4 5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <p class="ba-note">* Hình minh hoạ cho mục đích trình bày mẫu.</p>
+    </div>
+
+    <div class="thuvien-grid reveal">
+      <a href="#dathang"><img src="anh/anh-3.jpg" alt="Serum và con lăn đá thạch anh trên nền trắng" loading="lazy" /></a>
+      <a href="#dathang"><img src="anh/anh-4.jpg" alt="Gương mặt làn da rạng rỡ sau liệu trình dưỡng sáng" loading="lazy" /></a>
+      <a href="#dathang"><img src="anh/anh-5.jpg" alt="Khoảnh khắc thư giãn chăm sóc da tại spa" loading="lazy" /></a>
+      <a href="#dathang"><img src="anh/anh-6.jpg" alt="Bộ dụng cụ trang điểm tông champagne sang trọng" loading="lazy" /></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. BẢNG COMBO GIÁ ============ -->
+<section class="section combo" id="combo">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Chọn liệu trình</div>
+      <h2>Combo càng nhiều, càng tiết kiệm</h2>
+      <p>Da cần tối thiểu 4–8 tuần để thấy rõ thay đổi — chọn gói đủ dùng.</p>
+    </div>
+    <div class="combo-grid">
+      <div class="goi reveal">
+        <h3>Dùng thử</h3>
+        <div class="mo">1 chai 30ml — trải nghiệm 4 tuần</div>
+        <div class="gia-goi">389.000đ</div>
+        <div class="goc-goi">560.000đ</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> 1 chai serum 30ml</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Freeship toàn quốc</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Tư vấn routine riêng</li>
+        </ul>
+        <a href="#dathang" class="btn btn-vien" data-goi="Gói Dùng thử — 389.000đ">Chọn gói này</a>
+      </div>
+      <div class="goi noi reveal">
+        <span class="tag">Bán chạy nhất</span>
+        <h3>Liệu trình đôi</h3>
+        <div class="mo">2 chai 30ml — đủ dùng 2 tháng</div>
+        <div class="gia-goi">690.000đ <small>(345k/chai)</small></div>
+        <div class="goc-goi">1.120.000đ</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> 2 chai serum 30ml</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Tặng mặt nạ dưỡng sáng x4</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Freeship + quà bất ngờ</li>
+        </ul>
+        <a href="#dathang" class="btn" data-goi="Liệu trình đôi — 690.000đ">Chọn gói này</a>
+      </div>
+      <div class="goi reveal">
+        <h3>Combo gia đình</h3>
+        <div class="mo">3 chai 30ml — chia sẻ cả nhà</div>
+        <div class="gia-goi">960.000đ <small>(320k/chai)</small></div>
+        <div class="goc-goi">1.680.000đ</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> 3 chai serum 30ml</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Tặng túi mỹ phẩm + mặt nạ x8</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Ưu đãi lần mua sau</li>
+        </ul>
+        <a href="#dathang" class="btn btn-vien" data-goi="Combo gia đình — 960.000đ">Chọn gói này</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. ĐÁNH GIÁ ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Khách hàng nói gì</div>
+      <h2>Cảm nhận khi dùng thử</h2>
+    </div>
+    <div class="dg-grid">
+      <div class="dg reveal">
+        <div class="sao">★★★★★</div>
+        <p>“Dùng hết chai đầu da sáng hẳn, lớp trang điểm bám mịn hơn nhiều. Thấm nhanh không hề bết.”</p>
+        <div class="nguoi"><div class="avt">T</div><div><b>Thu Trang</b><span>Hà Nội</span></div></div>
+      </div>
+      <div class="dg reveal">
+        <div class="sao">★★★★★</div>
+        <p>“Mình da dầu mụn, dùng 3 tuần vết thâm mờ rõ, da đều màu hơn. Mùi dịu dễ chịu lắm.”</p>
+        <div class="nguoi"><div class="avt">N</div><div><b>Ngọc Ánh</b><span>TP.HCM</span></div></div>
+      </div>
+      <div class="dg reveal">
+        <div class="sao">★★★★★</div>
+        <p>“Chai xinh, chất lỏng nhẹ, buổi sáng dùng trước kem chống nắng là da căng bóng cả ngày.”</p>
+        <div class="nguoi"><div class="avt">M</div><div><b>Minh Châu</b><span>Đà Nẵng</span></div></div>
+      </div>
+    </div>
+    <p class="mau-note">Nội dung mẫu — tên và đánh giá là giả lập để bạn thay bằng khách thật.</p>
+  </div>
+</section>
+
+<!-- ============ 8. FAQ ============ -->
+<section class="section thanhphan">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Giải đáp</div>
+      <h2>Câu hỏi thường gặp</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq reveal"><button>Bao lâu thì thấy hiệu quả? <span class="dau">+</span></button><div class="noi"><p>Đa số cảm nhận da mềm mịn sau 1 tuần, sáng và đều màu rõ hơn sau 4 tuần dùng đều đặn sáng–tối.</p></div></div>
+      <div class="faq reveal"><button>Da nhạy cảm dùng được không? <span class="dau">+</span></button><div class="noi"><p>Công thức không cồn khô, không hương liệu gắt, phù hợp da nhạy cảm. Bạn nên test ở vùng cổ tay trong 24h trước khi dùng cho mặt.</p></div></div>
+      <div class="faq reveal"><button>Dùng vào buổi nào, bước nào? <span class="dau">+</span></button><div class="noi"><p>Dùng sau toner, trước kem dưỡng. Buổi sáng nhớ thoa kem chống nắng để tối ưu hiệu quả làm sáng.</p></div></div>
+      <div class="faq reveal"><button>Thanh toán và giao hàng thế nào? <span class="dau">+</span></button><div class="noi"><p>Hỗ trợ thanh toán khi nhận hàng (COD) toàn quốc, freeship. Bạn kiểm tra hàng trước khi thanh toán, đổi trả trong 7 ngày nếu chưa ưng.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. FORM ĐẶT HÀNG + ĐẾM NGƯỢC ============ -->
+<section class="section dathang" id="dathang">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Ưu đãi kết thúc trong</div>
+      <h2>Đặt ngay hôm nay để nhận giá tốt nhất</h2>
+      <div class="dem" id="dem">
+        <div class="o"><b id="dem-g">00</b><span>Giờ</span></div>
+        <div class="o"><b id="dem-p">00</b><span>Phút</span></div>
+        <div class="o"><b id="dem-s">00</b><span>Giây</span></div>
+      </div>
+    </div>
+    <form class="form-box reveal" id="form" novalidate>
+      <div class="tt">Thông tin đặt hàng</div>
+      <div class="tt-sub">Shop sẽ gọi xác nhận trong ít phút sau khi bạn gửi.</div>
+      <div class="tomtat"><span>Gói đã chọn</span><b id="tomtat-goi">Liệu trình đôi — 690.000đ</b></div>
+      <div class="field">
+        <label for="ten">Họ và tên *</label>
+        <input id="ten" name="ten" type="text" placeholder="Nguyễn Thị Mai" autocomplete="name" />
+        <div class="loi">Vui lòng nhập họ tên (ít nhất 2 từ).</div>
+      </div>
+      <div class="field">
+        <label for="sdt">Số điện thoại *</label>
+        <input id="sdt" name="sdt" type="tel" inputmode="numeric" placeholder="0901234567" autocomplete="tel" />
+        <div class="loi">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</div>
+      </div>
+      <div class="field">
+        <label for="diachi">Địa chỉ nhận hàng *</label>
+        <textarea id="diachi" name="diachi" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành"></textarea>
+        <div class="loi">Vui lòng nhập địa chỉ chi tiết (ít nhất 10 ký tự).</div>
+      </div>
+      <div class="field">
+        <label for="goi">Chọn gói</label>
+        <select id="goi" name="goi">
+          <option>Gói Dùng thử — 389.000đ</option>
+          <option selected>Liệu trình đôi — 690.000đ</option>
+          <option>Combo gia đình — 960.000đ</option>
+        </select>
+      </div>
+      <!-- SAU NÀY NỐI GOOGLE SHEET: gửi dữ liệu form tới Google Apps Script / Sheet tại đây -->
+      <button type="submit" class="btn btn-nhip">Đặt hàng — Giao tận nơi (COD)</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 10. FOOTER ============ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="logo" style="font-size:1.6rem">LUMIÈRE<span style="color:var(--vang)">.</span></div>
+      <p>Mỹ phẩm dưỡng sáng cảm hứng Hàn – Pháp. Nâng niu làn da Việt mỗi ngày.</p>
+      <!-- SỬA: giới thiệu shop -->
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <!-- SỬA: thông tin shop -->
+      <a href="tel:0900000000">Hotline: 0900 000 000</a>
+      <a href="#">Zalo: 0900 000 000</a>
+      <a href="#">Email: shop@lumiere.vn</a>
+    </div>
+    <div>
+      <h4>Chính sách</h4>
+      <a href="#">Đổi trả trong 7 ngày</a>
+      <a href="#">Giao hàng &amp; thanh toán COD</a>
+      <a href="#">Bảo mật thông tin</a>
+    </div>
+  </div>
+  <div class="wrap foot-duoi">© 2025 LUMIÈRE Cosmetics — Landing mẫu do Landing Studio thực hiện. Thương hiệu &amp; sản phẩm là hư cấu.</div>
+</footer>
+
+<!-- Thanh CTA dính đáy (mobile) -->
+<div class="cta-day">
+  <div class="gia-nho"><b>389.000đ</b><s>560.000đ</s></div>
+  <a href="#dathang" class="btn">Đặt ngay</a>
+</div>
+
+<!-- Nút gọi / Zalo nổi -->
+<div class="noi-nut">
+  <a href="tel:0900000000" class="goi" aria-label="Gọi điện"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.3 21 3 13.7 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg></a>
+  <a href="#" class="zalo" aria-label="Chat Zalo">Zalo</a>
+</div>
+
+<!-- Hộp đặt hàng thành công -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <h3>Đặt hàng thành công!</h3>
+    <p id="modal-msg">Cảm ơn bạn. Shop sẽ gọi xác nhận trong ít phút. ❤</p>
+    <button class="btn" onclick="document.getElementById('modal').classList.remove('hien')">Đóng</button>
+  </div>
+</div>
+
+<script>
+/* Hiện dần khi cuộn */
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('vao')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('vao');io.unobserve(x.target);}})},{threshold:.14});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+/* FAQ accordion */
+document.querySelectorAll('.faq button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.parentElement, noi=f.querySelector('.noi'), dang=f.classList.contains('mo');
+    document.querySelectorAll('.faq').forEach(function(x){x.classList.remove('mo');x.querySelector('.noi').style.maxHeight=null;});
+    if(!dang){f.classList.add('mo');noi.style.maxHeight=noi.scrollHeight+'px';}
+  });
+});
+
+/* Thanh kéo trước–sau */
+(function(){
+  var ba=document.getElementById('ba'), truoc=document.getElementById('ba-truoc'),
+      keo=document.getElementById('ba-keo'), nut=document.getElementById('ba-nut'), keodang=false;
+  function dat(x){
+    var r=ba.getBoundingClientRect(), p=Math.min(1,Math.max(0,(x-r.left)/r.width));
+    truoc.style.clipPath='inset(0 '+(100-p*100)+'% 0 0)';
+    keo.style.left=(p*100)+'%'; nut.style.left=(p*100)+'%';
+  }
+  function tat(e){if(!keodang)return;dat((e.touches?e.touches[0]:e).clientX);e.preventDefault();}
+  nut.addEventListener('mousedown',function(){keodang=true});
+  nut.addEventListener('touchstart',function(){keodang=true},{passive:true});
+  window.addEventListener('mousemove',tat,{passive:false});
+  window.addEventListener('touchmove',tat,{passive:false});
+  window.addEventListener('mouseup',function(){keodang=false});
+  window.addEventListener('touchend',function(){keodang=false});
+  ba.addEventListener('click',function(e){dat(e.clientX)});
+})();
+
+/* Đồng hồ đếm ngược — tới nửa đêm hôm nay, hết thì sang hôm sau */
+(function(){
+  function moc(){var d=new Date();d.setHours(24,0,0,0);return d;}
+  var dich=moc();
+  function tick(){
+    var con=dich-new Date();
+    if(con<=0){dich=moc();con=dich-new Date();}
+    var g=Math.floor(con/3.6e6), p=Math.floor(con%3.6e6/6e4), s=Math.floor(con%6e4/1e3);
+    document.getElementById('dem-g').textContent=String(g).padStart(2,'0');
+    document.getElementById('dem-p').textContent=String(p).padStart(2,'0');
+    document.getElementById('dem-s').textContent=String(s).padStart(2,'0');
+  }
+  tick();setInterval(tick,1000);
+})();
+
+/* Chọn gói từ bảng combo → điền vào form */
+document.querySelectorAll('[data-goi]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var ten=a.getAttribute('data-goi'), sel=document.getElementById('goi');
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===ten)sel.selectedIndex=i;}
+    document.getElementById('tomtat-goi').textContent=ten;
+  });
+});
+document.getElementById('goi').addEventListener('change',function(){
+  document.getElementById('tomtat-goi').textContent=this.value;
+});
+
+/* Kiểm tra & gửi form (chỉ phía trình duyệt) */
+(function(){
+  var form=document.getElementById('form');
+  function sai(id,on){document.getElementById(id).parentElement.classList.toggle('sai',on);}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ten=document.getElementById('ten').value.trim(),
+        sdt=document.getElementById('sdt').value.trim(),
+        diachi=document.getElementById('diachi').value.trim(),
+        ok=true;
+    var tenOk=ten.split(/\s+/).filter(Boolean).length>=2;
+    var sdtOk=/^0\d{9}$/.test(sdt);
+    var dcOk=diachi.length>=10;
+    sai('ten',!tenOk); sai('sdt',!sdtOk); sai('diachi',!dcOk);
+    if(!tenOk||!sdtOk||!dcOk){ok=false;}
+    if(!ok){form.querySelector('.sai input,.sai textarea').focus();return;}
+    /* SAU NÀY NỐI GOOGLE SHEET: thay đoạn dưới bằng fetch() gửi {ten,sdt,diachi,goi} lên Apps Script */
+    document.getElementById('modal-msg').textContent='Cảm ơn '+ten.split(/\s+/).slice(-1)[0]+'! Shop sẽ gọi số '+sdt+' để xác nhận trong ít phút. ❤';
+    document.getElementById('modal').classList.add('hien');
+    form.reset();
+    document.getElementById('tomtat-goi').textContent=document.getElementById('goi').value;
+  });
+})();
+</script>
+</body>
+</html>

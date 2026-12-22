@@ -2,40 +2,133 @@
   "id": "tt-2026-W53-05-bat-den",
   "mau": "decor-nha",
   "kieu": "so-tay",
-  "khach": { "ten": "Cô Hạnh · đèn gỗ thủ công" },
+  "khach": {
+    "ten": "Cô Hạnh · đèn gỗ thủ công"
+  },
   "canh": [
-    { "loai": "hook", "chu": "Cô sáu mươi tuổi|muốn khách bật đèn|qua điện thoại",
-      "loi": "Cô sáu mươi tuổi, làm đèn gỗ cả đời, nay muốn khách bật được đèn qua điện thoại." },
-    { "loai": "goi-dien", "ten": "Con gái cô Hạnh", "tin": [
-        { "chu": "Mẹ ơi làm cái trang bán đèn đi" },
-        { "chu": "Gửi ảnh từng cái cho khách mệt lắm" },
-        { "chu": "Con tìm được anh này, làm có hai trăm cá" } ],
-      "loi": "Con gái cô gọi về: mẹ ơi, làm cái trang đi, chứ gửi ảnh từng cái cho khách mệt lắm. Con tìm được một anh, làm có hai trăm cá." },
-    { "loai": "tin-nhan", "tin": [
-        { "ai": "khach", "chu": "Cô chào cháu, cô làm đèn gỗ" },
-        { "ai": "khach", "chu": "Cô không rành điện thoại đâu nhé" },
-        { "ai": "khach", "chu": "Cô muốn khách vào trang là bật được cái đèn lên" },
-        { "ai": "khach", "chu": "Bật lên thấy nó sáng, ấm, như ở nhà cô" },
-        { "ai": "minh", "chu": "Dạ… bật đèn qua điện thoại ạ?" } ],
-      "loi": "Cô nhắn mình, chậm từng chữ. Cô không rành điện thoại. Nhưng cô muốn khách vào trang là bật được cái đèn, thấy nó sáng, thấy nó ấm, như đang ngồi ở nhà cô." },
-    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
-    { "loai": "vo-dau", "chu": "Bật đèn|qua màn hình?", "y": [
-        { "chu": "Gửi kèm cái công tắc", "bo": true },
-        { "chu": "Bảo khách chỉnh màn hình sáng lên", "bo": true },
-        { "chu": "Quay video cô bật đèn 100 lần", "bo": true },
-        { "chu": "Công tắc to đầu trang, bấm là đèn sáng, cả khung ấm lên", "chon": true } ],
-      "loi": "Gửi kèm cái công tắc? Không ổn. Bảo khách chỉnh màn hình sáng lên? Không ai làm. Quay video cô bật đèn một trăm lần? Cô mỏi tay. Thôi, làm hẳn một cái công tắc thật to ở đầu trang. Bấm là đèn sáng, cả khung ấm lên." },
-    { "loai": "phac-thao", "chu": "Phác ra giấy trước", "khoi": [1, 2, 3, 4, 5], "ghi_chu": [
-        { "khoi": 1, "chu": "Công tắc thật to, bấm là sáng" },
-        { "khoi": 2, "chu": "3 kiểu ánh sáng: ấm, trắng, dịu" },
-        { "khoi": 3, "chu": "Đèn ở đầu giường, bàn học, kệ sách" },
-        { "khoi": 4, "chu": "Hộp quà tân gia, thiệp ghi tên" },
-        { "khoi": 5, "chu": "Đặt hàng chữ to, cô tự xem được" } ],
-      "loi": "Phác ra giấy. Đầu trang là công tắc thật to, bấm là sáng. Tiếp theo ba kiểu ánh sáng, vàng ấm, trắng, vàng dịu. Rồi đặt đèn vào từng góc, đầu giường, bàn học, kệ sách. Một khúc gói quà tân gia, có thiệp ghi tên. Cuối cùng là chỗ đặt hàng, chữ to, cô cũng tự xem được." },
-    { "loai": "ket", "nhan": "Landing của cô Hạnh", "tin": [
-        { "ai": "khach", "chu": "Cô bấm thử mười lần rồi cháu ạ" },
-        { "ai": "khach", "chu": "Đèn cô làm cả đời, giờ mới có chỗ khoe" } ],
+    {
+      "loai": "hook",
+      "chu": "Cô sáu mươi tuổi|muốn khách bật đèn|qua điện thoại",
+      "loi": "Cô sáu mươi tuổi, làm đèn gỗ cả đời, nay muốn khách bật được đèn qua điện thoại."
+    },
+    {
+      "loai": "goi-dien",
+      "ten": "Con gái cô Hạnh",
+      "tin": [
+        {
+          "chu": "Mẹ ơi làm cái trang bán đèn đi"
+        },
+        {
+          "chu": "Gửi ảnh từng cái cho khách mệt lắm"
+        },
+        {
+          "chu": "Con tìm được anh này, làm có hai trăm cá"
+        }
+      ],
+      "loi": "Con gái cô gọi về: mẹ ơi, làm cái trang đi, chứ gửi ảnh từng cái cho khách mệt lắm. Con tìm được một anh, làm có hai trăm cá."
+    },
+    {
+      "loai": "tin-nhan",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Cô chào cháu, cô làm đèn gỗ"
+        },
+        {
+          "ai": "khach",
+          "chu": "Cô không rành điện thoại đâu nhé"
+        },
+        {
+          "ai": "khach",
+          "chu": "Cô muốn khách vào trang là bật được cái đèn lên"
+        },
+        {
+          "ai": "khach",
+          "chu": "Bật lên thấy nó sáng, ấm, như ở nhà cô"
+        },
+        {
+          "ai": "minh",
+          "chu": "Dạ… bật đèn qua điện thoại ạ?"
+        }
+      ],
+      "loi": "Cô nhắn mình, chậm từng chữ. Cô không rành điện thoại. Nhưng cô muốn khách vào trang là bật được cái đèn, thấy nó sáng, thấy nó ấm, như đang ngồi ở nhà cô."
+    },
+    {
+      "loai": "cau-tu",
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới."
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Bật đèn|qua màn hình?",
+      "y": [
+        {
+          "chu": "Gửi kèm cái công tắc",
+          "bo": true
+        },
+        {
+          "chu": "Bảo khách chỉnh màn hình sáng lên",
+          "bo": true
+        },
+        {
+          "chu": "Quay video cô bật đèn 100 lần",
+          "bo": true
+        },
+        {
+          "chu": "Công tắc to đầu trang, bấm là đèn sáng, cả khung ấm lên",
+          "chon": true
+        }
+      ],
+      "loi": "Gửi kèm cái công tắc? Không ổn. Bảo khách chỉnh màn hình sáng lên? Không ai làm. Quay video cô bật đèn một trăm lần? Cô mỏi tay. Thôi, làm hẳn một cái công tắc thật to ở đầu trang. Bấm là đèn sáng, cả khung ấm lên."
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác ra giấy trước",
+      "khoi": [
+        1,
+        4,
+        5,
+        6,
+        10
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Công tắc thật to, bấm là sáng"
+        },
+        {
+          "khoi": 4,
+          "chu": "3 kiểu ánh sáng: ấm, trắng, dịu"
+        },
+        {
+          "khoi": 5,
+          "chu": "Đèn ở đầu giường, bàn học, kệ sách"
+        },
+        {
+          "khoi": 6,
+          "chu": "Hộp quà tân gia, thiệp ghi tên"
+        },
+        {
+          "khoi": 10,
+          "chu": "Đặt hàng chữ to, cô tự xem được"
+        }
+      ],
+      "loi": "Phác ra giấy. Đầu trang là công tắc thật to, bấm là sáng. Tiếp theo ba kiểu ánh sáng, vàng ấm, trắng, vàng dịu. Rồi đặt đèn vào từng góc, đầu giường, bàn học, kệ sách. Một khúc gói quà tân gia, có thiệp ghi tên. Cuối cùng là chỗ đặt hàng, chữ to, cô cũng tự xem được."
+    },
+    {
+      "loai": "ket",
+      "nhan": "Landing của cô Hạnh",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Cô bấm thử mười lần rồi cháu ạ"
+        },
+        {
+          "ai": "khach",
+          "chu": "Đèn cô làm cả đời, giờ mới có chỗ khoe"
+        }
+      ],
       "chu": "Đèn sáng trên điện thoại|ấm tới tận nhà khách",
-      "loi": "Gửi cô link. Cô bảo cô bấm thử mười lần rồi. Đèn cô làm cả đời, giờ mới có chỗ để khoe." }
+      "loi": "Gửi cô link. Cô bảo cô bấm thử mười lần rồi. Đèn cô làm cả đời, giờ mới có chỗ để khoe."
+    }
   ]
 }
