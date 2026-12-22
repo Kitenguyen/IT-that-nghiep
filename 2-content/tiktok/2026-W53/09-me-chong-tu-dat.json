@@ -1,0 +1,43 @@
+{
+  "id": "tt-2026-W53-09-me-chong-tu-dat",
+  "mau": "gia-dung-bep",
+  "kieu": "so-tay",
+  "khach": { "ten": "Chị Lan · đồ gia dụng" },
+  "canh": [
+    { "loai": "hook", "chu": "Mẹ chồng 70 tuổi|phải tự đặt được",
+      "loi": "Khách đặt landing với điều kiện: mẹ chồng bảy mươi tuổi phải tự đặt được hàng." },
+    { "loai": "ke", "chu": "Chồng chị Lan bảo…", "ten": "Chồng chị Lan",
+      "mo_ta": "“Bán online lặt vặt, làm trang làm gì cho tốn tiền.”",
+      "loi": "Chị Lan bán nồi chiên, đồ bếp. Chồng chị bảo: bán online lặt vặt, làm trang làm gì cho tốn tiền." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Em ơi làm cho chị cái trang" },
+        { "ai": "khach", "chu": "Chị phải cho chồng chị sáng mắt ra" },
+        { "ai": "khach", "chu": "Mà trang phải dễ tới mức mẹ chồng chị tự đặt được" },
+        { "ai": "khach", "chu": "Mẹ bảy mươi tuổi, mắt kém, ghét bấm nhiều" },
+        { "ai": "minh", "chu": "Dạ… bảy mươi tuổi ạ?" } ],
+      "loi": "Chị nhắn mình, quyết lắm: phải làm cho chồng chị sáng mắt ra. Nhưng có điều kiện: trang phải dễ tới mức mẹ chồng chị tự đặt được. Mẹ bảy mươi tuổi, mắt kém, ghét bấm nhiều." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Dễ tới mức|bà bảy mươi tự đặt?", "y": [
+        { "chu": "Cả trang chỉ có một nút", "bo": true },
+        { "chu": "Chữ to bằng lịch treo tường", "bo": true },
+        { "chu": "Thuê người tới nhà bấm hộ", "bo": true },
+        { "chu": "Chữ to vừa đủ, nút to, so sánh dễ hiểu, đặt hàng 3 ô", "chon": true } ],
+      "loi": "Cả trang chỉ có một nút? Khách không biết mua gì. Chữ to bằng lịch treo tường? Một màn hình được ba chữ. Thuê người tới nhà bấm hộ? Lỗ vốn. Vậy thì: chữ to vừa đủ, nút to, so sánh dễ hiểu, đặt hàng chỉ ba ô." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 5, 7, 11], "ghi_chu": [
+        { "khoi": 1, "chu": "Món chiên vàng giòn, chữ to rõ" },
+        { "khoi": 2, "chu": "Nói đúng nỗi ngại: dầu mỡ, khói" },
+        { "khoi": 5, "chu": "Chiên dầu vs nồi: nhìn là hiểu" },
+        { "khoi": 7, "chu": "Ba món gợi ý dễ làm" },
+        { "khoi": 11, "chu": "Đặt hàng 3 ô: tên, số, địa chỉ" } ],
+      "loi": "Phác ra giấy. Đầu trang là món chiên vàng giòn, chữ to rõ ràng. Nói đúng nỗi ngại dầu mỡ, khói bếp. Một bảng so sánh chiên dầu với nồi chiên, nhìn là hiểu. Ba món gợi ý dễ làm. Và đặt hàng chỉ ba ô: tên, số điện thoại, địa chỉ." },
+    { "loai": "dung", "chu": "Ráp landing, nút nào cũng to", "loi": "Ráp landing, nút nào cũng to." },
+    { "loai": "ket", "nhan": "Chị Lan gửi link cho mẹ chồng…", "tin": [
+        { "ai": "khach", "chu": "Em ơi chị gửi link cho mẹ rồi" },
+        { "ai": "minh", "chu": "Mẹ có đặt được không chị?" } ],
+      "loi": "Chị Lan gửi link cho mẹ chồng. Rồi ngồi chờ." },
+    { "loai": "goi-dien", "ten": "Mẹ chồng chị Lan", "tin": [
+        { "chu": "Lan ơi mẹ đặt được cái nồi rồi nhé" },
+        { "chu": "Mẹ đặt thêm một cái cho cô Tư nữa" } ],
+      "loi": "Mười phút sau, mẹ chồng gọi: Lan ơi, mẹ đặt được rồi. Mẹ đặt thêm một cái cho cô Tư nữa. Còn chồng chị, từ hôm đó im luôn." }
+  ]
+}

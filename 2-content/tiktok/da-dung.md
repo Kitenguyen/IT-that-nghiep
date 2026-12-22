@@ -4,3 +4,9 @@
 | 2026-12-23 | dac-san-que | ước có landing bán riêng mà không biết nhờ ai | landing có mùi khói bếp nhà ngoại | so-tay |
 | 2026-12-23 | noel-qua-tang | lướt mạng thấy trang người ta đẹp, sợ tốn tiền, thấy video thì mừng | tuyết rơi mà phải ấm | dem |
 | 2026-12-23 | nuoc-hoa-noir | nghĩ landing là thứ max tiền, chục triệu | khách ngửi được nước hoa qua điện thoại | bang-trang |
+| 2026-12-23 | phu-kien-dien-thoai | sinh viên bán ốp bị bình luận nghi lừa đảo vì không có trang | khách bấm là biết ốp nào hợp mệnh | dien-anh |
+| 2026-12-23 | decor-nha | con gái gọi về bảo mẹ 60 tuổi làm trang bán đèn | khách bật được đèn qua điện thoại | so-tay |
+| 2026-12-23 | thoi-trang-linen | 10 năm bán váy sạp chợ, chợ vắng, không biết mạng mẽo | khách mặc thử váy qua màn hình | dem |
+| 2026-12-23 | my-pham-glow | khách cứ hỏi serum thật hay giả | khách soi gương được trên landing | bang-trang |
+| 2026-12-23 | me-be-mam | mẹ bỉm 2 giờ sáng vừa ru con vừa trả lời khách | landing ru được con ngủ | dien-anh |
+| 2026-12-23 | gia-dung-bep | chồng chê làm trang tốn tiền | mẹ chồng 70 tuổi phải tự đặt được | so-tay |

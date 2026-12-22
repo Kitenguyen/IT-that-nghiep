@@ -5,10 +5,10 @@
 // Kịch bản (xem mẫu trong nhan-vien/video.md, mục TikTok):
 // {
 //   "id": "tt-2026-W52-01-dac-san", "mau": "dac-san-que",
-//   "kieu": "dem" | "so-tay" | "bang-trang",          ← kiểu dựng, mỗi video liền nhau phải khác kiểu
+//   "kieu": "dem" | "so-tay" | "bang-trang" | "dien-anh",          ← kiểu dựng, mỗi video liền nhau phải khác kiểu
 //   "khach": { "ten": "Chị Thảo" },
 //   "nhac": "thuong-hieu/nhac/...mp3" (tuỳ chọn), "nhac_dau": "...", "dau_giay": 7 (tuỳ chọn)
-//   "canh": [ { "loai": "hook" | "tin-nhan" | "ke" | "cau-tu" | "vo-dau" | "phac-thao" | "dung" | "ket",
+//   "canh": [ { "loai": "hook" | "goi-dien" | "tin-nhan" | "ke" | "cau-tu" | "vo-dau" | "phac-thao" | "dung" | "ket",
 //               "loi": "lời đọc của cảnh (giọng Hải Đăng)", "giay": độ dài tối thiểu, ...trường riêng từng loại } ]
 // }
 // Mỗi cảnh tự dài ra cho vừa lời đọc. Phụ đề tự tách từ lời đọc.
@@ -29,8 +29,8 @@ const CAU_TU = 'Mười lăm năm gõ phím, chưa con cá nào lọt lưới.';
 kb.cauTu = kb.cau_tu || CAU_TU;
 if (!kb.id || !kb.mau || !Array.isArray(kb.canh)) { console.error('Kịch bản thiếu id / mau / canh.'); process.exit(1); }
 if (!existsSync(join(root, '3-web', 'mau', kb.mau, 'index.html'))) { console.error(`Không có mẫu 3-web/mau/${kb.mau}`); process.exit(1); }
-kb.kieu = ['dem', 'so-tay', 'bang-trang'].includes(kb.kieu) ? kb.kieu : 'dem';
-const loaiOK = ['hook', 'tin-nhan', 'ke', 'cau-tu', 'vo-dau', 'phac-thao', 'dung', 'ket'];
+kb.kieu = ['dem', 'so-tay', 'bang-trang', 'dien-anh'].includes(kb.kieu) ? kb.kieu : 'dem';
+const loaiOK = ['goi-dien', 'hook', 'tin-nhan', 'ke', 'cau-tu', 'vo-dau', 'phac-thao', 'dung', 'ket'];
 kb.canh.forEach((c, i) => { if (!loaiOK.includes(c.loai)) { console.error(`Cảnh ${i + 1}: loại "${c.loai}" không có. Dùng: ${loaiOK.join(', ')}`); process.exit(1); } });
 if (!kb.canh.some(c => c.loai === 'cau-tu')) console.warn('CẢNH BÁO: kịch bản chưa có cảnh "cau-tu" (câu tủ của ông IT).');
 const texts = JSON.stringify(kb.canh, (k, v) => (k === 'anh' ? undefined : v));
@@ -49,7 +49,7 @@ function tts(text) {
   if (r.status !== 0 || !existsSync(wav)) { console.error('Tạo giọng lỗi:\n' + (r.stderr || '').split('\n').slice(-12).join('\n')); process.exit(1); }
   return wav;
 }
-const LEAD = 0.35, TAIL = 0.45, MIN = { hook: 2.5, 'tin-nhan': 6, ke: 4, 'cau-tu': 4.5, 'vo-dau': 7, 'phac-thao': 13, dung: 6, ket: 7 };
+const LEAD = 0.35, TAIL = 0.45, MIN = { 'goi-dien': 5, hook: 2.5, 'tin-nhan': 6, ke: 4, 'cau-tu': 4.5, 'vo-dau': 7, 'phac-thao': 13, dung: 6, ket: 7 };
 function chunks(text) {
   const words = text.split(/\s+/).filter(Boolean), out = []; let cur = [];
   for (const w of words) { const end = /[.,!?…:;]$/.test(w);

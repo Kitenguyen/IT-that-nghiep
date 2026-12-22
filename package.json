@@ -8,7 +8,8 @@
     "dung": "node tools/dung-video.mjs",
     "giong": "node tools/doc-giong.mjs",
     "hau-truong": "node tools/hau-truong.mjs",
-    "tiktok": "node tools/tiktok.mjs"
+    "tiktok": "node tools/tiktok.mjs",
+    "cua-hang": "node tools/cua-hang.mjs"
   },
   "dependencies": {
     "playwright-core": "^1.49.0"

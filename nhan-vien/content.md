@@ -92,7 +92,8 @@ Mạch truyện: **hook vấn đề → khách kể khó khăn → câu tủ →
 - Có **ý tưởng trước rồi mới làm landing**: nếu chưa có mẫu hợp câu chuyện, viết brief `3-web/brief/<ten-mau>.md` có ghi
   "yêu cầu quái" của khách, giao `@web` làm trước, kịch bản đợi mẫu xong.
 - **Không 2 kịch bản nào giống nhau**: khác kiểu mở chuyện, khác thứ tự cảnh (có thể thêm `ke`, bỏ `dung`, đổi chỗ…),
-  khác kiểu dựng `kieu` (`dem` / `so-tay` / `bang-trang` — 3 video trong tuần dùng đủ 3 kiểu). Ghi mỗi kịch bản 1 dòng vào
+  khác kiểu dựng `kieu` (`dem` / `so-tay` / `bang-trang` / `dien-anh` — 2 video liền nhau không cùng kiểu).
+  Loại cảnh có sẵn: hook, goi-dien (cuộc gọi đến: con gái, mẹ chồng… gọi), tin-nhan, ke (bài đăng/ảnh), cau-tu, vo-dau, phac-thao, dung, ket. Ghi mỗi kịch bản 1 dòng vào
   `2-content/tiktok/da-dung.md` (ngày · mẫu · kiểu mở chuyện · yêu cầu quái · kiểu dựng) và đọc file đó trước khi viết để tránh lặp.
 - Không có CTA, không "nhắn tin", không link. Giá chỉ xuất hiện khi nó là một phần câu chuyện (khách hỏi giá, khách tưởng đắt).
 - Thêm việc: `- [ ] @video Dựng TikTok <so>-<ten-ngan> — 2-content/tiktok/<tuan>/<file>.json (giao bởi @content, <ngày>)`.

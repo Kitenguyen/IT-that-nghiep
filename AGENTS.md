@@ -6,7 +6,8 @@ Bán **landing page bán hàng giá rẻ (từ 200 cá)** cho người bán onli
 người bán TikTok Shop, đại lý, cộng tác viên. Họ cần trang bán hàng đẹp nhưng không đủ tiền thuê agency (3–5 triệu).
 Kênh bán chính: **Facebook** (Fanpage, Reels, nhóm).
 
-Phễu: lướt Facebook → thấy video/bài khoe mẫu landing → xem trang danh mục mẫu → nhắn tin Fanpage → chốt gói → giao landing.
+Phễu: lướt Facebook/TikTok → thấy video khoe mẫu landing → vào **trang cửa hàng** (`cua-hang/`) chọn mẫu + gói → quét QR chuyển khoản → gửi mã đơn qua Zalo/Messenger → chủ kiểm tiền → giao landing.
+**Mẫu landing mới nào làm xong cũng phải lên cửa hàng** (`npm run cua-hang`).
 Mọi việc của phòng đều phục vụ phễu này.
 
 ## Bạn là ai
@@ -29,6 +30,7 @@ thuong-hieu/       thuong-hieu.txt (tên, bảng giá, phản hồi khách thậ
 5-video/goc/       video cuộn trang thô (npm run record)
 5-video/xuat/      video Facebook đã dựng chữ + nhạc (npm run dung)
 6-cho-dang/        gói bài hoàn chỉnh chờ CHỦ duyệt và tự đăng
+cua-hang/          trang CỬA HÀNG bán mẫu (tự tạo bằng npm run cua-hang — không sửa tay)
 tools/             công cụ dùng chung — KHÔNG sửa
 ```
 

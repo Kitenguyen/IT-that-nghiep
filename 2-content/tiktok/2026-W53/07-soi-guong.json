@@ -1,0 +1,37 @@
+{
+  "id": "tt-2026-W53-07-soi-guong",
+  "mau": "my-pham-glow",
+  "kieu": "bang-trang",
+  "khach": { "ten": "Chị Linh · bán serum" },
+  "canh": [
+    { "loai": "hook", "chu": "Khách muốn|soi gương qua điện thoại",
+      "loi": "Có chị muốn khách soi gương qua điện thoại, thấy da mình sáng lên." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Chị bán serum mà khách cứ hỏi thật hay giả" },
+        { "ai": "khach", "chu": "Có người bảo không có trang thì ai tin" },
+        { "ai": "minh", "chu": "Dạ để em làm cho chị một cái landing" },
+        { "ai": "khach", "chu": "Ừ, mà chị muốn khách soi gương được trên đó" },
+        { "ai": "khach", "chu": "Nhìn vào là thấy da mình sáng lên á" },
+        { "ai": "minh", "chu": "Soi… gương ạ?" } ],
+      "loi": "Chị Linh bán serum. Khách cứ hỏi hàng thật hay giả, có người còn bảo: không có trang thì ai tin. Chị nhờ mình làm landing, kèm một yêu cầu: khách phải soi gương được trên đó, nhìn vào là thấy da sáng lên." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Soi gương|trên landing?", "y": [
+        { "chu": "Dán gương lên màn hình", "bo": true },
+        { "chu": "Chỉnh màn hình sáng hết cỡ", "bo": true },
+        { "chu": "Hứa trắng da sau 3 ngày", "bo": true },
+        { "chu": "Thanh kéo trước – sau (ảnh minh hoạ) + thành phần rõ ràng", "chon": true } ],
+      "loi": "Dán gương lên màn hình? Gương đâu mà dán. Chỉnh màn hình sáng hết cỡ? Chói mắt. Hứa trắng da sau ba ngày? Bị phạt đó. Thôi làm thật thà: một thanh kéo trước sau, ghi rõ ảnh minh hoạ, cộng thành phần ghi rõ ràng. Khách tin vì thấy rõ, không phải vì hứa." },
+    { "loai": "phac-thao", "chu": "Phác lên bảng", "khoi": [1, 2, 4, 5, 6], "ghi_chu": [
+        { "khoi": 1, "chu": "Chai serum dưới ánh sáng, sạch sẽ" },
+        { "khoi": 2, "chu": "Nói đúng nỗi lo: da xỉn màu" },
+        { "khoi": 4, "chu": "Thành phần ghi rõ từng chất" },
+        { "khoi": 5, "chu": "Thanh kéo trước – sau (minh hoạ)" },
+        { "khoi": 6, "chu": "Combo mua nhiều tiết kiệm" } ],
+      "loi": "Phác lên bảng. Đầu trang là chai serum dưới ánh sáng, sạch sẽ. Nói đúng nỗi lo da xỉn màu. Thành phần ghi rõ từng chất. Khúc chính là thanh kéo trước sau, kéo qua kéo lại như soi gương, có ghi ảnh minh hoạ. Cuối cùng là combo mua nhiều tiết kiệm." },
+    { "loai": "ket", "nhan": "Landing của chị Linh", "tin": [
+        { "ai": "khach", "chu": "Khách kéo thanh trước sau quá trời luôn em" },
+        { "ai": "khach", "chu": "Giờ không ai hỏi thật giả nữa, hỏi giá thôi" } ],
+      "chu": "Không có gương|mà ai cũng muốn soi",
+      "loi": "Landing xong. Chị Linh kể khách kéo thanh trước sau quá trời. Giờ không ai hỏi thật hay giả nữa, chỉ hỏi giá thôi." }
+  ]
+}

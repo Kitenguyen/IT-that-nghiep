@@ -1,0 +1,40 @@
+{
+  "id": "tt-2026-W53-06-mac-thu-vay",
+  "mau": "thoi-trang-linen",
+  "kieu": "dem",
+  "khach": { "ten": "Chị Hoa · sạp váy ở chợ" },
+  "canh": [
+    { "loai": "hook", "chu": "Khách muốn mặc thử váy|qua màn hình",
+      "loi": "Khách đặt hàng kiểu gì mà muốn mặc thử váy, qua màn hình điện thoại?" },
+    { "loai": "ke", "chu": "Mười năm bán váy ở sạp chợ", "ten": "Sạp váy chị Hoa",
+      "mo_ta": "Khách quen thì có, mà toàn người đi ngang qua chợ. Chợ vắng dần.",
+      "loi": "Chị Hoa bán váy ở sạp chợ mười năm. Điện thoại của chị chỉ biết nghe với gọi. Giờ chợ vắng, ai cũng bảo chị lên mạng mà bán." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Em ơi chị không biết gì về mạng mẽo" },
+        { "ai": "khach", "chu": "Con bé bán bên cạnh bảo chị tìm em" },
+        { "ai": "khach", "chu": "Mà khách mua váy hay hỏi mặc lên ra sao" },
+        { "ai": "khach", "chu": "Chị muốn khách mặc thử được qua điện thoại luôn" },
+        { "ai": "minh", "chu": "Mặc thử… qua điện thoại ạ?" } ],
+      "loi": "Chị nhắn mình, câu đầu tiên: chị không biết gì về mạng mẽo. Câu thứ hai: khách mua váy hay hỏi mặc lên ra sao, nên chị muốn khách mặc thử được qua điện thoại luôn." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Mặc thử|qua màn hình?", "y": [
+        { "chu": "Gửi váy theo tin nhắn", "bo": true },
+        { "chu": "In váy dán lên điện thoại", "bo": true },
+        { "chu": "Bảo khách ra chợ thử", "bo": true },
+        { "chu": "Bấm màu là đổi ảnh váy + bảng size theo cân nặng", "chon": true } ],
+      "loi": "Gửi váy theo tin nhắn? Không gửi được. Dán váy lên màn hình? Hơi kỳ. Bảo khách ra chợ thử? Vậy thôi khỏi lên mạng. Có rồi: bấm màu nào, ảnh váy đổi màu đó. Thêm bảng size theo cân nặng, khỏi hỏi." },
+    { "loai": "phac-thao", "chu": "Vẽ bản thiết kế", "khoi": [1, 2, 3, 6, 9], "ghi_chu": [
+        { "khoi": 1, "chu": "Ảnh mặc lên người, nắng chiều" },
+        { "khoi": 2, "chu": "Kể vì sao linen mặc mát" },
+        { "khoi": 3, "chu": "Bấm màu nào, ảnh đổi màu đó" },
+        { "khoi": 6, "chu": "Mua 2 giảm 10%" },
+        { "khoi": 9, "chu": "Bảng size theo cân nặng, khỏi hỏi" } ],
+      "loi": "Lên bản vẽ. Đầu trang là ảnh váy mặc lên người, nắng chiều. Kể vì sao vải linen mặc mát. Khúc quan trọng nhất: bấm màu nào, ảnh đổi màu đó. Mua hai cái được giảm. Và chỗ đặt hàng có bảng size theo cân nặng, khỏi phải hỏi." },
+    { "loai": "dung", "chu": "Ráp landing thật", "loi": "Rồi mới ráp landing thật, từng khúc." },
+    { "loai": "ket", "tin": [
+        { "ai": "khach", "chu": "Chị bấm thử màu xanh, đẹp hơn ngoài sạp nữa" },
+        { "ai": "khach", "chu": "Có khách đặt mà chị chưa gặp mặt bao giờ" } ],
+      "chu": "Sạp chợ|giờ có thêm cửa trên mạng",
+      "loi": "Gửi link cho chị Hoa. Chị bấm thử màu xanh, rồi nói: đẹp hơn ngoài sạp nữa. Hôm sau có khách đặt, người mà chị chưa gặp mặt bao giờ." }
+  ]
+}

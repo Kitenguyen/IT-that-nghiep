@@ -31,7 +31,18 @@ Mỗi nhận định phải có nguồn hoặc ghi rõ "(suy luận)". Không b�
 | Lời mời nhắn tin rõ, giá đúng bảng giá | /2 |
 | Tuân thủ Điều cấm (không bịa đánh giá/số liệu, có "(Câu chuyện minh hoạ)"), chính tả | /2 |
 
-Viết `1-insight/<tuan-nay>/danh-gia-content.md`: bảng điểm từng bài, 1–2 câu nhận xét cụ thể + gợi ý sửa.
+Bảng trên dành cho **bài Facebook** (có CTA). **Kịch bản TikTok** (`2-content/tiktok/<tuan>/*.json`) KHÔNG có CTA —
+cố ý như vậy, không trừ điểm vì thiếu lời mời. Chấm TikTok theo thang riêng:
+
+| Tiêu chí TikTok | Điểm |
+|---|---|
+| Hook 2 giây đầu lạ, khiến người ta muốn biết tiếp | /2 |
+| Câu chuyện đời thường, nỗi khó thật của người bán; yêu cầu của khách đủ quái và đáng nhớ | /2 |
+| Có câu tủ đúng nguyên văn; phần vò đầu buồn cười; phác thảo chi tiết, mỗi ghi chú gắn với yêu cầu | /2 |
+| Khác hẳn các kịch bản trong `2-content/tiktok/da-dung.md` (câu chuyện, yêu cầu, thứ tự cảnh, kiểu dựng) | /2 |
+| Không CTA/không link/không nói giá kiểu chào hàng; nói "landing" không nói "web"; có "(Câu chuyện minh hoạ)" | /2 |
+
+Viết `1-insight/<tuan-nay>/danh-gia-content.md`: bảng điểm từng bài (Facebook và TikTok tách 2 bảng), 1–2 câu nhận xét cụ thể + gợi ý sửa.
 - Bài **dưới 7 điểm** hoặc vi phạm Điều cấm: thêm việc `- [ ] @content Sửa <file> theo đánh giá — 1-insight/<tuan>/danh-gia-content.md (giao bởi @nghien-cuu, <ngày>)`.
 - Cuối tuần sau, khi chủ ghi kết quả đăng thật vào `1-insight/ket-qua-dang.txt` (lượt xem, tin nhắn), đối chiếu điểm chấm với kết quả thật để chấm chuẩn hơn.
 

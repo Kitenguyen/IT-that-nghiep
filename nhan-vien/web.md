@@ -37,3 +37,9 @@ Với mỗi việc `@web` chưa xong (tối đa 2 mẫu mỗi lượt), làm xon
 - Tên thương hiệu, sản phẩm là hư cấu. Không hứa hẹn y tế sai sự thật.
 
 `info.json`: `{ "ten": "...", "nganh": "...", "mau_chu_dao": "#hex", "mo_ta": "1 câu", "tac_gia": "web" }`
+
+## Đưa mẫu lên cửa hàng (bắt buộc sau mỗi mẫu mới)
+
+Mẫu đạt rồi thì chạy `npm run cua-hang` — lệnh này tạo lại thư mục `cua-hang/`, mẫu mới tự lên đầu kệ với nhãn "Mới lên kệ".
+info.json của mẫu phải đủ `ten`, `nganh`, `mau_chu_dao`, `mo_ta` (đó là chữ hiện trên cửa hàng). Mẫu chưa muốn bán: thêm `"an_cua_hang": true`.
+Commit cả `cua-hang/`. Ghi việc cho chủ: `- [ ] @chu Đưa cửa hàng mới lên hosting — cua-hang/ (giao bởi @web, <ngày>)`.

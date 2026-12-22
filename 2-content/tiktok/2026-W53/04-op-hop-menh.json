@@ -1,0 +1,41 @@
+{
+  "id": "tt-2026-W53-04-op-hop-menh",
+  "mau": "phu-kien-dien-thoai",
+  "kieu": "dien-anh",
+  "khach": { "ten": "Em Quân · ốp lưng sinh viên" },
+  "canh": [
+    { "loai": "hook", "chu": "Bán ốp lưng|bị nghi lừa đảo",
+      "loi": "Bán cái ốp lưng tám mươi chín nghìn, mà bị khách hỏi: shop có lừa đảo không đó?" },
+    { "loai": "ke", "chu": "Bình luận dưới bài của Quân…", "ten": "Một khách lạ",
+      "mo_ta": "Shop có trang bán hàng không? Hay chỉ có mỗi cái nick này rồi nhận tiền?",
+      "loi": "Quân là sinh viên, bán ốp lưng ở ký túc xá. Đăng bài lên mạng, khách hỏi một câu đau điếng: có trang bán hàng không, hay chỉ có cái nick này?" },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Anh ơi em cần một cái trang cho khách tin" },
+        { "ai": "khach", "chu": "Em sinh viên, ít tiền lắm anh" },
+        { "ai": "minh", "chu": "Từ hai trăm cá thôi em" },
+        { "ai": "khach", "chu": "Vậy em muốn khách vào là biết ốp nào hợp mệnh" },
+        { "ai": "khach", "chu": "Khách em ai cũng hỏi màu nào hợp mệnh á" },
+        { "ai": "minh", "chu": "Hợp… mệnh hả em?" } ],
+      "loi": "Quân nhắn mình, bảo em sinh viên, ít tiền. Hai trăm cá thôi em. Xong Quân ra đề: khách vào trang phải biết ốp nào hợp mệnh, vì khách của em, ai cũng hỏi câu đó." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Ốp lưng|mà xem mệnh?", "y": [
+        { "chu": "Mời thầy về livestream", "bo": true },
+        { "chu": "Bắt khách khai giờ sinh", "bo": true },
+        { "chu": "Bán ốp kèm la bàn", "bo": true },
+        { "chu": "5 nút Kim Mộc Thuỷ Hoả Thổ, bấm là đổi màu ốp", "chon": true } ],
+      "loi": "Mời thầy về livestream? Không có tiền. Bắt khách khai giờ sinh? Khách chạy mất. Bán ốp kèm la bàn? Thôi. Đơn giản thôi: năm cái nút, Kim, Mộc, Thuỷ, Hoả, Thổ, bấm là đổi màu ốp. Chọn cho vui, hợp mắt là chính." },
+    { "loai": "phac-thao", "chu": "Bản phác trên giấy kraft", "khoi": [1, 2, 3, 4, 5], "ghi_chu": [
+        { "khoi": 1, "chu": "Ốp nằm giữa, đánh đèn như phim" },
+        { "khoi": 2, "chu": "Chọn dòng máy: thấy máy mình có mẫu" },
+        { "khoi": 3, "chu": "5 nút mệnh, bấm là đổi màu" },
+        { "khoi": 4, "chu": "Thả rơi thử (ảnh minh hoạ)" },
+        { "khoi": 5, "chu": "Mua 2 freeship, mua 3 rẻ hơn" } ],
+      "loi": "Lên bản phác. Đầu trang là cái ốp, đánh đèn như quảng cáo phim. Tiếp theo khách chọn dòng máy, thấy máy mình có mẫu là yên tâm. Rồi tới năm nút mệnh, bấm là đổi màu. Một khúc thả rơi thử cho thấy chống sốc. Cuối cùng là combo, mua hai được freeship." },
+    { "loai": "dung", "chu": "Rồi mới ráp landing", "loi": "Giờ mới bắt tay ráp landing." },
+    { "loai": "ket", "tin": [
+        { "ai": "khach", "chu": "Anh ơi khách bấm nút mệnh vui lắm" },
+        { "ai": "khach", "chu": "Giờ ai hỏi uy tín không, em gửi link là xong" } ],
+      "chu": "Từ nghi ngờ|thành bấm đặt",
+      "loi": "Landing xong, Quân gửi link. Giờ ai hỏi có lừa đảo không, em chỉ gửi đúng một cái link. Khách bấm nút mệnh, cười một cái, rồi đặt." }
+  ]
+}

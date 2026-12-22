@@ -1,0 +1,38 @@
+{
+  "id": "tt-2026-W53-08-ru-con",
+  "mau": "me-be-mam",
+  "kieu": "dien-anh",
+  "khach": { "ten": "Chị Mai · đồ mẹ và bé" },
+  "canh": [
+    { "loai": "hook", "chu": "Hai giờ sáng|vừa ru con|vừa trả lời khách",
+      "loi": "Hai giờ sáng. Một tay ru con, một tay trả lời khách. Đó là chị Mai." },
+    { "loai": "tin-nhan", "trang_thai": "2 giờ 07 sáng", "tin": [
+        { "ai": "khach", "chu": "Em ơi chị bán địu em bé" },
+        { "ai": "khach", "chu": "Đêm nào cũng trả lời tin nhắn tới sáng" },
+        { "ai": "khach", "chu": "Tay bế con tay gõ, tin trôi mất hết" },
+        { "ai": "khach", "chu": "Chị muốn có cái trang ru được con chị ngủ" },
+        { "ai": "khach", "chu": "Để chị còn rảnh tay mà ngủ" },
+        { "ai": "minh", "chu": "Ru… được em bé ạ?" } ],
+      "loi": "Chị bán địu em bé. Đêm nào cũng trả lời tin nhắn tới sáng, tay bế con, tay gõ, tin trôi mất hết. Chị nhắn mình lúc hai giờ sáng: em làm cho chị cái trang ru được con chị ngủ, để chị còn rảnh tay." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Landing|ru em bé ngủ?", "y": [
+        { "chu": "Cài nhạc ru con vào trang", "bo": true },
+        { "chu": "Làm trang rung rung như võng", "bo": true },
+        { "chu": "Đọc truyện cổ tích trên trang", "bo": true },
+        { "chu": "Không ru được con — nhưng khách tự xem, tự đặt, mẹ được ngủ", "chon": true } ],
+      "loi": "Cài nhạc ru con vào trang? Khách giật mình. Làm trang rung như võng? Chóng mặt. Khoan, ru con thì mình chịu. Nhưng nếu khách tự xem, tự đặt, chị không phải trả lời từng tin, thì người được ngủ là chị." },
+    { "loai": "phac-thao", "chu": "Bản phác lúc nửa đêm", "khoi": [1, 2, 3, 5, 8], "cao_khoi": 760, "ghi_chu": [
+        { "khoi": 1, "chu": "Màu dịu, nhìn là thấy êm" },
+        { "khoi": 2, "chu": "Kể đúng nỗi mệt của mẹ" },
+        { "khoi": 3, "chu": "4 tư thế địu bằng hình, khỏi hỏi" },
+        { "khoi": 5, "chu": "Combo + quà tặng ghi rõ" },
+        { "khoi": 8, "chu": "Đặt hàng bằng một ngón cái" } ],
+      "loi": "Lên bản phác. Màu dịu, nhìn là thấy êm. Kể đúng nỗi mệt của mẹ bỉm. Bốn tư thế địu vẽ bằng hình, khách khỏi phải hỏi. Combo với quà tặng ghi rõ ràng. Và chỗ đặt hàng làm thật to, bấm bằng một ngón tay cái, vì tay kia còn bế con." },
+    { "loai": "dung", "chu": "Ráp landing, từng khúc", "loi": "Rồi mới ráp landing, từng khúc một." },
+    { "loai": "ket", "tin": [
+        { "ai": "khach", "chu": "Đêm qua chị ngủ được một mạch tới sáng em ạ" },
+        { "ai": "khach", "chu": "Khách tự xem tự đặt, chị dậy mới trả lời" } ],
+      "chu": "Không ru được con|nhưng ru được mẹ",
+      "loi": "Một tuần sau chị Mai nhắn: đêm qua chị ngủ một mạch tới sáng. Khách tự xem, tự đặt, chị dậy rồi mới trả lời." }
+  ]
+}

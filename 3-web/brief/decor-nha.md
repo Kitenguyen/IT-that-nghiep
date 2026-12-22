@@ -13,3 +13,7 @@ Phong cách: màu, font, cảm giác
 1. Khối "3 chế độ ánh sáng" (vàng ấm / trắng / vàng dịu) đổi màu ảnh đèn khi bấm — cho khách hình dung đặt ở phòng mình.
 2. Khối gợi ý không gian: ảnh đèn ở bàn làm việc / đầu giường / kệ sách, mỗi ảnh một câu ngắn gợi cảm xúc.
 3. Khối "quà tặng" làm nổi: hộp giấy đẹp sẵn, gợi ý mua tặng dịp tân gia / sinh nhật, kèm thiệp ghi tên theo yêu cầu.
+
+Yêu cầu quái của khách (từ kịch bản TikTok 2026-W53 #5 — PHẢI có trên trang):
+4. Ngay đầu trang có một CÔNG TẮC ĐÈN thật to: bấm là ảnh đèn sáng lên, cả khối đầu trang chuyển sang ánh vàng ấm (khách "bật đèn
+   trên điện thoại"). Khối 3 chế độ ánh sáng ở điểm nhấn 1 giữ nguyên.

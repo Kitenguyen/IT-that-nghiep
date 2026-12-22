@@ -13,3 +13,7 @@ Phong cách: màu, font, cảm giác
 1. Khối "chọn dòng máy" dạng nút bấm (iPhone / Samsung / Oppo / Xiaomi) đổi ảnh ốp tương ứng — cho khách thấy máy mình có mẫu.
 2. Khối demo chống sốc: 3 ô icon (chống sốc góc / chống trầy / chống bám vân tay) kèm 1 GIF/ảnh thả rơi (ghi "Nội dung mẫu").
 3. Combo bậc thang giá: mua 1 / mua 2 / mua 3 càng nhiều càng rẻ, kèm thanh "freeship từ 2 món" để đẩy tăng giỏ.
+
+Yêu cầu quái của khách (từ kịch bản TikTok 2026-W53 #4 — PHẢI có trên trang):
+4. Khối "Chọn màu ốp hợp mệnh": 5 nút Kim / Mộc / Thuỷ / Hoả / Thổ, bấm là đổi ảnh ốp màu tương ứng (Kim: trắng-bạc, Mộc: xanh lá,
+   Thuỷ: xanh dương-đen, Hoả: đỏ-hồng, Thổ: vàng-nâu), ghi nhỏ "Chọn cho vui thôi — hợp mắt là chính".
