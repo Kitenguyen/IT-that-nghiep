@@ -1,19 +1,19 @@
 # Content TikTok — mẫu thoi-trang-linen (MAISON LIN – Hè dịu dàng)
 
 > Người xem: **chủ shop thời trang nữ** bán qua Facebook, TikTok Shop, Zalo.
-> Mục tiêu: họ nhắn tin đặt làm landing từ 200k. Video quay màn hình cuộn mẫu `videos/thoi-trang-linen.mp4`.
+> Mục tiêu: họ nhắn tin đặt làm landing từ 200 cá. Video quay màn hình cuộn mẫu `videos/thoi-trang-linen.mp4`.
 
 ---
 
-## Kịch bản 1 — So sánh giá (agency vs 200k)
+## Kịch bản 1 — So sánh giá (agency vs 200 cá)
 
-**Hook (0–3s, chữ to trên màn hình):** "Shop thời trang bỏ 4 triệu thuê web — mà đây chỉ 200k."
+**Hook (0–3s, chữ to trên màn hình):** "Shop thời trang bỏ 4 triệu thuê web — mà đây chỉ 200 cá."
 
 **Lời thoại / chữ chạy theo đoạn cuộn:**
 - (cuộn hero tràn viền) "Ảnh lớn kiểu tạp chí, chữ in hoa giãn rộng — nhìn là thấy đẳng cấp."
 - (dừng ở khối chọn màu) "Khách bấm đổi màu là ảnh váy đổi theo, chọn luôn size tại trang."
 - (cuộn bảng size) "Có cả bảng size + hướng dẫn đo, khỏi lo khách inbox hỏi size."
-- "Tất cả 200k, giao trong ngày — không phải chờ agency 2 tuần."
+- "Tất cả 200 cá, giao trong ngày — không phải chờ agency 2 tuần."
 
 **CTA cuối:** "Shop thời trang nào muốn mẫu này, nhắn mình 'linen' nha."
 

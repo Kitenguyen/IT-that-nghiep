@@ -2,7 +2,7 @@
 
 ## Công ty làm gì
 
-Bán **landing page bán hàng giá rẻ (từ 200k)** cho người bán online nhỏ lẻ: shop Facebook, mẹ bỉm bán hàng,
+Bán **landing page bán hàng giá rẻ (từ 200 cá)** cho người bán online nhỏ lẻ: shop Facebook, mẹ bỉm bán hàng,
 người bán TikTok Shop, đại lý, cộng tác viên. Họ cần trang bán hàng đẹp nhưng không đủ tiền thuê agency (3–5 triệu).
 Kênh bán chính: **Facebook** (Fanpage, Reels, nhóm).
 

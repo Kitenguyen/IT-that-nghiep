@@ -4,8 +4,8 @@
 //   Cảnh 3  Bước 2 Viết code— mã nguồn thật của trang hiện ra (tua nhanh)
 //   Cảnh 4  Bước 3 Ráp giao diện — các khối trang hiện dần từ khung xám thành trang thật
 //   Cảnh 5  Bước 4 Chạy thử — điền form đặt hàng và bấm gửi
-//   Cảnh 6  Bước 5 Bàn giao — trang hoàn chỉnh + dấu "chỉ từ 200k" (npm run dung chèn chữ CTA)
-// Cách dùng:  npm run hau-truong -- <ten-mau> [giay=38]
+//   Cảnh 6  Bước 5 Bàn giao — trang hoàn chỉnh + dấu "chỉ từ 200 cá" (npm run dung chèn chữ CTA)
+// Cách dùng:  npm run hau-truong -- <ten-mau> [giay=45]
 // Kết quả :   5-video/goc/<ten-mau>-hau-truong.mp4   → dựng tiếp: npm run dung -- <ten-mau>-hau-truong --hook ... --cta ... --giong ...
 import { chromium } from 'playwright-core';
 import { spawnSync } from 'node:child_process';
@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const slug = process.argv[2];
-const seconds = Number(process.argv[3] || 38);
+const seconds = Number(process.argv[3] || 45);
 if (!slug) { console.error('Thiếu tên mẫu. Ví dụ: npm run hau-truong -- noel-qua-tang'); process.exit(1); }
 const pagePath = join(root, '3-web', 'mau', slug, 'index.html');
 if (!existsSync(pagePath)) { console.error(`Không thấy ${pagePath}`); process.exit(1); }
@@ -72,12 +72,17 @@ body{font-family:'Be Vietnam Pro',sans-serif;color:#fff;background:radial-gradie
   <div id="lines"></div><div id="speed">TUA NHANH ×60</div><div id="code"><pre></pre></div></div>
 <div id="phone" class="box"><div id="notch"></div><div id="screen"><iframe src="/3-web/mau/${slug}/index.html"></iframe></div></div>
 <div id="finger"></div>
-<div id="sticker">CHỈ TỪ<br>200K<small>giao nhanh</small></div>
+<div id="sticker">CHỈ TỪ<br>200 CÁ<small>giao nhanh</small></div>
 <script>
-const T = ${seconds}, k = T / 38;
-// mốc cảnh (giây, theo bản 38s rồi co giãn)
-const S = { brief: 4*k, code: 9*k, build: 17*k, demo: 25*k, done: 32*k };
-const STEPS = [[S.brief,'BƯỚC 1','Đọc đề bài của shop'],[S.code,'BƯỚC 2','Viết code từng dòng'],[S.build,'BƯỚC 3','Ráp giao diện'],[S.demo,'BƯỚC 4','Chạy thử đặt hàng'],[S.done,'BƯỚC 5','Bàn giao cho khách ✔']];
+const T = ${seconds}, k = T / 45;
+// mốc cảnh (giây, theo bản 45s rồi co giãn) — khớp --moc 0,7,11,17,25,33
+const S = { brief: 7*k, code: 11*k, build: 17*k, demo: 25*k, done: 33*k };
+const STEPS = [[S.brief,'BƯỚC 1','Nghe shop kể đề bài'],[S.code,'BƯỚC 2','Code chay từng dòng'],[S.build,'BƯỚC 3','Ráp từng khúc'],[S.demo,'BƯỚC 4','Test như khách thật'],[S.done,'BƯỚC 5','Lên sóng ✔']];
+// dừng ngắm từng điểm rồi mới trượt sang điểm sau (giữ ~45% thời gian mỗi đoạn)
+const tour = (p, stops) => { const n = stops.length; if (n < 2) return stops[0] || 0; p = clamp(p/.92);
+  const seg = 1/(n-1), i = Math.min(n-2, Math.floor(p/seg)), q = (p - i*seg)/seg;
+  return stops[i] + (stops[i+1]-stops[i]) * ease(clamp((q-.45)/.55)); };
+let openStops = [0], endStops = [0];
 const ease = x => x<=0?0:x>=1?1:(x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2);
 const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const $ = s => document.querySelector(s);
@@ -94,6 +99,10 @@ window.setup = async () => {
   maxScroll = doc.documentElement.scrollHeight - win.innerHeight;
   blocks = [...doc.querySelectorAll('header, section, footer')].filter(e => !e.parentElement.closest('section, header, footer') && e.offsetHeight > 30);
   blocks.forEach(b => b._top = b.getBoundingClientRect().top + win.scrollY);
+  // khúc có ảnh sản phẩm (bỏ khúc đầu trang) → điểm dừng ngắm
+  const pics = blocks.slice(1).filter(b => b.querySelector('img') && b.tagName !== 'FOOTER').map(b => Math.min(maxScroll, Math.max(0, b._top - 20)));
+  openStops = [0, ...pics.slice(0, 2)];
+  endStops = [0, ...pics.slice(0, 4)];
   form = doc.querySelector('form');
   if (form) inputs = [...form.querySelectorAll('input, textarea, select')].filter(e => !['hidden','submit','button','checkbox','radio'].includes(e.type) && e.offsetParent);
   src = await (await fetch('/3-web/mau/${slug}/index.html')).text();
@@ -130,7 +139,7 @@ window.render = (t) => {
   [...$('#brief').querySelectorAll('p')].forEach((p,i) => p.style.opacity = clamp((t - S.brief - .4 - i*.7*k)/.3));
   // cảnh 1: thành phẩm cuộn nhanh
   if (t < S.brief) { blocks.forEach(b => { b.style.opacity=''; b.style.filter=''; b.style.transform=''; b.style.outline=''; });
-    win.scrollTo(0, ease(clamp(t/S.brief)) * maxScroll * .6); }
+    win.scrollTo(0, tour(t/S.brief, openStops)); }
   // cảnh 3: code
   if (t >= S.code && t < S.build) { const p = ease(clamp((t-S.code)/(S.build-S.code-.4))); const n = Math.max(1, Math.round(src.length*p));
     const part = src.slice(Math.max(0, n-2600), n); $('#code pre').innerHTML = hl(part) + '<span id="caret"></span>';
@@ -161,7 +170,8 @@ window.render = (t) => {
       if (!submitted && t >= at) { submitted = true; try { form.requestSubmit(btn || undefined); } catch (e) { form.dispatchEvent(new Event('submit', {cancelable:true})); } } } }
   // cảnh 6: bàn giao
   const sk = $('#sticker'); const sp = ease(clamp((t - S.done - .6)/.4)); sk.style.opacity = sp; sk.style.transform = 'rotate(8deg) scale('+(.6+.4*sp)+')';
-  if (t >= S.done) { const p = clamp((t-S.done)/(T-S.done)); win.scrollTo(0, p < .12 ? win.scrollY*(1-p/.12) : ease((p-.12)/.88)*maxScroll*.35); }
+  if (t >= S.done) { const p = clamp((t-S.done)/(T-S.done)); if (p < .08) { if (!window._fromY) window._fromY = win.scrollY; win.scrollTo(0, window._fromY*(1-ease(p/.08))); }
+    else win.scrollTo(0, tour((p-.08)/.92, endStops)); }
 };
 </script></body></html>`;
 

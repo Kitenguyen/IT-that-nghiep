@@ -1,19 +1,19 @@
 # Content TikTok — mẫu my-pham-glow (LUMIÈRE Glow Serum)
 
 > Người xem: **chủ shop mỹ phẩm / skincare** bán qua Facebook, TikTok Shop, Zalo.
-> Mục tiêu: họ nhắn tin đặt làm landing từ 200k. Video quay màn hình cuộn mẫu `videos/my-pham-glow.mp4`.
+> Mục tiêu: họ nhắn tin đặt làm landing từ 200 cá. Video quay màn hình cuộn mẫu `videos/my-pham-glow.mp4`.
 
 ---
 
-## Kịch bản 1 — So sánh giá (agency vs 200k)
+## Kịch bản 1 — So sánh giá (agency vs 200 cá)
 
-**Hook (0–3s, chữ to trên màn hình):** "Landing mỹ phẩm 5 triệu và 200k — khác nhau chỗ nào?"
+**Hook (0–3s, chữ to trên màn hình):** "Landing mỹ phẩm 5 triệu và 200 cá — khác nhau chỗ nào?"
 
 **Lời thoại / chữ chạy theo đoạn cuộn:**
 - (cuộn qua hero bóng bẩy) "Cũng ánh kim chạy qua chữ, cũng chai serum long lanh…"
 - (cuộn tới khối trước–sau) "Cũng có thanh kéo trước–sau cho khách tự xem kết quả."
 - (cuộn tới combo + form) "Cũng đủ combo giá, form đặt hàng, đếm ngược khuyến mãi."
-- "Khác nhau? Một bên bạn chờ 2 tuần + 5 triệu. Bên này 200k, nhận trong ngày."
+- "Khác nhau? Một bên bạn chờ 2 tuần + 5 triệu. Bên này 200 cá, nhận trong ngày."
 
 **CTA cuối:** "Thả 'serum' để mình gửi mẫu này về cho shop bạn nha."
 

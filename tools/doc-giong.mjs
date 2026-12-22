@@ -4,7 +4,7 @@
 //   npm run giong -- <file-loi.txt> [file-ra.wav] --moc 0,4,9,17,25,32  đọc THEO CẢNH: các đoạn cách nhau 1 dòng trống,
 //        đoạn thứ i bắt đầu đúng giây thứ i trong --moc (dùng cho video hậu trường: mốc 0,4,9,17,25,32 với video 38 giây)
 //   Thêm --giong "Tên giọng" để đổi giọng (mặc định Hải Đăng).
-//   Lời đọc: viết số và ký hiệu thành chữ ("hai trăm nghìn", không viết "200k"). Giọng đọc khoảng 4 chữ/giây.
+//   Lời đọc: viết số và ký hiệu thành chữ ("hai trăm cá", không viết "200 cá"). Giọng đọc khoảng 4 chữ/giây.
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';

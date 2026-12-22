@@ -2,6 +2,7 @@
 // Cách dùng:
 //   npm run dung -- <ten-mau> --hook "Dòng 1|Dòng 2" --cta "Nhắn tin|nhận mẫu này" [--ten ban-a] [--nhac duong/dan.mp3]
 //   Thêm giọng đọc: --giong 5-video/xuat/loi-xxx.wav  (tạo bằng npm run giong -- loi-xxx.txt)
+//   Nhạc riêng đoạn mở đầu (lễ, mùa vụ): --nhac-dau thuong-hieu/nhac/le/noel-01.mp3 [--dau-giay 7]
 //   Dấu | để xuống dòng, mỗi dòng tối đa ~20 ký tự. Không có --nhac thì lấy file nhạc đầu tiên trong thuong-hieu/nhac/ (nếu có).
 // Đầu vào : 5-video/goc/<ten-mau>.mp4  (tạo bằng npm run record -- <ten-mau>)
 // Đầu ra  : 5-video/xuat/<ten-mau>-<ten>.mp4  và  .jpg (ảnh bìa)
@@ -16,7 +17,7 @@ const [slug, ...rest] = process.argv.slice(2);
 const opt = {};
 for (let i = 0; i < rest.length; i += 2) opt[rest[i].replace(/^--/, '')] = rest[i + 1];
 if (!slug || !opt.hook || !opt.cta) {
-  console.error('Thiếu tham số. Ví dụ: npm run dung -- my-pham-glow --hook "Landing 200k|đẹp thế này?" --cta "Nhắn tin|nhận mẫu"');
+  console.error('Thiếu tham số. Ví dụ: npm run dung -- my-pham-glow --hook "Landing 200 cá|đẹp thế này?" --cta "Nhắn tin|nhận mẫu"');
   process.exit(1);
 }
 const src = join(root, '5-video', 'goc', `${slug}.mp4`);
@@ -69,11 +70,31 @@ const args = ['-y', '-loglevel', 'error', '-i', src];
 const graph = [`[0:v]${vf}[v]`];
 const mix = [];
 let idx = 1;
-if (music) {
-  args.push('-stream_loop', '-1', '-i', music);
-  graph.push(`[${idx}:a]volume=0.35,atrim=0:${dur.toFixed(2)},afade=t=in:d=1,afade=t=out:st=${(dur - 2).toFixed(2)}:d=2[m]`);
-  mix.push('[m]'); idx++;
+// --nhac-dau <file> [--dau-giay 7]: nhạc riêng cho đoạn mở đầu (vd nhạc Noel), rồi chuyển mềm sang nhạc thương hiệu.
+const intro = opt['nhac-dau'] ? resolve(opt['nhac-dau']) : null;
+if (intro && !existsSync(intro)) { console.error(`Không thấy file nhạc đoạn đầu: ${intro}`); process.exit(1); }
+const D = Math.min(Number(opt['dau-giay'] || 7), dur);
+const D2 = dur.toFixed(2);
+if (intro) {
+  args.push('-stream_loop', '-1', '-i', intro);
+  const fadeAt = Math.max(0, D - 0.5).toFixed(2);
+  graph.push(`[${idx}:a]volume=0.35,atrim=0:${(D + 1.5).toFixed(2)},afade=t=in:d=0.5,afade=t=out:st=${fadeAt}:d=2,apad,atrim=0:${D2}[mi]`);
+  idx++;
 }
+if (music && (!intro || D < dur - 1)) {
+  // bài nhạc thường tự nhỏ dần ở 3–4 giây cuối → bỏ đoạn đó rồi mới lặp, để cuối video không bị im
+  const mp = spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=sample_rate:format=duration', '-of', 'json', music], { encoding: 'utf8' });
+  let L = 0, sr = 44100; try { const j = JSON.parse(mp.stdout); L = Number(j.format.duration); sr = Number(j.streams[0].sample_rate) || sr; } catch {}
+  const keep = L > 16 ? L - 6 : L;
+  args.push('-i', music);
+  const start = intro ? Math.max(0, D - 0.5) : 0;
+  const loop = keep ? `atrim=0:${keep.toFixed(2)},asetpts=N/SR/TB,aloop=loop=-1:size=${Math.round(keep * sr)},` : '';
+  graph.push(`[${idx}:a]${loop}volume=0.35,atrim=0:${(dur - start).toFixed(2)},afade=t=in:d=${intro ? 2 : 1}` +
+    (start ? `,adelay=${Math.round(start * 1000)}:all=1` : '') + `,apad,atrim=0:${D2},afade=t=out:st=${(dur - 2).toFixed(2)}:d=2[mm]`);
+  idx++;
+  if (intro) graph.push('[mi][mm]amix=inputs=2:duration=first:normalize=0[m]'); else graph.push('[mm]anull[m]');
+  mix.push('[m]');
+} else if (intro) { graph.push('[mi]anull[m]'); mix.push('[m]'); }
 if (voice) {
   args.push('-i', voice);
   graph.push(`[${idx}:a]adelay=500|500,volume=1.6,apad,atrim=0:${dur.toFixed(2)}[g]`);

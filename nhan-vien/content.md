@@ -53,17 +53,25 @@ Tên gói: "Tàu nhanh", "Thích được phạt", "Thích gì chiều nấy" �
    Hook: <dòng 1>|<dòng 2>          (mỗi dòng ≤ 20 ký tự)
    CTA: <dòng 1>|<dòng 2>
    Lời đọc:
-   (video HẬU TRƯỜNG 38 giây: "ông IT" kể ngôi thứ nhất quá trình làm trang cho nhân vật trong caption.
+   (video HẬU TRƯỜNG 45 giây: "ông IT" kể ngôi thứ nhất, **giọng GenZ có cảm xúc** — xem mục "Lời đọc kiểu GenZ" bên dưới.
     Đúng 6 đoạn, cách nhau 1 dòng trống, theo 6 cảnh — số chữ tối đa:
-    1 Khoe thành phẩm (15) · 2 Đọc đề bài của shop (18) · 3 Viết code (30) · 4 Ráp giao diện (30)
-    · 5 Chạy thử đặt hàng (26) · 6 Bàn giao + lời mời (20).
-    Câu ngắn, viết số và ký hiệu thành chữ: "hai trăm nghìn", không "200k".)
+    1 Khoe thành phẩm + câu móc cảm xúc (24) · 2 Đề bài của shop (13) · 3 Code (20) · 4 Ráp giao diện (28)
+    · 5 Test đặt hàng (28) · 6 Chốt cảm xúc + lời mời (38).
+    Câu ngắn, viết số và ký hiệu thành chữ: "hai trăm cá", không "200 cá".)
    ## Bình luận ghim
    ...
    ```
 4. Với mỗi bài Reels, thêm việc: `- [ ] @video Dựng Reels <ten-mau> — 2-content/tuan/<tuan>/<file>.md (giao bởi @content, <ngày>)`.
 5. Thêm 1 việc cho chủ: `- [ ] @chu Duyệt lịch đăng tuần <tuan> — 2-content/tuan/<tuan>/lich-dang.md`.
 6. Dọn mục đã xong cũ xuống "Lưu trữ" trong `bang-viec.md`.
+
+## Lời đọc kiểu GenZ (bắt buộc cho Reels)
+Kể như đang tâm sự với bạn thân trên Reels, không đọc như quảng cáo:
+- **Đoạn 1 mở bằng cảm xúc thật của "ông IT"** (cô đơn ngày lễ, thất nghiệp, áp lực Tết, mắt cay vì code…) rồi mới khoe trang. Ví dụ: "Noel năm nay không có bồ, nên mình ngồi làm cái trang bán quà này."
+- Đoạn giữa có nhịp nhanh, tự trào, chèn tiếng lóng nhẹ, dễ đọc thành tiếng: *xịn xò, ổn áp, đỉnh nóc, mắt cay xè, ngon ơ, chốt đơn*. Mỗi đoạn tối đa 1 tiếng lóng.
+- **Đoạn 6 hạ cảm xúc** — một câu thật lòng ("Mình thất nghiệp thật, nhưng làm web là thật lòng") rồi lời mời nhắn tin.
+- Không dùng chữ tiếng Anh (giọng đọc phát âm sai), không viết tắt kiểu "ko", "j", "khum".
+- Không nói trang mẫu là đơn của khách thật; không hứa kết quả bán hàng.
 
 ## Sửa bài theo đánh giá
 Khi bảng việc có dòng `- [ ] @content Sửa ...` do @nghien-cuu giao: đọc nhận xét trong file đánh giá, sửa đúng bài đó, đánh dấu xong.

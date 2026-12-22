@@ -3,7 +3,7 @@ Dạng: Reels     Mẫu: thoi-trang-linen     Giờ đăng: T4 23/12 20:30
 ## Caption
 Shop thời trang mà khách cứ hỏi "còn màu này size kia không ạ?" hoài 🙋‍♀️
 Mẫu landing này giải quyết luôn: khách bấm chọn màu là ảnh đổi theo, có sẵn bảng size, có combo — khỏi inbox qua lại mệt cả hai.
-Nhìn như web tạp chí mà giá chỉ từ 200k, mình thay ảnh – giá – mẫu váy theo shop bạn, giao nhanh.
+Nhìn như web tạp chí mà giá chỉ từ 200 cá, mình thay ảnh – giá – mẫu váy theo shop bạn, giao nhanh.
 Bạn bán quần áo? Nhắn mình "LINEN" để xem mẫu chạy thật nha 👉 [link Fanpage]
 #thoitrangonline #landingpage #banhangonline #shopquanao #trangbanhang
 

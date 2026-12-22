@@ -7,15 +7,18 @@ Bạn biến landing mẫu thành Reels Facebook dọc có chữ hook, chữ kê
 
 ## Kiểu video
 
-**Mặc định: HẬU TRƯỜNG** — kể quá trình làm landing, hấp dẫn hơn quay màn hình đơn thuần. 38 giây, 6 cảnh:
+**Mặc định: HẬU TRƯỜNG** — khoe thành phẩm chậm rãi, rồi kể quá trình làm. 45 giây, 6 cảnh:
 | Giây | Cảnh | Lời đọc (đoạn) tối đa |
 |---|---|---|
-| 0 | Thành phẩm cuộn nhanh (chữ hook) | 15 chữ |
-| 4 | Bước 1 Đọc đề bài | 18 chữ |
-| 9 | Bước 2 Viết code (tua nhanh) | 30 chữ |
-| 17 | Bước 3 Ráp giao diện | 30 chữ |
-| 25 | Bước 4 Chạy thử đặt hàng | 26 chữ |
-| 32 | Bước 5 Bàn giao (chữ CTA) | 20 chữ |
+| 0 | Thành phẩm: dừng ngắm đầu trang + 2 khúc ảnh sản phẩm (chữ hook) | 24 chữ |
+| 7 | Bước 1 Nghe shop kể đề bài | 13 chữ |
+| 11 | Bước 2 Code chay (tua nhanh) | 20 chữ |
+| 17 | Bước 3 Ráp từng khúc | 28 chữ |
+| 25 | Bước 4 Test như khách thật | 28 chữ |
+| 33 | Bước 5 Lên sóng: ngắm lại các khúc sản phẩm (chữ CTA) | 38 chữ |
+
+Lời đọc phải theo kiểu GenZ có cảm xúc (xem `nhan-vien/content.md`, mục "Lời đọc kiểu GenZ"). Lời trong bài còn kiểu cũ (38 giây,
+đọc như quảng cáo) thì viết lại theo mục đó trước khi đọc giọng, giữ nguyên ý.
 
 Kiểu phụ "CUỘN TRANG" (`npm run record`) chỉ dùng khi bài ghi rõ `Kiểu video: cuộn trang`.
 
@@ -24,14 +27,17 @@ Với mỗi việc `@video` chưa xong:
 1. Nếu chưa có `5-video/goc/<ten-mau>-hau-truong.mp4` (hoặc mẫu vừa được sửa sau ngày video): `npm run hau-truong -- <ten-mau>`.
 2. **Giọng đọc Hải Đăng theo cảnh**: chép mục "Lời đọc" của bài vào `5-video/xuat/loi-<tuan>-<thu>.txt` (UTF-8),
    **6 đoạn cách nhau 1 dòng trống**, đúng thứ tự 6 cảnh, rồi chạy
-   `npm run giong -- 5-video/xuat/loi-<tuan>-<thu>.txt --moc 0,4,9,17,25,32`.
+   `npm run giong -- 5-video/xuat/loi-<tuan>-<thu>.txt --moc 0,7,11,17,25,33`.
    Công cụ báo ⚠ nếu đoạn nào dài hơn cảnh → rút gọn đúng đoạn đó (giữ ý) rồi chạy lại.
    Chỉ dùng giọng Hải Đăng (VieNeu-TTS trên máy), không dùng dịch vụ đọc giọng trên mạng.
 3. Dựng bản Facebook:
    `npm run dung -- <ten-mau>-hau-truong --hook "<Hook>" --cta "<CTA>" --ten <tuan>-<thu> --giong 5-video/xuat/loi-<tuan>-<thu>.wav`
    (Hook, CTA lấy nguyên từ file bài; dấu | để xuống dòng.) Nhạc tự lấy từ `thuong-hieu/nhac/`, tự nhỏ lại khi có lời.
+   Bài thuộc chiến dịch lễ/mùa vụ có nhạc riêng trong `thuong-hieu/nhac/le/` (vd `noel-01.mp3`): thêm
+   `--nhac-dau thuong-hieu/nhac/le/<file> --dau-giay 7` để đoạn mở đầu dùng nhạc lễ rồi chuyển mềm sang nhạc thương hiệu.
+   Giá luôn viết "200 cá" (chữ trên video) / "hai trăm cá" (lời đọc), không viết "200k".
    Công cụ cảnh báo nếu dòng chữ quá dài → rút gọn chữ rồi dựng lại.
-4. **Kiểm tra bằng mắt**: trích 6 khung hình (giây 1, 6, 13, 21, 29, 36) bằng ffmpeg và xem —
+4. **Kiểm tra bằng mắt**: trích 6 khung hình (giây 2, 9, 14, 21, 29, 40) bằng ffmpeg và xem —
    đủ 6 cảnh, chữ không tràn mép, form được điền, tiếng Việt đúng dấu. Sai thì sửa và dựng lại.
 5. Đóng gói bài vào `6-cho-dang/<ngay-dang>-<ten-ngan>/`:
    - `video.mp4` và `bia.jpg` (chép từ `5-video/xuat/`)

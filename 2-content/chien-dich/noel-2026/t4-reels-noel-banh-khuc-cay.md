@@ -10,11 +10,22 @@ Bạn bán quà, bánh, đồ Noel? Nhắn mình "NOEL" để xem mẫu sống n
 #landingpage #banhangonline #noel #banhkhuccay #trangbanhang
 
 ## Video
-Hook: Inbox mùa Noel|trôi nhanh như tuyết
-CTA: Trang riêng từ 200k|Nhắn "NOEL" nha
+Kiểu video: hậu trường 45 giây, nhạc Noel đoạn mở đầu (thuong-hieu/nhac/le/noel-01.mp3)
+Hook: Noel không bồ|nên ngồi code web
+CTA: Chỉ từ 200 cá|Nhắn "NOEL" nha
 
 ## Lời đọc:
-Chị Hằng bán bánh khúc cây mùa Giáng sinh. Đơn về ào ào, người hỏi vị, người hỏi ship, chị trả lời không kịp, tin trôi mất, khách đi luôn. Mình làm cho chị một trang riêng: hình bánh, bảng vị, giá, nút đặt hàng. Giờ gửi một cái link, khách tự xem tự chọn, chị chỉ việc gói hàng. Trang Noel đẹp mà chỉ từ hai trăm nghìn thôi.
+Noel năm nay không có bồ, nên mình ngồi làm cái trang bán quà này. Nhìn xịn xò không mọi người?
+
+Đề bài: shop hộp quà Noel. Phải đỏ, phải ấm, phải sang.
+
+Không bê mẫu có sẵn đâu nha. Code chay từng dòng, mắt cay xè luôn.
+
+Ráp từng khúc: ảnh quà, combo theo giá, câu hỏi hay gặp, form đặt hàng. Khách lướt một vòng là muốn chốt.
+
+Test thử như khách thật. Điền tên, số điện thoại, bấm gửi. Đơn bay vào cái một. Ổn áp!
+
+Mình thất nghiệp thật, nhưng làm web là thật lòng. Shop nhỏ cũng xứng đáng có một trang thật đẹp. Chỉ từ hai trăm cá, nhắn chữ Noel cho mình nha.
 
 ## Bình luận ghim
 Mẫu Noel này mình đang hoàn thiện, có hiệu ứng tuyết rơi và đếm ngược tới đêm 24. Muốn xem các mẫu ngành khác thì ghé trang danh mục nha: [link trang danh mục mẫu]. Cần mẫu riêng ngành của bạn thì nhắn Fanpage [link] hoặc Zalo 0369626933, mình tư vấn free.

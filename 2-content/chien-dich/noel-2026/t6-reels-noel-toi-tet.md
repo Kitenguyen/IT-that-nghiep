@@ -10,21 +10,22 @@ Bạn định bán gì mùa Tết? Nhắn "TET" để mình gửi mẫu phù h�
 #landingpage #banhangonline #hangtet #dacsan #trangbanhang
 
 ## Video
-Hook: Noel xong là Tết|Còn 6 tuần thôi
-CTA: Làm trang từ bây giờ|Nhắn "TET" nha
+Kiểu video: hậu trường 45 giây, nhạc Noel đoạn mở đầu (thuong-hieu/nhac/le/noel-01.mp3)
+Hook: Chưa hết Noel|Tết đã tới cửa
+CTA: Làm trang sớm đi|Nhắn "TET" nha
 
 ## Lời đọc:
-Noel xong là tới Tết rồi. Đây là trang quà Tết mình vừa làm.
+Noel còn chưa kịp buồn, Tết đã đứng ngay trước cửa. Đây là trang quà Tết đặc sản mình vừa làm xong.
 
-Đề bài: shop đặc sản Tây Bắc, bán hộp quà biếu Tết.
+Đề bài: đặc sản Tây Bắc, hộp quà biếu. Phải mộc mà sang.
 
-Mình gõ code riêng cho shop. Chạy nhanh trên điện thoại, ảnh sản phẩm làm đúng món của shop.
+Không mẫu có sẵn. Code riêng từng dòng, ảnh làm đúng từng món của shop.
 
-Ráp giao diện. Câu chuyện vùng nguyên liệu, ba hộp quà theo ngân sách, form đặt hàng.
+Câu chuyện vùng nguyên liệu, ba hộp quà theo túi tiền, form đặt hàng gọn gàng. Ai nhìn cũng thấy thèm.
 
-Chạy thử như khách thật. Điền tên, số điện thoại, bấm gửi. Đơn vào ngon lành.
+Test như khách thật. Điền tên, số điện thoại, bấm gửi. Đơn vào ngon ơ. Đỉnh nóc!
 
-Tết còn sáu tuần, làm trang ngay từ bây giờ. Nhắn chữ Tết cho mình nhé.
+Năm nào cũng tự hứa Tết này bán lớn, rồi lại để sát nút mới lo. Năm nay làm trang sớm đi. Từ hai trăm cá, nhắn chữ Tết cho mình nha.
 
 ## Bình luận ghim
 Mẫu Tết mình có thể chuyển từ mẫu Noel hoặc dùng mẫu đặc sản quê có sẵn. Xem thêm mẫu các ngành ở đây: [link trang danh mục mẫu]. Cần tư vấn nhanh thì Zalo 0369626933 nha.
