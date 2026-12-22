@@ -1,0 +1,13 @@
+{
+    "name":  "phong-sang-tao",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "record":  "node tools/record.mjs",
+                    "gallery":  "node tools/gallery.mjs",
+                    "dung":  "node tools/dung-video.mjs"
+                },
+    "dependencies":  {
+                         "playwright-core":  "^1.49.0"
+                     }
+}

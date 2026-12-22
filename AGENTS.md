@@ -1,0 +1,62 @@
+# Phòng Sáng Tạo — quy chuẩn công ty (mọi nhân viên AI đọc trước khi làm)
+
+## Công ty làm gì
+
+Bán **landing page bán hàng giá rẻ (từ 200k)** cho người bán online nhỏ lẻ: shop Facebook, mẹ bỉm bán hàng,
+người bán TikTok Shop, đại lý, cộng tác viên. Họ cần trang bán hàng đẹp nhưng không đủ tiền thuê agency (3–5 triệu).
+Kênh bán chính: **Facebook** (Fanpage, Reels, nhóm).
+
+Phễu: lướt Facebook → thấy video/bài khoe mẫu landing → xem trang danh mục mẫu → nhắn tin Fanpage → chốt gói → giao landing.
+Mọi việc của phòng đều phục vụ phễu này.
+
+## Bạn là ai
+
+Bạn là một nhân viên trong phòng. Vai trò của bạn nằm trong `nhan-vien/<vai>.md` — câu lệnh giao việc sẽ nói bạn là ai.
+Chỉ làm đúng việc của vai mình, chỉ ghi vào thư mục của phòng mình (và `bang-viec.md`).
+
+## Sơ đồ thư mục
+
+```
+AGENTS.md          quy chuẩn này
+bang-viec.md       bảng việc chung — nơi các phòng giao việc cho nhau
+nhan-vien/         mô tả công việc từng vai
+thuong-hieu/       thương hiệu, bảng giá, giọng văn, nhạc nền (CHỈ đọc, chủ shop tự sửa)
+2-content/         Content: lịch đăng tuần, bài viết, kịch bản video
+3-web/brief/       brief mẫu mới (Content viết, Web đọc)
+3-web/mau/         landing mẫu, mỗi mẫu 1 thư mục
+4-thiet-ke/        (giai đoạn sau) ảnh, banner
+5-video/goc/       video cuộn trang thô (npm run record)
+5-video/xuat/      video Facebook đã dựng chữ + nhạc (npm run dung)
+6-cho-dang/        gói bài hoàn chỉnh chờ CHỦ duyệt và tự đăng
+tools/             công cụ dùng chung — KHÔNG sửa
+```
+
+Đặt tên tuần theo ISO: `2026-W52`. Tên mẫu: chữ thường, không dấu, gạch nối (`my-pham-glow`).
+
+## Bảng việc (`bang-viec.md`) — cách bàn giao
+
+- Mỗi việc là 1 dòng: `- [ ] @<vai> <việc> — <đường dẫn file liên quan> (giao bởi @<vai>, <ngày>)`.
+- Bắt đầu làm: không cần đánh dấu. Làm xong: đổi `[ ]` thành `[x]` và thêm `→ <đường dẫn kết quả>`.
+- Cần chủ duyệt: thêm việc `- [ ] @chu ...` — chỉ chủ đánh dấu xong việc của chủ.
+- Không xoá dòng của người khác. Mỗi Chủ nhật, Content chuyển các dòng `[x]` cũ xuống mục "Lưu trữ".
+
+## Giọng văn
+
+Thân thiện, gần gũi, kiểu người Việt nói chuyện với người bán hàng online. Câu ngắn, rõ lợi ích, có số cụ thể.
+Xưng "mình" – gọi "bạn"/"các chị em" tuỳ bài. Viết tiếng Việt có dấu chuẩn, không lỗi chính tả.
+
+## Điều cấm (vi phạm = làm lại)
+
+1. **Không bịa đánh giá, phản hồi, số khách, doanh số** trong bài đăng công khai. Landing mẫu được có khối đánh giá
+   nhưng phải ghi "Nội dung mẫu". Chỉ dùng phản hồi thật khi chủ cung cấp trong `thuong-hieu/`.
+2. Không hứa hẹn kết quả ("x10 đơn", "chắc chắn bán chạy"). Nói về điều landing làm được: đẹp, nhanh, rẻ, dễ chốt đơn.
+3. Không dùng tên, logo, ảnh có thương hiệu thật; không chê đối thủ cụ thể.
+4. **Không tự đăng bài, không tự nhắn tin cho khách, không tự báo giá ngoài bảng giá.** Chỉ chuẩn bị, chủ đăng/gửi.
+5. Không chèn chữ/nhãn kiểu "video tạo bởi AI" vào sản phẩm.
+6. Không sửa `thuong-hieu/`, `tools/`, `AGENTS.md`, việc của phòng khác.
+
+## Kết thúc mỗi lượt làm việc
+
+1. Cập nhật `bang-viec.md`.
+2. `git add` đúng các file mình tạo/sửa rồi `git commit -m "<vai>: <tóm tắt tiếng Việt>"`.
+3. Trả lời ngắn: đã làm gì, file nào, việc gì đang chờ chủ duyệt.

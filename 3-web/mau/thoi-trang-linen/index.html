@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MAISON LIN — Bộ sưu tập váy linen "Hè dịu dàng"</title>
+<meta name="description" content="Váy linen MAISON LIN — thoáng mát, tôn dáng, tông be nâu đất trắng. Chọn màu & size ngay trên trang. Mua 2 giảm 10%, freeship, đổi trả 7 ngày." />
+<!-- SỬA: tiêu đề & mô tả theo thương hiệu của bạn -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   BIẾN THƯƠNG HIỆU — đổi ở đây là đổi toàn trang trong 1 phút
+   ============================================================ */
+:root{
+  /* SỬA: màu thương hiệu */
+  --be: #f4ede2;        /* nền be kem */
+  --be-dam: #e9ddca;    /* khối phụ */
+  --nau: #8a6b52;       /* nâu đất điểm nhấn */
+  --nau-dam: #5d4636;   /* nâu đậm */
+  --than: #2c2620;      /* chữ đậm */
+  --than-nhat: #7a7064; /* chữ phụ */
+  --trang: #fffdf9;
+  --vien: #ded0ba;
+  --sale: #a6503a;      /* màu giá khuyến mãi */
+  /* Font */
+  --font-tieu-de: "Cormorant Garamond", Georgia, serif;
+  --font-than: "Be Vietnam Pro", system-ui, sans-serif;
+  /* Bo góc & bóng */
+  --bo: 4px;            /* tạp chí: góc gần như vuông */
+  --bong: 0 24px 60px -30px rgba(44,38,32,.5);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-than);color:var(--than);background:var(--be);
+  line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-tieu-de);font-weight:600;line-height:1.1;color:var(--than)}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:var(--nau);font-weight:600}
+
+/* Nút */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  font-family:var(--font-than);font-weight:500;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:16px 34px;border-radius:0;border:none;cursor:pointer;
+  background:var(--nau-dam);color:var(--be);transition:background .25s,transform .2s;text-align:center;
+}
+.btn:hover{background:var(--than);transform:translateY(-1px)}
+.btn-vien{background:transparent;border:1px solid var(--than);color:var(--than)}
+.btn-vien:hover{background:var(--than);color:var(--be)}
+.btn-nhip{animation:nhip 2.4s ease-in-out infinite}
+@keyframes nhip{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.vao{opacity:1;transform:none}
+
+/* ============ 1. THANH THÔNG BÁO + HEADER ============ */
+.thongbao{background:var(--than);color:var(--be);text-align:center;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px}
+.thongbao b{color:#e7cfa6}
+header{position:sticky;top:0;z-index:50;background:rgba(244,237,226,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--vien)}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:var(--font-tieu-de);font-size:1.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.logo b{color:var(--nau);font-weight:600}
+.header-cta{padding:11px 22px;font-size:.72rem}
+@media(max-width:560px){.header-cta{padding:10px 16px}.logo{font-size:1.35rem;letter-spacing:.1em}}
+
+/* ============ 2. HERO (ảnh lớn tràn viền) ============ */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:var(--be);
+  background:linear-gradient(to top,rgba(44,38,32,.72) 0%,rgba(44,38,32,.15) 45%,rgba(44,38,32,.28) 100%),
+  url("https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=1400&q=80") center/cover no-repeat;}
+/* SỬA: ảnh hero (ảnh bộ sưu tập của bạn) */
+.hero-in{padding:0 22px 56px;width:100%;max-width:1140px;margin:0 auto}
+.hero .eyebrow{color:#e7cfa6}
+.hero h1{font-size:3.2rem;color:var(--be);margin:12px 0 10px;max-width:16ch}
+.hero p.sub{font-size:1.05rem;color:#f0e7d8;max-width:40ch;margin-bottom:18px}
+.gia{display:flex;align-items:baseline;gap:14px;margin-bottom:24px;flex-wrap:wrap}
+.gia .km{font-family:var(--font-tieu-de);font-size:2.2rem;font-weight:600;color:var(--be)}
+.gia .goc{font-size:1.05rem;color:#d7cdbd;text-decoration:line-through}
+.gia .phantram{background:var(--sale);color:#fff;font-size:.72rem;letter-spacing:.1em;font-weight:600;padding:4px 11px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-cta .btn-vien{border-color:var(--be);color:var(--be)}
+.hero-cta .btn-vien:hover{background:var(--be);color:var(--than)}
+.huyhieu{display:flex;gap:22px;flex-wrap:wrap}
+.huyhieu div{display:flex;align-items:center;gap:7px;font-size:.78rem;color:#ece2d2;letter-spacing:.04em}
+.huyhieu svg{width:18px;height:18px;color:#e7cfa6;flex-shrink:0}
+@media(min-width:900px){.hero h1{font-size:4.6rem}.hero-in{padding-bottom:70px}}
+
+/* ============ KHỐI CHUNG ============ */
+.section{padding:72px 0}
+.section-head{max-width:640px;margin:0 auto 46px;text-align:center}
+.section-head h2{font-size:2.5rem;margin:10px 0 12px}
+.section-head p{color:var(--than-nhat)}
+
+/* ============ 3. NỖI ĐAU → GIẢI PHÁP ============ */
+.noidau{background:var(--be-dam)}
+.noidau-grid{display:grid;gap:1px;background:var(--vien);grid-template-columns:1fr;border:1px solid var(--vien)}
+.the-dau{background:var(--be-dam);padding:30px 26px}
+.the-dau .num{font-family:var(--font-tieu-de);font-size:1.8rem;color:var(--nau);line-height:1;margin-bottom:10px}
+.the-dau h3{font-size:1.35rem;margin-bottom:6px}
+.the-dau p{font-size:.92rem;color:var(--than-nhat)}
+.giaiphap{margin-top:34px;background:var(--nau-dam);color:var(--be);padding:40px 30px;text-align:center}
+.giaiphap h3{color:var(--be);font-size:1.9rem;margin-bottom:10px}
+.giaiphap p{color:#e8dccb;max-width:50ch;margin:0 auto}
+@media(min-width:760px){.noidau-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ 4. CHỌN MÀU & SIZE (đổi ảnh theo màu) ============ */
+.chon{background:var(--trang)}
+.chon-grid{display:grid;gap:40px;grid-template-columns:1fr;align-items:center}
+.chon-anh{position:relative;overflow:hidden;background:var(--be-dam)}
+.chon-anh img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:opacity .4s ease}
+.chon-anh .ten-mau{position:absolute;left:0;bottom:0;background:rgba(44,38,32,.82);color:var(--be);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;padding:8px 16px}
+.chon h2{font-size:2.3rem;margin:8px 0 6px}
+.chon .gia-ct{font-family:var(--font-tieu-de);font-size:2rem;color:var(--sale);margin:4px 0 2px}
+.chon .gia-ct s{font-size:1.1rem;color:var(--than-nhat);margin-left:10px}
+.chon .nhan-nho{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--nau);font-weight:600;margin:22px 0 10px}
+.swatches{display:flex;gap:14px;flex-wrap:wrap}
+.sw{width:42px;height:42px;border-radius:50%;border:1px solid var(--vien);cursor:pointer;position:relative;transition:transform .2s}
+.sw:hover{transform:scale(1.08)}
+.sw.chon-roi{box-shadow:0 0 0 2px var(--trang),0 0 0 4px var(--than)}
+.sizes{display:flex;gap:10px;flex-wrap:wrap}
+.sz{min-width:52px;padding:11px 14px;border:1px solid var(--vien);background:var(--trang);cursor:pointer;font-family:var(--font-than);font-size:.9rem;font-weight:500;letter-spacing:.06em;transition:all .2s}
+.sz:hover{border-color:var(--than)}
+.sz.chon-roi{background:var(--than);color:var(--be);border-color:var(--than)}
+.chon .xem-size{background:none;border:none;color:var(--nau);font-size:.82rem;text-decoration:underline;cursor:pointer;margin-top:14px;padding:0;font-family:var(--font-than)}
+.chon .btn{margin-top:24px}
+@media(min-width:860px){.chon-grid{grid-template-columns:.9fr 1.1fr}}
+
+/* ============ 5. LOOKBOOK ============ */
+.lookbook-grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+.lookbook-grid figure{position:relative;overflow:hidden;background:var(--be-dam)}
+.lookbook-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;aspect-ratio:3/4}
+.lookbook-grid figure:hover img{transform:scale(1.05)}
+.lookbook-grid figcaption{position:absolute;left:0;bottom:0;padding:12px 16px;color:#fff;font-family:var(--font-tieu-de);font-size:1.3rem;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.lookbook-grid .to{grid-column:1/-1}
+.lookbook-grid .to img{aspect-ratio:16/9}
+@media(min-width:760px){
+  .lookbook-grid{grid-template-columns:repeat(3,1fr)}
+  .lookbook-grid .to{grid-column:1/3;grid-row:1/3}
+  .lookbook-grid .to img{aspect-ratio:auto;height:100%}
+}
+
+/* ============ 4b. ĐIỂM NỔI BẬT ============ */
+.noibat{background:var(--be-dam)}
+.noibat-grid{display:grid;gap:26px;grid-template-columns:1fr}
+.the-nb{text-align:center;padding:10px}
+.the-nb .ic{width:58px;height:58px;margin:0 auto 14px;border:1px solid var(--nau);border-radius:50%;display:grid;place-items:center}
+.the-nb .ic svg{width:28px;height:28px;color:var(--nau)}
+.the-nb h3{font-size:1.4rem;margin-bottom:6px}
+.the-nb p{font-size:.9rem;color:var(--than-nhat)}
+@media(min-width:680px){.noibat-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ============ BẢNG SIZE (modal) ============ */
+.size-modal{position:fixed;inset:0;background:rgba(44,38,32,.6);display:none;place-items:center;z-index:90;padding:20px;backdrop-filter:blur(3px)}
+.size-modal.hien{display:grid}
+.size-box{background:var(--trang);max-width:520px;width:100%;padding:30px 26px;box-shadow:var(--bong);max-height:88vh;overflow:auto}
+.size-box h3{font-size:1.9rem;margin-bottom:4px}
+.size-box .sub{font-size:.86rem;color:var(--than-nhat);margin-bottom:18px}
+table{width:100%;border-collapse:collapse;font-size:.88rem;margin-bottom:22px}
+th,td{border:1px solid var(--vien);padding:10px 8px;text-align:center}
+th{background:var(--be-dam);font-weight:600;letter-spacing:.04em}
+.huongdan{background:var(--be);padding:16px 18px;font-size:.88rem;color:var(--than-nhat)}
+.huongdan b{color:var(--than)}
+.huongdan ol{margin:8px 0 0 18px}
+.huongdan li{margin-bottom:5px}
+.size-box .dong{margin-top:18px;width:100%}
+
+/* ============ 6. COMBO GIÁ ============ */
+.combo{background:var(--than);color:var(--be)}
+.combo .section-head h2{color:var(--be)}
+.combo .section-head p{color:#cabfae}
+.combo-grid{display:grid;gap:22px;grid-template-columns:1fr;align-items:stretch}
+.goi{background:#39322a;border:1px solid #4b4238;padding:34px 28px;display:flex;flex-direction:column;position:relative}
+.goi.noi{border-color:var(--nau);background:#423a30}
+.goi .tag{position:absolute;top:0;right:0;background:var(--nau);color:var(--be);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px}
+.goi h3{color:var(--be);font-size:1.7rem;margin-bottom:4px}
+.goi .mo{font-size:.84rem;color:#cabfae;margin-bottom:18px;min-height:40px}
+.goi .gia-goi{font-family:var(--font-tieu-de);font-size:2.3rem;color:#e7cfa6}
+.goi .gia-goi small{font-size:.85rem}
+.goi .goc-goi{font-size:.9rem;color:#9a8f7f;text-decoration:line-through;margin-bottom:18px}
+.goi ul{list-style:none;margin:4px 0 24px;display:flex;flex-direction:column;gap:10px}
+.goi li{font-size:.88rem;display:flex;gap:9px;align-items:flex-start;color:#d7ccbb}
+.goi li svg{width:17px;height:17px;color:var(--nau);flex-shrink:0;margin-top:3px}
+.goi .btn{margin-top:auto;background:var(--be);color:var(--than)}
+.goi .btn:hover{background:#e7cfa6}
+.goi.noi .btn{background:var(--nau);color:var(--be)}
+.goi.noi .btn:hover{background:#e7cfa6;color:var(--than)}
+@media(min-width:820px){.combo-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ 7. ĐÁNH GIÁ ============ */
+.dg-grid{display:grid;gap:22px;grid-template-columns:1fr}
+.dg{border:1px solid var(--vien);padding:28px 26px;background:var(--trang)}
+.dg .sao{color:var(--nau);letter-spacing:2px;margin-bottom:12px}
+.dg p{font-family:var(--font-tieu-de);font-size:1.3rem;font-style:italic;color:var(--than);margin-bottom:18px;line-height:1.4}
+.dg .nguoi{display:flex;align-items:center;gap:12px}
+.dg .avt{width:42px;height:42px;border-radius:50%;background:var(--nau);color:var(--be);display:grid;place-items:center;font-weight:500}
+.dg .nguoi b{font-size:.9rem}
+.dg .nguoi span{font-size:.78rem;color:var(--than-nhat)}
+.mau-note{text-align:center;font-size:.76rem;color:var(--than-nhat);margin-top:24px;font-style:italic}
+@media(min-width:760px){.dg-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ 8. FAQ ============ */
+.faq-wrap{max-width:720px;margin:0 auto}
+.faq{border-bottom:1px solid var(--vien)}
+.faq button{width:100%;text-align:left;background:none;border:none;padding:20px 4px;font-family:var(--font-than);font-size:1rem;font-weight:500;color:var(--than);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq button .dau{font-size:1.4rem;color:var(--nau);transition:transform .3s;flex-shrink:0}
+.faq.mo button .dau{transform:rotate(45deg)}
+.faq .noi{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq .noi p{padding:0 4px 20px;color:var(--than-nhat);font-size:.93rem}
+
+/* ============ 9. FORM + ĐẾM NGƯỢC ============ */
+.dathang{background:var(--be-dam)}
+.dem{display:flex;gap:10px;justify-content:center;margin:20px 0 40px}
+.dem .o{background:var(--trang);border:1px solid var(--vien);padding:12px 8px;min-width:66px;text-align:center}
+.dem .o b{font-family:var(--font-tieu-de);font-size:1.9rem;font-weight:600;color:var(--nau);display:block;line-height:1}
+.dem .o span{font-size:.64rem;text-transform:uppercase;letter-spacing:.14em;color:var(--than-nhat)}
+.form-box{background:var(--trang);border:1px solid var(--vien);padding:34px 28px;max-width:560px;margin:0 auto}
+.form-box .tt{font-family:var(--font-tieu-de);font-size:1.8rem;margin-bottom:4px}
+.form-box .tt-sub{font-size:.86rem;color:var(--than-nhat);margin-bottom:22px}
+.tomtat{background:var(--be);padding:14px 16px;margin-bottom:20px;font-size:.88rem;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.tomtat b{color:var(--sale);font-family:var(--font-tieu-de);font-size:1.3rem}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:7px;color:var(--than-nhat)}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--vien);border-radius:0;font-family:var(--font-than);font-size:.95rem;color:var(--than);background:var(--be)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--nau)}
+.field textarea{resize:vertical;min-height:70px}
+.field .loi{color:var(--sale);font-size:.8rem;margin-top:5px;display:none}
+.field.sai input,.field.sai textarea{border-color:var(--sale)}
+.field.sai .loi{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-box .btn{width:100%;margin-top:6px}
+
+/* Hộp thành công */
+.modal{position:fixed;inset:0;background:rgba(44,38,32,.6);display:none;place-items:center;z-index:100;padding:20px;backdrop-filter:blur(3px)}
+.modal.hien{display:grid}
+.modal-box{background:var(--trang);padding:36px 30px;max-width:400px;text-align:center;box-shadow:var(--bong);animation:pop .35s ease}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box .tick{width:62px;height:62px;margin:0 auto 16px;border-radius:50%;background:var(--nau);display:grid;place-items:center}
+.modal-box .tick svg{width:32px;height:32px;color:var(--be)}
+.modal-box h3{font-size:1.8rem;margin-bottom:8px}
+.modal-box p{color:var(--than-nhat);font-size:.92rem;margin-bottom:22px}
+
+/* ============ 10. FOOTER ============ */
+footer{background:var(--than);color:#cabfae;padding:56px 0 120px;font-size:.9rem}
+.foot-grid{display:grid;gap:30px;grid-template-columns:1fr}
+.foot-grid h4{color:var(--be);font-family:var(--font-tieu-de);font-size:1.4rem;margin-bottom:10px}
+.foot-grid .logo{color:var(--be);margin-bottom:8px;display:block}
+.foot-grid a{display:block;margin-bottom:7px;color:#cabfae}
+.foot-grid a:hover{color:#e7cfa6}
+.foot-duoi{border-top:1px solid #443c32;margin-top:34px;padding-top:20px;text-align:center;font-size:.78rem;color:#8a7f6f}
+@media(min-width:760px){.foot-grid{grid-template-columns:2fr 1fr 1fr}}
+
+/* Thanh CTA dính đáy (mobile) */
+.cta-day{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,253,249,.97);backdrop-filter:blur(10px);border-top:1px solid var(--vien);padding:10px 16px;display:flex;align-items:center;gap:12px}
+.cta-day .gia-nho b{display:block;color:var(--sale);font-family:var(--font-tieu-de);font-size:1.3rem;line-height:1}
+.cta-day .gia-nho s{font-size:.76rem;color:var(--than-nhat)}
+.cta-day .btn{flex:1;padding:14px}
+@media(min-width:760px){.cta-day{display:none}}
+
+/* Nút gọi / Zalo nổi */
+.noi-nut{position:fixed;right:16px;bottom:88px;z-index:61;display:flex;flex-direction:column;gap:12px}
+@media(min-width:760px){.noi-nut{bottom:24px}}
+.noi-nut a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--bong);color:#fff}
+.noi-nut .goi{background:#28a745;animation:rung 1.8s ease-in-out infinite}
+.noi-nut .zalo{background:#0068ff;font-weight:600;font-size:.7rem;font-family:var(--font-than)}
+.noi-nut svg{width:26px;height:26px}
+@keyframes rung{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(-12deg)}20%,40%{transform:rotate(12deg)}}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 1. THANH THÔNG BÁO + HEADER ============ -->
+<div class="thongbao">Mua 2 giảm 10% · Freeship toàn quốc · <b>Ưu đãi Hè kết thúc hôm nay</b></div>
+<!-- SỬA: nội dung khuyến mãi -->
+<header>
+  <div class="wrap header-in">
+    <div class="logo">MAISON <b>LIN</b></div>
+    <!-- SỬA: tên thương hiệu / logo -->
+    <a href="#dathang" class="btn header-cta">Đặt ngay</a>
+  </div>
+</header>
+
+<!-- ============ 2. HERO ============ -->
+<section class="hero">
+  <div class="hero-in">
+    <div class="eyebrow">Bộ sưu tập Hè 2025</div>
+    <h1>Hè dịu dàng trong từng thớ linen</h1>
+    <p class="sub">Váy linen MAISON LIN — thoáng mát, phom dáng thanh lịch, tông be nâu đất trắng cho nàng yêu sự tối giản.</p>
+    <div class="gia">
+      <span class="km">420.000đ</span>
+      <span class="goc">600.000đ</span>
+      <span class="phantram">-30%</span>
+    </div>
+    <!-- SỬA: giá bán của bạn -->
+    <div class="hero-cta">
+      <a href="#dathang" class="btn btn-nhip">Đặt ngay</a>
+      <a href="#chon" class="btn btn-vien">Chọn màu &amp; size</a>
+    </div>
+    <div class="huyhieu">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="3" height="10" rx="1"/><path d="M5 12h14M5 12l4-4M5 12l4 4" stroke-linecap="round" stroke-linejoin="round"/></svg> Freeship toàn quốc</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9" stroke-linecap="round"/><path d="M3 4v5h5" stroke-linecap="round" stroke-linejoin="round"/></svg> Đổi trả 7 ngày</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M2.5 10h19"/></svg> Thanh toán COD</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. NỖI ĐAU → GIẢI PHÁP ============ -->
+<section class="section noidau">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Mặc váy mùa hè</div>
+      <h2>Đẹp thôi chưa đủ, phải thoải mái</h2>
+      <p>Những điều khiến nàng ngại diện váy khi trời oi.</p>
+    </div>
+    <div class="noidau-grid">
+      <div class="the-dau reveal"><div class="num">01</div><h3>Vải bí, nóng</h3><p>Chất liệu không thoáng khiến mồ hôi, bức bối cả ngày dài.</p></div>
+      <div class="the-dau reveal"><div class="num">02</div><h3>Nhăn, xuề xoà</h3><p>Nhiều loại linen giá rẻ nhăn nhàu, mặc một lúc là mất phom.</p></div>
+      <div class="the-dau reveal"><div class="num">03</div><h3>Phom kén dáng</h3><p>Dáng rộng thùng thình dễ "dừ", mất đi nét nữ tính thanh lịch.</p></div>
+    </div>
+    <div class="giaiphap reveal">
+      <h3>MAISON LIN — Linh hồn của linen</h3>
+      <p>Linen pha dệt se nhẹ: thoáng mát, thấm hút, ít nhăn hơn và giữ phom tôn dáng. Mặc đi làm, đi biển, đi cà phê đều hợp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. CHỌN MÀU & SIZE (đổi ảnh theo màu) ============ -->
+<section class="section chon" id="chon">
+  <div class="wrap chon-grid">
+    <div class="chon-anh reveal">
+      <img id="sp-anh" src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=80" alt="Váy linen MAISON LIN màu Trắng kem" loading="lazy" />
+      <span class="ten-mau" id="sp-ten-mau">Trắng kem</span>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Váy linen chữ A · Hè dịu dàng</div>
+      <h2>Đầm Linen Soleil</h2>
+      <div class="gia-ct">420.000đ <s>600.000đ</s></div>
+      <!-- SỬA: giá sản phẩm -->
+
+      <div class="nhan-nho">Màu — <span id="nhan-mau">Trắng kem</span></div>
+      <div class="swatches" id="swatches">
+        <!-- SỬA: màu & ảnh tương ứng của bạn -->
+        <button class="sw chon-roi" style="background:#efe7d6" title="Trắng kem"
+          data-ten="Trắng kem" data-anh="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=80"></button>
+        <button class="sw" style="background:#cf9177" title="Hồng đất"
+          data-ten="Hồng đất" data-anh="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=800&q=80"></button>
+        <button class="sw" style="background:#9b7f5f" title="Nâu đất"
+          data-ten="Nâu đất" data-anh="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=800&q=80"></button>
+      </div>
+
+      <div class="nhan-nho">Size — <span id="nhan-size">M</span></div>
+      <div class="sizes" id="sizes">
+        <button class="sz">S</button>
+        <button class="sz chon-roi">M</button>
+        <button class="sz">L</button>
+        <button class="sz">XL</button>
+      </div>
+      <button class="xem-size" id="mo-size">📏 Hướng dẫn chọn size &amp; cách đo</button>
+
+      <a href="#dathang" class="btn btn-nhip" id="chon-dat">Đặt mẫu này</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4b. ĐIỂM NỔI BẬT ============ -->
+<section class="section noibat">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Vì sao chọn MAISON LIN</div>
+      <h2>Chất tạo nên dáng</h2>
+    </div>
+    <div class="noibat-grid">
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3C8 8 6 11 6 14a6 6 0 0 0 12 0c0-3-2-6-6-11z" stroke-linejoin="round"/></svg></div>
+        <h3>Thoáng mát</h3><p>Sợi linen thoáng khí, thấm hút tốt, mặc mát suốt ngày hè.</p>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg></div>
+        <h3>Ít nhăn hơn</h3><p>Dệt se nhẹ pha sợi mềm, giữ phom gọn gàng, bớt nhàu.</p>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a4 4 0 0 1 4 4c0 3-4 5-4 5s-4-2-4-5a4 4 0 0 1 4-4z" stroke-linejoin="round"/><path d="M7 21c1-4 3-6 5-6s4 2 5 6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Tôn dáng</h3><p>Phom chữ A chiết eo khéo, che hông, kéo dáng cao thanh thoát.</p>
+      </div>
+      <div class="the-nb reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Dễ phối</h3><p>Tông trung tính đi cùng sandal, giày bệt hay sơ mi khoác ngoài.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. LOOKBOOK ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Lookbook</div>
+      <h2>Một mùa hè, nhiều phong cách</h2>
+    </div>
+    <div class="lookbook-grid reveal">
+      <figure class="to"><img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=1000&q=80" alt="Nàng diện váy linen hoa nhí dạo biển mùa hè" loading="lazy" /><figcaption>Nắng biển</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=600&q=80" alt="Váy linen dài tông hồng đất phối nón cói" loading="lazy" /><figcaption>Hồng đất</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=600&q=80" alt="Set linen tông nâu đất thanh lịch xuống phố" loading="lazy" /><figcaption>Nâu đất</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=600&q=80" alt="Giá treo các thiết kế linen tông trung tính" loading="lazy" /><figcaption>Tủ đồ tối giản</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=600&q=80" alt="Áo khoác dệt kim màu kem phối cùng váy linen" loading="lazy" /><figcaption>Dệt kem</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. COMBO GIÁ (Mua 2 giảm 10%) ============ -->
+<section class="section combo" id="combo">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Ưu đãi theo combo</div>
+      <h2>Sắm cả tủ Hè, giá càng mềm</h2>
+      <p>Mua 2 giảm thêm 10% — tha hồ đổi màu mỗi ngày.</p>
+    </div>
+    <div class="combo-grid">
+      <div class="goi reveal">
+        <h3>1 Váy</h3>
+        <div class="mo">Chọn 1 màu, 1 size yêu thích</div>
+        <div class="gia-goi">420.000đ</div>
+        <div class="goc-goi">600.000đ</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> 1 đầm linen Soleil</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Freeship toàn quốc</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Đổi size trong 7 ngày</li>
+        </ul>
+        <a href="#dathang" class="btn" data-goi="1 Váy — 420.000đ">Chọn gói này</a>
+      </div>
+      <div class="goi noi reveal">
+        <span class="tag">Bán chạy nhất</span>
+        <h3>Combo 2 Váy</h3>
+        <div class="mo">Mua 2 giảm thêm 10% — phối 2 màu</div>
+        <div class="gia-goi">756.000đ <small>(378k/váy)</small></div>
+        <div class="goc-goi">1.200.000đ</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> 2 đầm — tự chọn 2 màu/size</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Giảm thêm 10% toàn combo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Tặng túi vải canvas</li>
+        </ul>
+        <a href="#dathang" class="btn" data-goi="Combo 2 Váy — 756.000đ">Chọn gói này</a>
+      </div>
+      <div class="goi reveal">
+        <h3>Combo 3 Váy</h3>
+        <div class="mo">Trọn bộ 3 màu — tiết kiệm nhất</div>
+        <div class="gia-goi">1.050.000đ <small>(350k/váy)</small></div>
+        <div class="goc-goi">1.800.000đ</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Trọn 3 màu Trắng–Hồng–Nâu</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Tặng túi vải + thắt lưng linen</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Ưu đãi khách thân thiết</li>
+        </ul>
+        <a href="#dathang" class="btn" data-goi="Combo 3 Váy — 1.050.000đ">Chọn gói này</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. ĐÁNH GIÁ ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Nàng nói gì</div>
+      <h2>Được yêu vì thật sự dễ mặc</h2>
+    </div>
+    <div class="dg-grid">
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Vải mát thật, đi làm cả ngày không nhăn nhiều như mình lo. Màu nâu đất sang xỉu.”</p><div class="nguoi"><div class="avt">H</div><div><b>Hồng Nhung</b><span>Hà Nội</span></div></div></div>
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Mình cao 1m52 mặc size S vừa in, dáng chữ A che hông cực khéo. Mua thêm màu trắng luôn.”</p><div class="nguoi"><div class="avt">P</div><div><b>Phương Vy</b><span>TP.HCM</span></div></div></div>
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Đặt combo 2 váy đi biển, lên hình đẹp mê. Shop tư vấn size nhiệt tình, giao nhanh.”</p><div class="nguoi"><div class="avt">L</div><div><b>Lan Chi</b><span>Đà Nẵng</span></div></div></div>
+    </div>
+    <p class="mau-note">Nội dung mẫu — tên và đánh giá là giả lập để bạn thay bằng khách thật.</p>
+  </div>
+</section>
+
+<!-- ============ 8. FAQ ============ -->
+<section class="section noibat">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Giải đáp</div>
+      <h2>Câu hỏi thường gặp</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq reveal"><button>Vải linen có nhăn và nóng không? <span class="dau">+</span></button><div class="noi"><p>Linen MAISON LIN dệt se pha sợi mềm nên thoáng mát và ít nhăn hơn linen thường. Nếu nhăn nhẹ, chỉ cần là hơi hoặc treo trong phòng tắm có hơi nước là phẳng lại.</p></div></div>
+      <div class="faq reveal"><button>Làm sao chọn đúng size? <span class="dau">+</span></button><div class="noi"><p>Bạn bấm "Hướng dẫn chọn size &amp; cách đo" ở mục chọn màu để xem bảng size theo cân nặng/số đo. Nếu ở giữa 2 size, nên chọn size lớn hơn cho dáng thoải mái.</p></div></div>
+      <div class="faq reveal"><button>Giặt và bảo quản thế nào? <span class="dau">+</span></button><div class="noi"><p>Giặt tay hoặc giặt máy chế độ nhẹ với nước lạnh, lộn trái, phơi nơi thoáng mát. Tránh sấy nóng và vắt quá mạnh để giữ phom và màu bền.</p></div></div>
+      <div class="faq reveal"><button>Đổi trả &amp; thanh toán ra sao? <span class="dau">+</span></button><div class="noi"><p>Hỗ trợ COD toàn quốc, kiểm tra hàng trước khi thanh toán. Đổi size/màu trong 7 ngày nếu sản phẩm còn nguyên tem mác.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. FORM ĐẶT HÀNG + ĐẾM NGƯỢC ============ -->
+<section class="section dathang" id="dathang">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Ưu đãi Hè kết thúc trong</div>
+      <h2>Chốt đơn — nhận giá tốt nhất</h2>
+      <div class="dem" id="dem">
+        <div class="o"><b id="dem-g">00</b><span>Giờ</span></div>
+        <div class="o"><b id="dem-p">00</b><span>Phút</span></div>
+        <div class="o"><b id="dem-s">00</b><span>Giây</span></div>
+      </div>
+    </div>
+    <form class="form-box reveal" id="form" novalidate>
+      <div class="tt">Thông tin đặt hàng</div>
+      <div class="tt-sub">Shop sẽ gọi xác nhận màu, size và địa chỉ trong ít phút.</div>
+      <div class="tomtat"><span>Đơn của bạn</span><b id="tomtat">Đầm Soleil · Trắng kem · Size M</b></div>
+      <div class="field">
+        <label for="ten">Họ và tên *</label>
+        <input id="ten" name="ten" type="text" placeholder="Nguyễn Thị Mai" autocomplete="name" />
+        <div class="loi">Vui lòng nhập họ tên (ít nhất 2 từ).</div>
+      </div>
+      <div class="field">
+        <label for="sdt">Số điện thoại *</label>
+        <input id="sdt" name="sdt" type="tel" inputmode="numeric" placeholder="0901234567" autocomplete="tel" />
+        <div class="loi">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</div>
+      </div>
+      <div class="two">
+        <div class="field">
+          <label for="mau">Màu</label>
+          <select id="mau" name="mau"><option>Trắng kem</option><option>Hồng đất</option><option>Nâu đất</option></select>
+        </div>
+        <div class="field">
+          <label for="size">Size</label>
+          <select id="size" name="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="goi">Gói mua</label>
+        <select id="goi" name="goi"><option selected>1 Váy — 420.000đ</option><option>Combo 2 Váy — 756.000đ</option><option>Combo 3 Váy — 1.050.000đ</option></select>
+      </div>
+      <div class="field">
+        <label for="diachi">Địa chỉ nhận hàng *</label>
+        <textarea id="diachi" name="diachi" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/thành"></textarea>
+        <div class="loi">Vui lòng nhập địa chỉ chi tiết (ít nhất 10 ký tự).</div>
+      </div>
+      <!-- SAU NÀY NỐI GOOGLE SHEET: gửi {ten,sdt,mau,size,goi,diachi} lên Google Apps Script tại đây -->
+      <button type="submit" class="btn btn-nhip">Đặt hàng — Giao tận nơi (COD)</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 10. FOOTER ============ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <span class="logo" style="font-size:1.7rem;font-family:var(--font-tieu-de);letter-spacing:.14em">MAISON LIN</span>
+      <p>Thời trang linen tối giản cho nàng Việt. Dịu dàng, bền đẹp, nâng niu mỗi dáng người.</p>
+      <!-- SỬA: giới thiệu shop -->
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <!-- SỬA: thông tin shop -->
+      <a href="tel:0900000000">Hotline: 0900 000 000</a>
+      <a href="#">Zalo: 0900 000 000</a>
+      <a href="#">Email: shop@maisonlin.vn</a>
+    </div>
+    <div>
+      <h4>Chính sách</h4>
+      <a href="#">Đổi size/màu 7 ngày</a>
+      <a href="#">Giao hàng &amp; COD</a>
+      <a href="#">Hướng dẫn bảo quản</a>
+    </div>
+  </div>
+  <div class="wrap foot-duoi">© 2025 MAISON LIN — Landing mẫu do Landing Studio thực hiện. Thương hiệu &amp; sản phẩm là hư cấu.</div>
+</footer>
+
+<!-- Thanh CTA dính đáy (mobile) -->
+<div class="cta-day">
+  <div class="gia-nho"><b>420.000đ</b><s>600.000đ</s></div>
+  <a href="#dathang" class="btn">Đặt ngay</a>
+</div>
+
+<!-- Nút gọi / Zalo nổi -->
+<div class="noi-nut">
+  <a href="tel:0900000000" class="goi" aria-label="Gọi điện"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.3 21 3 13.7 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg></a>
+  <a href="#" class="zalo" aria-label="Chat Zalo">Zalo</a>
+</div>
+
+<!-- Bảng size + hướng dẫn đo -->
+<div class="size-modal" id="size-modal">
+  <div class="size-box">
+    <h3>Bảng size &amp; cách đo</h3>
+    <div class="sub">Số đo mang tính tham khảo, có thể lệch 1–2cm. Phân vân giữa 2 size, chọn size lớn hơn.</div>
+    <table>
+      <thead><tr><th>Size</th><th>Cân nặng</th><th>Ngực (cm)</th><th>Eo (cm)</th></tr></thead>
+      <tbody>
+        <tr><td>S</td><td>40–47kg</td><td>78–84</td><td>60–66</td></tr>
+        <tr><td>M</td><td>47–54kg</td><td>84–90</td><td>66–72</td></tr>
+        <tr><td>L</td><td>54–61kg</td><td>90–96</td><td>72–78</td></tr>
+        <tr><td>XL</td><td>61–68kg</td><td>96–104</td><td>78–86</td></tr>
+      </tbody>
+    </table>
+    <div class="huongdan">
+      <b>Cách tự đo tại nhà:</b>
+      <ol>
+        <li><b>Vòng ngực:</b> đo quanh phần đầy nhất của ngực, thước ôm nhẹ.</li>
+        <li><b>Vòng eo:</b> đo quanh phần nhỏ nhất của eo, trên rốn khoảng 2cm.</li>
+        <li>Giữ thước song song sàn, không siết chặt để có số đo thật.</li>
+      </ol>
+    </div>
+    <!-- SỬA: số đo theo form váy của bạn -->
+    <button class="btn dong" id="dong-size">Đã hiểu</button>
+  </div>
+</div>
+
+<!-- Hộp đặt hàng thành công -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 7L9 18l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <h3>Đặt hàng thành công!</h3>
+    <p id="modal-msg">Cảm ơn bạn. Shop sẽ gọi xác nhận trong ít phút. ❤</p>
+    <button class="btn" onclick="document.getElementById('modal').classList.remove('hien')">Đóng</button>
+  </div>
+</div>
+
+<script>
+/* Hiện dần khi cuộn */
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('vao')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('vao');io.unobserve(x.target);}})},{threshold:.14});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+/* Trạng thái lựa chọn */
+var chon={mau:'Trắng kem',size:'M',goi:'1 Váy — 420.000đ'};
+function capNhatTomtat(){
+  document.getElementById('tomtat').textContent='Đầm Soleil · '+chon.mau+' · Size '+chon.size;
+  var m=document.getElementById('mau'); for(var i=0;i<m.options.length;i++){if(m.options[i].text===chon.mau)m.selectedIndex=i;}
+  var s=document.getElementById('size'); for(var j=0;j<s.options.length;j++){if(s.options[j].text===chon.size)s.selectedIndex=j;}
+}
+
+/* Chọn màu → đổi ảnh */
+document.querySelectorAll('#swatches .sw').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#swatches .sw').forEach(function(x){x.classList.remove('chon-roi')});
+    b.classList.add('chon-roi');
+    var ten=b.getAttribute('data-ten');
+    document.getElementById('sp-anh').src=b.getAttribute('data-anh');
+    document.getElementById('sp-anh').alt='Váy linen MAISON LIN màu '+ten;
+    document.getElementById('sp-ten-mau').textContent=ten;
+    document.getElementById('nhan-mau').textContent=ten;
+    chon.mau=ten; capNhatTomtat();
+  });
+});
+
+/* Chọn size */
+document.querySelectorAll('#sizes .sz').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#sizes .sz').forEach(function(x){x.classList.remove('chon-roi')});
+    b.classList.add('chon-roi');
+    chon.size=b.textContent.trim();
+    document.getElementById('nhan-size').textContent=chon.size;
+    capNhatTomtat();
+  });
+});
+
+/* Form select ↔ trạng thái */
+document.getElementById('mau').addEventListener('change',function(){chon.mau=this.value;document.getElementById('tomtat').textContent='Đầm Soleil · '+chon.mau+' · Size '+chon.size;});
+document.getElementById('size').addEventListener('change',function(){chon.size=this.value;document.getElementById('tomtat').textContent='Đầm Soleil · '+chon.mau+' · Size '+chon.size;});
+document.getElementById('goi').addEventListener('change',function(){chon.goi=this.value;});
+
+/* Chọn gói từ bảng combo */
+document.querySelectorAll('[data-goi]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var ten=a.getAttribute('data-goi'), sel=document.getElementById('goi');
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===ten)sel.selectedIndex=i;}
+    chon.goi=ten;
+  });
+});
+
+/* Bảng size modal */
+document.getElementById('mo-size').addEventListener('click',function(){document.getElementById('size-modal').classList.add('hien')});
+document.getElementById('dong-size').addEventListener('click',function(){document.getElementById('size-modal').classList.remove('hien')});
+document.getElementById('size-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('hien')});
+
+/* FAQ accordion */
+document.querySelectorAll('.faq button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.parentElement, noi=f.querySelector('.noi'), dang=f.classList.contains('mo');
+    document.querySelectorAll('.faq').forEach(function(x){x.classList.remove('mo');x.querySelector('.noi').style.maxHeight=null;});
+    if(!dang){f.classList.add('mo');noi.style.maxHeight=noi.scrollHeight+'px';}
+  });
+});
+
+/* Đồng hồ đếm ngược — tới nửa đêm hôm nay */
+(function(){
+  function moc(){var d=new Date();d.setHours(24,0,0,0);return d;}
+  var dich=moc();
+  function tick(){
+    var con=dich-new Date();
+    if(con<=0){dich=moc();con=dich-new Date();}
+    var g=Math.floor(con/3.6e6), p=Math.floor(con%3.6e6/6e4), s=Math.floor(con%6e4/1e3);
+    document.getElementById('dem-g').textContent=String(g).padStart(2,'0');
+    document.getElementById('dem-p').textContent=String(p).padStart(2,'0');
+    document.getElementById('dem-s').textContent=String(s).padStart(2,'0');
+  }
+  tick();setInterval(tick,1000);
+})();
+
+/* Kiểm tra & gửi form */
+(function(){
+  var form=document.getElementById('form');
+  function sai(id,on){document.getElementById(id).parentElement.classList.toggle('sai',on);}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ten=document.getElementById('ten').value.trim(),
+        sdt=document.getElementById('sdt').value.trim(),
+        diachi=document.getElementById('diachi').value.trim();
+    var tenOk=ten.split(/\s+/).filter(Boolean).length>=2;
+    var sdtOk=/^0\d{9}$/.test(sdt);
+    var dcOk=diachi.length>=10;
+    sai('ten',!tenOk); sai('sdt',!sdtOk); sai('diachi',!dcOk);
+    if(!tenOk||!sdtOk||!dcOk){form.querySelector('.sai input,.sai textarea').focus();return;}
+    /* SAU NÀY NỐI GOOGLE SHEET: thay bằng fetch() gửi dữ liệu đơn lên Apps Script */
+    document.getElementById('modal-msg').textContent='Cảm ơn '+ten.split(/\s+/).slice(-1)[0]+'! Shop sẽ gọi số '+sdt+' xác nhận đơn '+document.getElementById('mau').value+' size '+document.getElementById('size').value+'. ❤';
+    document.getElementById('modal').classList.add('hien');
+    form.reset();
+    document.getElementById('tomtat').textContent='Đầm Soleil · '+document.getElementById('mau').value+' · Size '+document.getElementById('size').value;
+  });
+})();
+</script>
+</body>
+</html>
