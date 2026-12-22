@@ -1,6 +1,7 @@
 // Dựng video Facebook Reels từ video cuộn trang thô: chữ hook đầu video, chữ CTA cuối video, nhạc nền, ảnh bìa.
 // Cách dùng:
 //   npm run dung -- <ten-mau> --hook "Dòng 1|Dòng 2" --cta "Nhắn tin|nhận mẫu này" [--ten ban-a] [--nhac duong/dan.mp3]
+//   Thêm giọng đọc: --giong 5-video/xuat/loi-xxx.wav  (tạo bằng npm run giong -- loi-xxx.txt)
 //   Dấu | để xuống dòng, mỗi dòng tối đa ~20 ký tự. Không có --nhac thì lấy file nhạc đầu tiên trong thuong-hieu/nhac/ (nếu có).
 // Đầu vào : 5-video/goc/<ten-mau>.mp4  (tạo bằng npm run record -- <ten-mau>)
 // Đầu ra  : 5-video/xuat/<ten-mau>-<ten>.mp4  và  .jpg (ảnh bìa)
@@ -57,18 +58,38 @@ block('hook', opt.hook, 'h*0.15', 'lt(t,3.5)');
 block('cta', opt.cta, 'h*0.66', `gte(t,${ctaStart})`);
 const vf = layers.join(',');
 
-const args = ['-y', '-loglevel', 'error', '-i', src];
-if (music) args.push('-stream_loop', '-1', '-i', music);
-args.push('-vf', vf);
-if (music) {
-  args.push('-filter_complex', `[1:a]volume=0.35,afade=t=in:d=1,afade=t=out:st=${(dur - 2).toFixed(2)}:d=2[a]`,
-    '-map', '0:v', '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', '-shortest');
+// Âm thanh: nhạc nền (lặp cho đủ dài) + giọng đọc. Có giọng thì nhạc nhỏ lại để nghe rõ lời.
+const voice = opt.giong ? resolve(opt.giong) : null;
+if (voice && !existsSync(voice)) { console.error(`Không thấy file giọng: ${voice}`); process.exit(1); }
+if (voice) {
+  const vd = Number(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice], { encoding: 'utf8' }).stdout.trim());
+  if (vd > dur - 0.5) console.warn(`CẢNH BÁO: giọng đọc dài ${vd.toFixed(1)}s, video chỉ ${dur.toFixed(1)}s — lời sẽ bị cắt. Rút gọn lời hoặc quay video dài hơn (npm run record -- ${slug} ${Math.ceil(vd + 2)}).`);
 }
-args.push('-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', `${base}.mp4`);
+const args = ['-y', '-loglevel', 'error', '-i', src];
+const graph = [`[0:v]${vf}[v]`];
+const mix = [];
+let idx = 1;
+if (music) {
+  args.push('-stream_loop', '-1', '-i', music);
+  graph.push(`[${idx}:a]volume=0.35,atrim=0:${dur.toFixed(2)},afade=t=in:d=1,afade=t=out:st=${(dur - 2).toFixed(2)}:d=2[m]`);
+  mix.push('[m]'); idx++;
+}
+if (voice) {
+  args.push('-i', voice);
+  graph.push(`[${idx}:a]adelay=500|500,volume=1.6,apad,atrim=0:${dur.toFixed(2)}[g]`);
+  mix.push('[g]'); idx++;
+}
+// Có cả nhạc và giọng: nhạc tự nhỏ khi có lời (sidechain), hết lời tự to lại.
+if (mix.length === 2) graph.push('[g]asplit=2[g1][g2]', '[m][g1]sidechaincompress=threshold=0.02:ratio=12:attack=15:release=500[md]',
+  '[md][g2]amix=inputs=2:duration=first:normalize=0[a]');
+else if (mix.length === 1) graph.push(`${mix[0]}anull[a]`);
+args.push('-filter_complex', graph.join(';'), '-map', '[v]');
+if (mix.length) args.push('-map', '[a]', '-c:a', 'aac', '-b:a', '192k');
+args.push('-t', dur.toFixed(2), '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', `${base}.mp4`);
 
 const run = spawnSync('ffmpeg', args, { stdio: 'inherit' });
 if (run.status !== 0) { rmSync(tmp, { recursive: true, force: true }); console.error('ffmpeg lỗi.'); process.exit(1); }
 spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', '1', '-i', `${base}.mp4`, '-frames:v', '1', '-q:v', '2', `${base}.jpg`]);
 rmSync(tmp, { recursive: true, force: true });
-console.log(`Xong: ${base}.mp4 (${dur.toFixed(1)}s, ${music ? 'có nhạc: ' + music : 'KHÔNG có nhạc — thêm file vào thuong-hieu/nhac/'})`);
+console.log(`Xong: ${base}.mp4 (${dur.toFixed(1)}s, ${music ? 'có nhạc: ' + music : 'KHÔNG có nhạc — thêm file vào thuong-hieu/nhac/'}${voice ? ', có giọng đọc' : ''})`);
 console.log(`Ảnh bìa: ${base}.jpg`);

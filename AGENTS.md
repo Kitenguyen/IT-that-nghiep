@@ -20,8 +20,9 @@ Chỉ làm đúng việc của vai mình, chỉ ghi vào thư mục của phòng
 AGENTS.md          quy chuẩn này
 bang-viec.md       bảng việc chung — nơi các phòng giao việc cho nhau
 nhan-vien/         mô tả công việc từng vai
-thuong-hieu/       thương hiệu, bảng giá, giọng văn, nhạc nền (CHỈ đọc, chủ shop tự sửa)
-2-content/         Content: lịch đăng tuần, bài viết, kịch bản video
+thuong-hieu/       thuong-hieu.txt (tên, bảng giá, phản hồi khách thật) + nhac/ (CHỈ đọc, chủ tự sửa)
+1-insight/         Nghiên cứu: báo cáo thị trường, chấm điểm content; ket-qua-dang.txt (chủ ghi kết quả thật)
+2-content/         Content: tuan/ (lịch + bài từng tuần), chien-dich/ (chiến dịch lễ, mùa vụ)
 3-web/brief/       brief mẫu mới (Content viết, Web đọc)
 3-web/mau/         landing mẫu, mỗi mẫu 1 thư mục
 4-thiet-ke/        (giai đoạn sau) ảnh, banner
@@ -42,13 +43,16 @@ tools/             công cụ dùng chung — KHÔNG sửa
 
 ## Giọng văn
 
-Thân thiện, gần gũi, kiểu người Việt nói chuyện với người bán hàng online. Câu ngắn, rõ lợi ích, có số cụ thể.
+**Kể chuyện (storytelling)** là cách nói chính của thương hiệu, qua nhân vật "ông IT thất nghiệp" — xem `nhan-vien/content.md`.
+Thân thiện, gần gũi, hài hước tự trào, kiểu người Việt nói chuyện với người bán hàng online. Câu ngắn, rõ lợi ích.
+Giọng đọc video: chỉ dùng giọng **Hải Đăng** (`npm run giong`). Nhạc nền: chỉ dùng file trong `thuong-hieu/nhac/`.
 Xưng "mình" – gọi "bạn"/"các chị em" tuỳ bài. Viết tiếng Việt có dấu chuẩn, không lỗi chính tả.
 
 ## Điều cấm (vi phạm = làm lại)
 
 1. **Không bịa đánh giá, phản hồi, số khách, doanh số** trong bài đăng công khai. Landing mẫu được có khối đánh giá
    nhưng phải ghi "Nội dung mẫu". Chỉ dùng phản hồi thật khi chủ cung cấp trong `thuong-hieu/`.
+   Nhân vật trong bài kể chuyện là minh hoạ → ghi "(Câu chuyện minh hoạ)".
 2. Không hứa hẹn kết quả ("x10 đơn", "chắc chắn bán chạy"). Nói về điều landing làm được: đẹp, nhanh, rẻ, dễ chốt đơn.
 3. Không dùng tên, logo, ảnh có thương hiệu thật; không chê đối thủ cụ thể.
 4. **Không tự đăng bài, không tự nhắn tin cho khách, không tự báo giá ngoài bảng giá.** Chỉ chuẩn bị, chủ đăng/gửi.

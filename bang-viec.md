@@ -1,6 +1,6 @@
 # Bảng việc Phòng Sáng Tạo
 
-Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @content @web @video @chu
+Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content @web @video @chu
 
 ## Đang mở
 

@@ -5,28 +5,31 @@
 =====================================================================
 
 ----- THÔNG TIN CHUNG -----
-Tên Fanpage / thương hiệu:
-Link Fanpage:
-Số Zalo:
+Tên Fanpage / thương hiệu: 200 cá
+Link Fanpage: chưa có nhưng sẽ đặt tên là IT thất nghiệp
+Số Zalo: 0369626933
 Link trang danh mục mẫu (nếu có):
-Màu chủ đạo (vd: xanh lá, hoặc mã #16a34a):
+Màu chủ đạo (vd: xanh lá, hoặc mã #16a34a): đỏ và đen
 
 ----- BẢNG GIÁ (nhân viên AI chỉ được dùng đúng giá ở đây) -----
-Gói 1 - Tên gói: Cơ bản
+Gói 1 - Tên gói: Tàu nhanh
 Gói 1 - Giá: 200.000đ
 Gói 1 - Gồm những gì: Chọn 1 mẫu có sẵn, thay chữ, ảnh, giá, SĐT/Zalo
+(không bao gồm tên miền)
 
-Gói 2 - Tên gói:
-Gói 2 - Giá:
-Gói 2 - Gồm những gì:
+Gói 2 - Tên gói: Thích được phạt
+Gói 2 - Giá:500.000đ
+Gói 2 - Gồm những gì:  design  màu sắc phù hợp với sản phẩm, đặc tính sản phẩm, được bổ sung tính năng landing 1 lần bất kỳ thời gian nào.
+(không bao gồm tên miền)
 
-Gói 3 - Tên gói:
-Gói 3 - Giá:
-Gói 3 - Gồm những gì:
+Gói 3 - Tên gói: Thích gì chiều nấy
+Gói 3 - Giá: 1.000.000đ
+Gói 3 - Gồm những gì: đáp ứng mọi yêu cầu của khách. gói bao gồm các dịch vụ của các gói khác.
+(không bao gồm tên miền)
 
 Thời gian giao landing (vd: 24 giờ):
-Số lần sửa miễn phí:
-Có làm tên miền / hosting không, giá bao nhiêu:
+Số lần sửa miễn phí: 3
+Có làm tên miền / hosting không, giá bao nhiêu: đăng ký hộ khách
 
 ----- KHÁCH HÀNG MỤC TIÊU (đã điền sẵn, sửa nếu muốn) -----
 Khách là ai: Người bán hàng online nhỏ lẻ trên Facebook, TikTok Shop, Zalo; mẹ bỉm bán thêm; đại lý, cộng tác viên.
@@ -34,7 +37,12 @@ Nỗi đau của khách: Chạy ads về inbox bị trôi tin nhắn; khách h�
 
 ----- PHẢN HỒI KHÁCH THẬT -----
 (Dán phản hồi thật của khách vào dưới đây, mỗi phản hồi 1 dòng. Chỉ những gì ở đây mới được dùng trong bài đăng.)
+- web rẻ giá tốt
+- ui giá rẻ quá
+- quá ngon bổ rẻ
+- sẽ giới thiệu them cho ông IT này
 
 
 ----- NHẠC NỀN -----
-Bỏ file nhạc (.mp3) có quyền sử dụng vào thư mục "nhac" nằm cùng chỗ với file này.
+Bỏ file nhạc (.mp3) có quyền sử dụng vào thư mục "nhac" nằm cùng chỗ với file này. 
+sẽ sử dung skill trong máy tính dung cái này D:\tool\ACE-Music-Songs khi cần tạo nhạc

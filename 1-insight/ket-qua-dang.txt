@@ -1,0 +1,4 @@
+KẾT QUẢ ĐĂNG BÀI THẬT — CHỦ GHI (mở bằng Notepad, Ctrl + S để lưu)
+Mỗi bài 1 dòng: ngày đăng | tên bài | lượt xem | lượt thích | bình luận | tin nhắn hỏi | chốt được mấy khách
+Ví dụ: 22/12 | t3-noidau-troi-inbox | 1200 | 35 | 4 | 2 | 1
+
