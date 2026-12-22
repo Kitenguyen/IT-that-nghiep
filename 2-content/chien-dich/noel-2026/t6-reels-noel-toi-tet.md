@@ -1,4 +1,4 @@
-Dạng: Reels     Mẫu: noel-qua-tang     Giờ đăng: T6 25/12 20:30
+Dạng: Reels     Mẫu: dac-san-que (video hậu trường)     Giờ đăng: T6 25/12 20:30
 
 ## Caption
 Noel xong là tới Tết. Mà từ giờ tới Tết chỉ còn khoảng 6 tuần thôi đó 👀
@@ -14,7 +14,17 @@ Hook: Noel xong là Tết|Còn 6 tuần thôi
 CTA: Làm trang từ bây giờ|Nhắn "TET" nha
 
 ## Lời đọc:
-Noel xong là tới Tết, mà từ giờ tới Tết chỉ còn khoảng sáu tuần thôi. Nhiều shop tới sát Tết mới cuống lên làm trang, ảnh chưa kịp, giá chưa rõ, khách hỏi là rối. Làm trang ngay bây giờ là vừa đẹp: thong thả thay ảnh, sửa giá, tập trả lời khách, tới Tết chỉ việc gửi link là chạy. Chỉ từ hai trăm nghìn thôi.
+Noel xong là tới Tết rồi. Đây là trang quà Tết mình vừa làm.
+
+Đề bài: shop đặc sản Tây Bắc, bán hộp quà biếu Tết.
+
+Mình gõ code riêng cho shop. Chạy nhanh trên điện thoại, ảnh sản phẩm làm đúng món của shop.
+
+Ráp giao diện. Câu chuyện vùng nguyên liệu, ba hộp quà theo ngân sách, form đặt hàng.
+
+Chạy thử như khách thật. Điền tên, số điện thoại, bấm gửi. Đơn vào ngon lành.
+
+Tết còn sáu tuần, làm trang ngay từ bây giờ. Nhắn chữ Tết cho mình nhé.
 
 ## Bình luận ghim
 Mẫu Tết mình có thể chuyển từ mẫu Noel hoặc dùng mẫu đặc sản quê có sẵn. Xem thêm mẫu các ngành ở đây: [link trang danh mục mẫu]. Cần tư vấn nhanh thì Zalo 0369626933 nha.
