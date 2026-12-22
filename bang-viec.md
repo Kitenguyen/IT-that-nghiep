@@ -32,6 +32,16 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 26/12 khoi-bep — 6-cho-dang/2026-12-26-tiktok-khoi-bep/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 28/12 ngui-qua-dien-thoai — 6-cho-dang/2026-12-28-tiktok-ngui-qua-dien-thoai/ (giao bởi @video, 2026-12-23)
 
+- [x] @video Dựng 6 TikTok W53 (04–09) — 2-content/tiktok/2026-W53/ (giao bởi @chu, 2026-12-23) → 6-cho-dang/*-tiktok-*
+- [x] @web Làm mẫu phu-kien-dien-thoai, decor-nha + ảnh tự tạo 4 mẫu cũ (giao bởi @chu, 2026-12-23) → 3-web/mau/
+- [ ] @chu Kiểm tra trang cửa hàng & cấu hình Cloudflare Pages (build: npm run cua-hang, thư mục: cua-hang) — cua-hang/ (giao bởi @web, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2026-12-30 op-hop-menh — 6-cho-dang/2026-12-30-tiktok-op-hop-menh/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-01 bat-den — 6-cho-dang/2027-01-01-tiktok-bat-den/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-03 mac-thu-vay — 6-cho-dang/2027-01-03-tiktok-mac-thu-vay/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-05 soi-guong — 6-cho-dang/2027-01-05-tiktok-soi-guong/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-07 ru-con — 6-cho-dang/2027-01-07-tiktok-ru-con/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-09 me-chong-tu-dat — 6-cho-dang/2027-01-09-tiktok-me-chong-tu-dat/ (giao bởi @video, 2026-12-23)
+
 ## Lưu trữ
 
 - [x] @chu Điền thương hiệu, bảng giá, link Fanpage/Zalo → thuong-hieu/thuong-hieu.txt (2026-12-22)
