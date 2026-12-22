@@ -11,13 +11,20 @@ Với mỗi việc `@web` chưa xong (tối đa 2 mẫu mỗi lượt), làm xon
 1. Tạo `3-web/mau/<ten-mau>/index.html` và `info.json` theo **Quy chuẩn kỹ thuật** dưới đây.
 2. Chạy `npm run record -- <ten-mau>` → kiểm tra `5-video/goc/<ten-mau>.log.txt` không có lỗi console / ảnh hỏng.
    Xem vài khung hình video; khối nào xấu thì sửa HTML rồi quay lại.
-3. Chạy `npm run gallery` để cập nhật trang danh mục `index.html`.
-4. Đánh dấu xong trong bảng việc, ghi `→ 3-web/mau/<ten-mau>/`. Commit.
+3. Chạy `npm run hau-truong -- <ten-mau>` (video hậu trường thô cho phòng Video) và xem 3–4 khung hình:
+   cảnh "Chạy thử đặt hàng" phải điền đúng form và hiện "Đặt hàng thành công".
+4. Chạy `npm run gallery` để cập nhật trang danh mục `index.html`.
+5. Đánh dấu xong trong bảng việc, ghi `→ 3-web/mau/<ten-mau>/`. Commit.
 
 ## Quy chuẩn kỹ thuật
-- Một file `index.html` tự chứa (CSS + JS trong file), mở trực tiếp là chạy. Không build, không framework, không thư viện JS ngoài.
-- Được dùng Google Fonts và ảnh `https://images.unsplash.com/...?auto=format&fit=crop&w=1200&q=80`.
-  Mở xem ảnh trước khi dùng: **không có logo/tên thương hiệu thật**, link phải sống. Ảnh có `alt` tiếng Việt, `loading="lazy"` (trừ hero).
+- Một file `index.html` (CSS + JS trong file) + thư mục ảnh `anh/`, mở trực tiếp là chạy. Không build, không framework, không thư viện JS ngoài.
+- **Ảnh sản phẩm tự tạo bằng công cụ tạo ảnh của Codex** — không dùng ảnh Unsplash/ảnh tải trên mạng.
+  Mỗi mẫu tối thiểu: 1 ảnh hero, 2–3 ảnh combo/sản phẩm, 2–4 ảnh thư viện/chi tiết — đúng sản phẩm hư cấu trong brief,
+  cùng một phong cách chụp (ánh sáng, nền, tông màu khớp màu chủ đạo của trang), nhìn như ảnh chụp sản phẩm thật chuyên nghiệp.
+  Không logo/tên thương hiệu thật, không chữ lạ trên bao bì (nếu có chữ thì đúng tên sản phẩm hư cấu), không mặt người nổi tiếng.
+  Nén trước khi dùng: `ffmpeg -y -i goc.png -vf "scale='min(1200,iw)':-2" -q:v 4 3-web/mau/<ten-mau>/anh/<ten>.jpg` (mỗi ảnh ≤ 250 KB).
+  Đường dẫn trong HTML là tương đối: `anh/<ten>.jpg`. Ảnh có `alt` tiếng Việt, `loading="lazy"` (trừ hero).
+  Được dùng Google Fonts.
 - Mobile-first (360–390px) rồi desktop ≥1024px; không có thanh cuộn ngang.
 - Màu, font, bo góc là biến CSS ở `:root`. Chỗ khách cần sửa đánh dấu `<!-- SỬA: ... -->`.
 - Form đặt hàng chạy phía trình duyệt: kiểm tra họ tên, SĐT Việt Nam (10 số, đầu 0), địa chỉ; gửi thì hiện "Đặt hàng thành công".

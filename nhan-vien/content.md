@@ -42,7 +42,7 @@ Tên gói: "Tàu nhanh", "Thích được phạt", "Thích gì chiều nấy" �
 
 2. **Lịch đăng 7 ngày** → `2-content/tuan/<tuan>/lich-dang.md` (tuần bắt đầu từ **hôm nay**, không xếp bài vào ngày đã qua):
    mỗi ngày 1 bài, ghi ngày, giờ đăng gợi ý, dạng bài, mẫu landing dùng, mục tiêu (thu hút / tin tưởng / chốt).
-   Trộn: 3 Reels kể chuyện có giọng đọc, 2 bài kể chuyện nỗi đau – giải pháp, 1 bài so sánh 3 gói giá, 1 bài hậu trường "ông IT".
+   Trộn: 3 Reels hậu trường có giọng đọc (khoe thành phẩm rồi kể quá trình làm), 2 bài kể chuyện nỗi đau – giải pháp, 1 bài so sánh 3 gói giá, 1 bài hậu trường "ông IT".
 
 3. **Viết từng bài** → `2-content/tuan/<tuan>/<thu>-<ten-ngan>.md`:
    ```
@@ -53,7 +53,11 @@ Tên gói: "Tàu nhanh", "Thích được phạt", "Thích gì chiều nấy" �
    Hook: <dòng 1>|<dòng 2>          (mỗi dòng ≤ 20 ký tự)
    CTA: <dòng 1>|<dòng 2>
    Lời đọc:
-   (kể chuyện 60–75 chữ ≈ 25 giây, câu ngắn, viết số và ký hiệu thành chữ: "hai trăm nghìn", không "200k")
+   (video HẬU TRƯỜNG 38 giây: "ông IT" kể ngôi thứ nhất quá trình làm trang cho nhân vật trong caption.
+    Đúng 6 đoạn, cách nhau 1 dòng trống, theo 6 cảnh — số chữ tối đa:
+    1 Khoe thành phẩm (15) · 2 Đọc đề bài của shop (18) · 3 Viết code (30) · 4 Ráp giao diện (30)
+    · 5 Chạy thử đặt hàng (26) · 6 Bàn giao + lời mời (20).
+    Câu ngắn, viết số và ký hiệu thành chữ: "hai trăm nghìn", không "200k".)
    ## Bình luận ghim
    ...
    ```

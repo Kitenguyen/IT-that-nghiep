@@ -6,7 +6,8 @@
                     "record":  "node tools/record.mjs",
                     "gallery":  "node tools/gallery.mjs",
                     "dung":  "node tools/dung-video.mjs",
-                    "giong":  "node tools/doc-giong.mjs"
+                    "giong":  "node tools/doc-giong.mjs",
+                    "hau-truong":  "node tools/hau-truong.mjs"
                 },
     "dependencies":  {
                          "playwright-core":  "^1.49.0"
