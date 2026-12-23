@@ -1,0 +1,41 @@
+{
+  "id": "tt-2027-W03-20-bo-nhan-mot-chu",
+  "mau": "tuong-ot-bo",
+  "kieu": "dem",
+  "khach": { "ten": "Ba Kiên · tương ớt" },
+  "canh": [
+    { "loai": "hook", "chu": "Khách nhắn tổng cộng|mười chữ",
+      "loi": "Vị khách này, cả cuộc trò chuyện, nhắn cho mình đúng mười chữ." },
+    { "loai": "tin-nhan", "trang_thai": "hoạt động 2 giờ trước", "tin": [
+        { "ai": "minh", "chu": "Chú muốn landing màu gì ạ?" },
+        { "ai": "khach", "chu": "Đỏ." },
+        { "ai": "minh", "chu": "Có cần ghi công thức không chú?" },
+        { "ai": "khach", "chu": "Không." },
+        { "ai": "minh", "chu": "Vậy ghi gì cho khách tin ạ?" },
+        { "ai": "khach", "chu": "Cứ ăn. Sẽ tin." } ],
+      "loi": "Chú muốn màu gì? Đỏ. Có ghi công thức không? Không. Vậy ghi gì cho khách tin? Cứ ăn. Sẽ tin." },
+    { "loai": "ke", "chu": "Phiên dịch: con gái", "ten": "Linh · con gái Ba Kiên",
+      "mo_ta": "Ba em làm tương ớt hai mươi năm, cho cả xóm. Ba không giỏi nói, chỉ giỏi sên ớt.",
+      "loi": "Tối đó con gái chú gọi qua phiên dịch. Ba em làm tương ớt hai mươi năm, cho cả xóm ăn. Ba không giỏi nói. Khách cứ hỏi công thức, ba không chịu khai. Mà ba muốn khách tò mò." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Có công thức|mà không được lộ?", "y": [
+        { "chu": "Ghi công thức thật", "bo": true },
+        { "chu": "Bỏ trống phần công thức", "bo": true },
+        { "chu": "Ghi bí mật rồi khoá lại", "bo": true },
+        { "chu": "Cho cào như vé số, cào xong… vẫn bí mật", "chon": true } ],
+      "loi": "Ghi công thức thật? Chú giận. Bỏ trống? Khách khỏi tò mò. Khoá lại? Khó chịu. Vậy thì cho khách cào như vé số. Cào tới cuối, vẫn là bí mật." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Hũ tương, nhãn viết tay" },
+        { "khoi": 2, "chu": "Lời bố: câu nào cũng ≤ 4 chữ" },
+        { "khoi": 3, "chu": "Cào công thức → mộc đỏ BÍ MẬT" },
+        { "khoi": 5, "chu": "1 hũ, bộ 3 độ cay, thùng 12" },
+        { "khoi": 8, "chu": "Thôi mua luôn cho nhanh" } ],
+      "loi": "Phác ra giấy. Hũ tương nhãn viết tay. Lời bố, câu nào cũng không quá bốn chữ. Thẻ công thức để cào, cào xong đóng mộc đỏ: bí mật. Ba gói. Và cái nút: thôi mua luôn cho nhanh." },
+    { "loai": "dung", "chu": "Ráp landing, giấu công thức", "loi": "Ráp landing. Giấu công thức thật kỹ." },
+    { "loai": "ket", "nhan": "Gửi bản xem thử…", "tin": [
+        { "ai": "minh", "chu": "Chú xem landing thấy sao ạ?" },
+        { "ai": "khach", "chu": "Được." },
+        { "ai": "khach", "chu": "Cảm ơn con." } ],
+      "loi": "Mình gửi bản xem thử. Chú trả lời: được. Rồi thêm một tin nữa: cảm ơn con. Tổng cộng mười chữ. Con gái chú bảo: đó là câu dài nhất ba em nhắn cho người lạ." }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tt-2027-W03-19-goi-tu-dinh-may",
+  "mau": "tra-shan-tuyet",
+  "kieu": "bang-trang",
+  "khach": { "ten": "Anh Sùng · chè trên núi" },
+  "canh": [
+    { "loai": "hook", "chu": "Cuộc gọi đứt|bảy lần",
+      "loi": "Một cuộc gọi, đứt bảy lần. Và đó là cái đơn khó nghe nhất đời mình." },
+    { "loai": "goi-dien", "ten": "Anh Sùng · chè trên núi", "nhan": "Sóng yếu · 1 vạch", "tin": [
+        { "chu": "Alo… anh trên… đỉnh…" },
+        { "chu": "…làm cái… landing…" },
+        { "chu": "…mây… che hết…" },
+        { "chu": "…khách phải… thổi…" } ],
+      "loi": "Alo. Anh trên đỉnh. Làm cái landing. Mây che hết. Khách phải thổi. Rồi tút tút." },
+    { "loai": "ke", "chu": "Ghép lại sau bảy lần gọi", "ten": "Anh Sùng · chè trên núi",
+      "mo_ta": "Vườn chè cổ thụ trên đỉnh núi, quanh năm mây phủ. Phải leo lên tảng đá mới có sóng.",
+      "loi": "Bảy lần gọi, mình mới ghép ra. Anh Sùng có vườn chè cổ thụ trên đỉnh núi, quanh năm mây phủ. Anh muốn landing cũng bị mây phủ. Khách muốn thấy đồi chè, phải tự thổi mây đi. Như anh, sáng nào cũng chờ mây tan mới hái." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Thổi mây|trên điện thoại?", "y": [
+        { "chu": "Video mây trôi cho đẹp", "bo": true },
+        { "chu": "Làm mờ ảnh rồi thôi", "bo": true },
+        { "chu": "Bắt khách leo núi", "bo": true },
+        { "chu": "Lớp sương thật, vuốt là tan, thổi micro là bay", "chon": true } ],
+      "loi": "Video mây trôi? Khách chỉ ngồi coi. Làm mờ ảnh? Tưởng hình hư. Bắt khách leo núi? Thôi. Vậy thì phủ một lớp sương thật, vuốt tới đâu tan tới đó, thổi vào micro là mây bay." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Đồi chè dưới lớp mây — vuốt để tan" },
+        { "khoi": 2, "chu": "Cây chè trăm tuổi, rêu phủ" },
+        { "khoi": 3, "chu": "Hái, héo, vò, sao" },
+        { "khoi": 5, "chu": "Gói 100g, hộp quà, túi cho quán" },
+        { "khoi": 8, "chu": "Hái trà này → đơn" } ],
+      "loi": "Phác ra giấy. Đầu trang là đồi chè nằm dưới lớp mây, vuốt để tan. Cây chè trăm tuổi phủ rêu. Hái, héo, vò, sao. Ba gói. Tan mây xong thì hái trà." },
+    { "loai": "dung", "chu": "Ráp landing, nhốt mây vào", "loi": "Ráp landing. Nhốt mây vào trong." },
+    { "loai": "goi-dien", "ten": "Anh Sùng · chè trên núi", "nhan": "Sóng mạnh · 4 vạch", "tin": [
+        { "chu": "Anh thổi thử rồi, mây bay thật" },
+        { "chu": "Mà em ơi, sao hôm nay sóng mạnh thế" },
+        { "chu": "À, anh đứng trên tảng đá cao nhất" },
+        { "chu": "Để khoe landing với cả bản" } ],
+      "loi": "Lần này anh gọi, không đứt lần nào. Anh thổi thử rồi, mây bay thật. Hôm nay anh đứng trên tảng đá cao nhất bản, để khoe landing cho cả làng." }
+  ]
+}

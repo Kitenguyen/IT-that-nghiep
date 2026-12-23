@@ -1,0 +1,41 @@
+{
+  "id": "tt-2027-W03-18-chum-mam-so-4",
+  "mau": "nuoc-mam-chum",
+  "kieu": "dien-anh",
+  "khach": { "ten": "Chú Hải · làng chài" },
+  "canh": [
+    { "loai": "hook", "chu": "Tôi là chum mắm số 4|tôi đã ủ 312 ngày",
+      "loi": "Tôi là chum mắm số bốn. Tôi đã nằm ủ ba trăm mười hai ngày." },
+    { "loai": "ke", "chu": "Nhà ủ cuối làng", "ten": "Chú Hải · làng chài",
+      "mo_ta": "Ông chủ tôi là chú Hải. Sáng nào chú cũng gõ lên nắp từng chum, như điểm danh.",
+      "loi": "Ông chủ tôi là chú Hải. Sáng nào chú cũng đi gõ lên nắp từng chum, như điểm danh. Khách thành phố gọi hỏi: mắm ủ bao lâu. Chú nói một năm. Họ không tin." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Làm cho chú cái landing" },
+        { "ai": "khach", "chu": "Mà khách phải thấy từng chum" },
+        { "ai": "khach", "chu": "Chum nào ủ bao nhiêu ngày, đếm từng giây" },
+        { "ai": "khach", "chu": "Cho tụi nó hết cãi" },
+        { "ai": "minh", "chu": "Đếm… từng giây hả chú?" } ],
+      "loi": "Một hôm chú nhắn cho một ông IT. Làm landing, mà khách phải thấy từng chum. Chum nào ủ bao nhiêu ngày, đếm tới từng giây. Cho tụi nó hết cãi." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Đếm giây|cho chum mắm?", "y": [
+        { "chu": "Đặt camera trong nhà ủ", "bo": true },
+        { "chu": "Ghi đại: ủ mười hai tháng", "bo": true },
+        { "chu": "Chụp hình lịch treo tường", "bo": true },
+        { "chu": "Mỗi chum một đồng hồ, bấm là mở nắp", "chon": true } ],
+      "loi": "Ông IT đó vò đầu. Đặt camera trong nhà ủ? Hơi mắm làm hư máy. Ghi đại mười hai tháng? Khách lại không tin. Chụp lịch treo tường? Ai coi. Rồi ổng chốt: mỗi chum một cái đồng hồ, bấm vào là mở nắp." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Giọt mắm màu hổ phách" },
+        { "khoi": 2, "chu": "Sáu chum, sáu đồng hồ chạy thật" },
+        { "khoi": 3, "chu": "Cá, muối, ủ, kéo nhĩ" },
+        { "khoi": 5, "chu": "Chai, hộp quà, can cho quán" },
+        { "khoi": 8, "chu": "Giữ chai từ đúng chum mình chọn" } ],
+      "loi": "Ổng phác ra giấy. Giọt mắm màu hổ phách. Sáu cái chum, sáu cái đồng hồ chạy thật. Cá, muối, ủ, kéo nhĩ. Ba gói. Và khách được giữ chai, từ đúng cái chum mình chọn." },
+    { "loai": "dung", "chu": "Ráp landing, gắn đồng hồ cho từng chum", "loi": "Rồi ổng ráp landing, gắn đồng hồ cho từng chum." },
+    { "loai": "ket", "nhan": "Năm mươi ba ngày sau…", "tin": [
+        { "ai": "khach", "chu": "Chum số 4 đủ ba trăm sáu lăm ngày rồi" },
+        { "ai": "khach", "chu": "Có người giữ chai từ hai tháng trước" },
+        { "ai": "khach", "chu": "Họ canh đồng hồ còn kỹ hơn chú" },
+        { "ai": "minh", "chu": "Chúc mừng chum số 4 ra trường ạ" } ],
+      "loi": "Năm mươi ba ngày sau, tôi đủ ba trăm sáu lăm ngày. Có người đã giữ chai từ hai tháng trước. Họ canh đồng hồ của tôi, còn kỹ hơn chú Hải. Lần đầu tiên, có người chờ tôi." }
+  ]
+}

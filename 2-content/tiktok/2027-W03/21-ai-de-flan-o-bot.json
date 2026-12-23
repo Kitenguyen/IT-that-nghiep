@@ -1,0 +1,44 @@
+{
+  "id": "tt-2027-W03-21-ai-de-flan-o-bot",
+  "mau": "banh-flan-chung-cu",
+  "kieu": "so-tay",
+  "khach": { "ten": "Chú Bảy · bảo vệ block B" },
+  "canh": [
+    { "loai": "hook", "chu": "Vụ án hũ flan|ở bốt bảo vệ",
+      "loi": "Mình từng điều tra một vụ án. Vụ án hũ flan ở bốt bảo vệ." },
+    { "loai": "ke", "chu": "Manh mối thứ nhất", "ten": "Nhóm cư dân block B",
+      "mo_ta": "Tối nào bốt bảo vệ cũng có một khay flan. Không ai biết của ai. Hôm sau khay trống trơn.",
+      "loi": "Manh mối thứ nhất. Tối nào bốt bảo vệ block B cũng có một khay flan. Không ai biết của ai. Sáng ra, khay trống trơn. Cả chung cư đồn ầm." },
+    { "loai": "ke", "chu": "Manh mối thứ hai", "ten": "Chú Bảy · bảo vệ block B",
+      "mo_ta": "Ca đêm. Chú bảo vệ ngồi trong bốt, cạnh cái nồi hấp nhỏ, mùi caramel thơm cả sảnh.",
+      "loi": "Manh mối thứ hai. Ca đêm, chú Bảy bảo vệ ngồi trong bốt, cạnh cái nồi hấp nhỏ. Mùi caramel thơm cả sảnh. Thủ phạm đây rồi." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Ừ chú làm, cho cư dân ăn chơi" },
+        { "ai": "khach", "chu": "Giờ họ đòi đặt, chú làm landing" },
+        { "ai": "khach", "chu": "Mà landing phải rung rinh như flan" },
+        { "ai": "khach", "chu": "Không rung là flan dở" },
+        { "ai": "minh", "chu": "Landing… phải mềm hả chú?" } ],
+      "loi": "Chú nhận tội. Làm cho cư dân ăn chơi, giờ họ đòi đặt. Chú muốn landing, mà phải rung rinh như flan. Theo chú, không rung, là flan dở." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Landing|rung như flan?", "y": [
+        { "chu": "Gắn video flan rung", "bo": true },
+        { "chu": "Cho cả trang lắc liên tục", "bo": true },
+        { "chu": "Ghi chữ: flan rất mềm", "bo": true },
+        { "chu": "Chạm vào đâu rung đó, có nút chỉnh độ rung", "chon": true } ],
+      "loi": "Gắn video flan rung? Xem thì được, chạm không được. Cho cả trang lắc liên tục? Khách say xe. Ghi chữ flan rất mềm? Ai tin. Vậy thì chạm vào đâu, rung đó. Thêm nút chỉnh độ rung." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Hũ flan sóng sánh caramel" },
+        { "khoi": 2, "chu": "Ca đêm, nồi hấp, bốt bảo vệ" },
+        { "khoi": 3, "chu": "Kéo hũ flan → lắc lư. Nấc: run như gặp crush" },
+        { "khoi": 5, "chu": "Hộp 6, hộp 12, tiệc 30 hũ" },
+        { "khoi": 8, "chu": "Chọn block + số căn hộ" } ],
+      "loi": "Phác ra giấy. Hũ flan sóng sánh caramel. Chuyện ca đêm ở bốt bảo vệ. Một hũ flan lớn, kéo là lắc lư, có nấc rung như lần đầu gặp crush. Ba gói. Đặt hàng thì chọn block và số căn hộ." },
+    { "loai": "dung", "chu": "Ráp landing, cho nó run", "loi": "Ráp landing. Cho nó biết run." },
+    { "loai": "ket", "nhan": "Hồ sơ vụ án — khép lại", "tin": [
+        { "ai": "khach", "chu": "Cư dân block A cũng đặt rồi con" },
+        { "ai": "khach", "chu": "Có đứa nhỏ bấm cho landing rung cả buổi" },
+        { "ai": "khach", "chu": "Mẹ nó đặt hộp mười hai cho nó ngừng" },
+        { "ai": "minh", "chu": "Vụ án khép lại chú ơi" } ],
+      "loi": "Hồ sơ vụ án khép lại. Cư dân block A cũng đặt. Có đứa nhỏ bấm cho landing rung cả buổi. Mẹ nó đặt hộp mười hai, cho nó chịu ngừng." }
+  ]
+}

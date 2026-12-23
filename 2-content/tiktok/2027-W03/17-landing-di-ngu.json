@@ -1,0 +1,40 @@
+{
+  "id": "tt-2027-W03-17-landing-di-ngu",
+  "mau": "xoi-dau-ngo",
+  "kieu": "so-tay",
+  "khach": { "ten": "Cô Tư · xôi gánh đầu ngõ" },
+  "canh": [
+    { "loai": "hook", "chu": "Mười giờ tối|landing tự đi ngủ",
+      "loi": "Mười giờ tối. Cái landing mình làm, tự đi ngủ." },
+    { "loai": "ke", "chu": "Lùi lại một tuần", "ten": "Cô Tư · xôi gánh đầu ngõ",
+      "mo_ta": "Ba mươi năm gánh xôi đầu ngõ. Năm giờ sáng mở gánh, chín giờ hết sạch, về ngủ.",
+      "loi": "Lùi lại một tuần. Cô Tư gánh xôi đầu ngõ ba mươi năm. Năm giờ sáng mở gánh, chín giờ hết sạch, về nhà ngủ. Mấy đứa cháu bảo cô làm landing cho người ta đặt trước." },
+    { "loai": "goi-dien", "ten": "Cô Tư · xôi gánh đầu ngõ", "tin": [
+        { "chu": "Làm thì làm, nhưng cô dặn" },
+        { "chu": "Cô ngủ thì nó cũng phải ngủ" },
+        { "chu": "Nửa đêm đứa nào nhắn đòi xôi" },
+        { "chu": "Cô không có chịu đâu" } ],
+      "loi": "Cô gọi mình. Làm thì làm, nhưng cô dặn: cô ngủ thì nó cũng phải ngủ. Nửa đêm đứa nào vào đòi xôi, cô không có chịu đâu." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Landing|biết đi ngủ?", "y": [
+        { "chu": "Tắt hẳn landing ban đêm", "bo": true },
+        { "chu": "Ghi dòng chữ: đã đóng cửa", "bo": true },
+        { "chu": "Thuê người trực đêm trả lời", "bo": true },
+        { "chu": "Ngủ thật, đếm ngược tới năm giờ, cho đặt trước", "chon": true } ],
+      "loi": "Tắt hẳn ban đêm? Khách tưởng sập. Ghi chữ đã đóng cửa? Lạnh lùng quá. Thuê người trực đêm? Cô Tư la. Vậy thì cho nó ngủ thật: phủ khăn lên gánh, đếm ngược tới năm giờ, ai thức khuya thì đặt trước cho sáng mai." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Gánh xôi bốc khói lúc tờ mờ sáng" },
+        { "khoi": 2, "chu": "5h–9h mở gánh, ngoài giờ: Zzz" },
+        { "khoi": 3, "chu": "Xôi xéo, xôi lạc, xôi gà" },
+        { "khoi": 5, "chu": "Gói lẻ, suất văn phòng, đặt cả tuần" },
+        { "khoi": 8, "chu": "Đặt trước cho sáng mai" } ],
+      "loi": "Phác ra giấy. Đầu trang là gánh xôi bốc khói lúc tờ mờ sáng. Năm tới chín giờ thì mở gánh, ngoài giờ thì ngáy. Thực đơn. Ba gói. Và cái nút đặt trước cho sáng mai." },
+    { "loai": "dung", "chu": "Ráp landing, dạy nó đi ngủ", "loi": "Ráp landing. Dạy nó đi ngủ đúng giờ." },
+    { "loai": "ket", "nhan": "Và đó là lý do…", "tin": [
+        { "ai": "khach", "chu": "Mười giờ tối rồi sao còn sáng đèn đây" },
+        { "ai": "minh", "chu": "Dạ landing ngủ rồi cô, đèn nhà con thôi" },
+        { "ai": "khach", "chu": "Ừ, vậy con cũng đi ngủ đi" },
+        { "ai": "khach", "chu": "Sáng mai cô để dành cho con gói xôi xéo" } ],
+      "loi": "Và đó là lý do mười giờ tối, cái landing tự đi ngủ. Cô Tư còn nhắn: con cũng đi ngủ đi. Sáng mai cô để dành cho con một gói xôi xéo." }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "tt-2027-W03-16-ca-hem-mot-landing",
+  "mau": "banh-trang-hem",
+  "kieu": "dem",
+  "khach": { "ten": "Nhóm Hẻm 47 · 9 thành viên" },
+  "canh": [
+    { "loai": "hook", "chu": "Cả một con hẻm|góp tiền thuê mình",
+      "loi": "Lần đầu tiên, cả một con hẻm góp tiền thuê mình làm landing." },
+    { "loai": "ke", "chu": "Hẻm 47, bốn giờ chiều", "ten": "Cô Ba · bánh tráng trộn",
+      "mo_ta": "Bốn giờ chiều, học sinh tan trường ùa vào hẻm. Sạp cô Ba bán từ hồi tụi nó còn chưa đẻ.",
+      "loi": "Hẻm bốn mươi bảy, bốn giờ chiều. Học sinh tan trường ùa vào. Sạp bánh tráng cô Ba bán từ hồi tụi nó còn chưa đẻ. Giờ tụi nhỏ lên đại học, ở xa, nhắn về đòi ship." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Cô Ba: làm cho cô cái landing" },
+        { "ai": "khach", "chu": "Chú Sáu xe khô bò: có hình khô bò của chú nha" },
+        { "ai": "khach", "chu": "Chị Tư trứng cút: trứng cút cũng phải có" },
+        { "ai": "khach", "chu": "Thằng Bin: khách phải tự trộn được!!" },
+        { "ai": "khach", "chu": "Cô Ba: trộn xong phải lắc được bịch" },
+        { "ai": "minh", "chu": "Dạ… ai là người trả tiền ạ?" } ],
+      "loi": "Rồi nguyên cái nhóm chín người nhắn mình. Cô Ba muốn landing. Chú Sáu muốn có khô bò. Chị Tư đòi trứng cút. Thằng Bin nói khách phải tự trộn được. Cô Ba chốt: trộn xong, phải lắc được bịch." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Chín người|một cái landing?", "y": [
+        { "chu": "Chín landing cho chín người", "bo": true },
+        { "chu": "Chia trang ra chín ô", "bo": true },
+        { "chu": "Cho cả hẻm bốc thăm", "bo": true },
+        { "chu": "Một cái bịch, ai cũng có topping trong đó", "chon": true } ],
+      "loi": "Làm chín landing? Hẻm không đủ tiền. Chia trang ra chín ô? Rối như canh hẹ. Bốc thăm? Cãi nhau. Vậy thì: một cái bịch thôi, mà món của ai cũng nằm trong đó." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Bịch bánh tráng, nắng chiều" },
+        { "khoi": 2, "chu": "Bấm topping, bay vô bịch, lắc!" },
+        { "khoi": 3, "chu": "Bản đồ hẻm: sạp ai nấy đứng" },
+        { "khoi": 5, "chu": "Bịch lẻ, combo nhóm, thùng liên hoan" },
+        { "khoi": 8, "chu": "Bịch vừa trộn tự vào đơn" } ],
+      "loi": "Phác ra giấy. Đầu trang là bịch bánh tráng, nắng chiều. Kế đó cái bịch rỗng, bấm topping là bay vô, xong thì lắc. Bản đồ hẻm vẽ tay, sạp ai nấy đứng. Ba gói. Bịch vừa trộn tự nhảy vào đơn." },
+    { "loai": "dung", "chu": "Ráp landing, dạy nó lắc bịch", "loi": "Ráp landing. Dạy nó lắc bịch." },
+    { "loai": "ket", "nhan": "Tối hôm đó…", "tin": [
+        { "ai": "khach", "chu": "Chú Sáu: sao khô bò của chú nằm dưới trứng cút" },
+        { "ai": "khach", "chu": "Chị Tư: tại trứng cút đẹp hơn" },
+        { "ai": "khach", "chu": "Cô Ba: im hết, cô vừa lắc ra cái Bịch Thất Tình" },
+        { "ai": "khach", "chu": "Thằng Bin: con đặt ba bịch đó rồi" } ],
+      "loi": "Tối đó cả nhóm cãi nhau xem topping ai nằm trên. Cô Ba bảo im hết, cô vừa lắc ra cái bịch thất tình. Thằng Bin đặt luôn ba bịch. Một con hẻm, một cái landing, chín người, vẫn cãi nhau như cũ." }
+  ]
+}

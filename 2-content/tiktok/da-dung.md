@@ -16,3 +16,9 @@
 | 2026-12-23 | banh-bong-lan | cháu đặt landing làm quà sinh nhật bà (cảm động) | ai vào cũng nghe bà rao | so-tay |
 | 2026-12-23 | an-vat-cay | hai đứa cùng phòng cùng bán (đối đầu) | landing cay hơn đối thủ: thang đo cay | dem |
 | 2026-12-23 | li-xi-tet | nghề chỉ bán 30 ngày, đếm ngược tới Tết | lắc bao lì xì ra lộc | dien-anh |
+| 2026-12-23 | banh-trang-hem | cả hẻm 9 người góp tiền, mỗi người một ý (đám đông) | khách tự trộn bịch, lắc ra tên bịch | dem |
+| 2026-12-23 | xoi-dau-ngo | kể ngược: mở bằng cái kết "landing tự đi ngủ" | landing chỉ mở 5–9h sáng, ngoài giờ ngáy | so-tay |
+| 2026-12-23 | nuoc-mam-chum | đồ vật kể chuyện: chum mắm số 4 | mỗi chum một đồng hồ đếm ngày ủ | dien-anh |
+| 2026-12-23 | tra-shan-tuyet | cuộc gọi đứt sóng 7 lần, ghép mẩu | landing mây phủ, vuốt/thổi để tan | bang-trang |
+| 2026-12-23 | tuong-ot-bo | khách kiệm lời nhắn đúng 10 chữ, con gái phiên dịch | cào công thức, cào hết vẫn bí mật | dem |
+| 2026-12-23 | banh-flan-chung-cu | điều tra vụ án hũ flan ở bốt bảo vệ | landing rung rinh như flan | so-tay |
