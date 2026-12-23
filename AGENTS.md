@@ -60,7 +60,7 @@ Xưng "mình" – gọi "bạn"/"các chị em" tuỳ bài. Viết tiếng Việ
 - **TikTok — kể chuyện, KHÔNG có lời kêu gọi (CTA)**: hook → vấn đề của khách (đời thường, yêu cầu càng quái càng tốt) →
   câu tủ → ông IT vò đầu nghĩ cách → phác thảo kỹ → làm landing → khách phản ứng. Dựng bằng `npm run tiktok`.
 - **Facebook — có CTA**: video hậu trường (`npm run hau-truong` + `npm run dung`), cuối video có chữ kêu gọi nhắn tin,
-  caption kèm link Fanpage https://www.facebook.com/it.that.nghiep.2026
+  caption kèm link Fanpage https://www.facebook.com/it.that.nghiep.2026 và link cửa hàng https://itthatnghiep.cv (xem mẫu + đặt luôn)
 
 ## Điều cấm (vi phạm = làm lại)
 
