@@ -2,14 +2,14 @@
   "id": "tt-2027-W03-21-ai-de-flan-o-bot",
   "mau": "banh-flan-chung-cu",
   "kieu": "so-tay",
-  "khach": { "ten": "Chú Bảy · bảo vệ block B" },
+  "khach": { "ten": "Chú Bảo · bảo vệ block B" },
   "canh": [
     { "loai": "hook", "chu": "Vụ án hũ flan|ở bốt bảo vệ",
       "loi": "Mình từng điều tra một vụ án. Vụ án hũ flan ở bốt bảo vệ." },
     { "loai": "ke", "chu": "Manh mối thứ nhất", "ten": "Nhóm cư dân block B",
       "mo_ta": "Tối nào bốt bảo vệ cũng có một khay flan. Không ai biết của ai. Hôm sau khay trống trơn.",
       "loi": "Manh mối thứ nhất. Tối nào bốt bảo vệ block B cũng có một khay flan. Không ai biết của ai. Sáng ra, khay trống trơn. Cả chung cư đồn ầm." },
-    { "loai": "ke", "chu": "Manh mối thứ hai", "ten": "Chú Bảy · bảo vệ block B",
+    { "loai": "ke", "chu": "Manh mối thứ hai", "ten": "Chú Bảo · bảo vệ block B",
       "mo_ta": "Ca đêm. Chú bảo vệ ngồi trong bốt, cạnh cái nồi hấp nhỏ, mùi caramel thơm cả sảnh.",
       "loi": "Manh mối thứ hai. Ca đêm, chú Bảy bảo vệ ngồi trong bốt, cạnh cái nồi hấp nhỏ. Mùi caramel thơm cả sảnh. Thủ phạm đây rồi." },
     { "loai": "tin-nhan", "tin": [

@@ -49,6 +49,14 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 2027-01-17 nghe-ba-rao — 6-cho-dang/2027-01-17-tiktok-nghe-ba-rao/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-01-19 landing-cay-hon — 6-cho-dang/2027-01-19-tiktok-landing-cay-hon/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-01-21 lac-loc — 6-cho-dang/2027-01-21-tiktok-lac-loc/ (giao bởi @video, 2026-12-23)
+- [x] @web Làm 6 mẫu đặc sản: banh-trang-hem, xoi-dau-ngo, nuoc-mam-chum, tra-shan-tuyet, tuong-ot-bo, banh-flan-chung-cu (giao bởi @content, 2026-12-23) → 3-web/mau/, cua-hang/ (22 mẫu)
+- [x] @video Dựng 6 TikTok 2027-W03 (16–21) — 2-content/tiktok/2027-W03/ (giao bởi @chu, 2026-12-23) → 6-cho-dang/*-tiktok-*
+- [ ] @chu Duyệt & đăng TikTok 2027-01-23 ca-hem-mot-landing — 6-cho-dang/2027-01-23-tiktok-ca-hem-mot-landing/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-25 landing-di-ngu — 6-cho-dang/2027-01-25-tiktok-landing-di-ngu/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-27 chum-mam-so-4 — 6-cho-dang/2027-01-27-tiktok-chum-mam-so-4/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-29 goi-tu-dinh-may — 6-cho-dang/2027-01-29-tiktok-goi-tu-dinh-may/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-31 bo-nhan-mot-chu — 6-cho-dang/2027-01-31-tiktok-bo-nhan-mot-chu/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-02-02 ai-de-flan-o-bot — 6-cho-dang/2027-02-02-tiktok-ai-de-flan-o-bot/ (giao bởi @video, 2026-12-23)
 
 ## Lưu trữ
 
