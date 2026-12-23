@@ -3,3 +3,14 @@ node_modules/
 tmp/
 5-video/tam/
 .wrangler/
+
+# Video, nhạc, gói đăng bài: chỉ giữ trên máy, không đẩy lên git (git chỉ chứa landing)
+5-video/
+6-cho-dang/
+thuong-hieu/nhac/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a

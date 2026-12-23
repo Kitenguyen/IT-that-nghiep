@@ -83,5 +83,5 @@ Xưng "mình" – gọi "bạn"/"các chị em" tuỳ bài. Viết tiếng Việ
 ## Kết thúc mỗi lượt làm việc
 
 1. Cập nhật `bang-viec.md`.
-2. `git add` đúng các file mình tạo/sửa rồi `git commit -m "<vai>: <tóm tắt tiếng Việt>"`.
+2. `git add` đúng các file mình tạo/sửa (KHÔNG add video, nhạc, `5-video/`, `6-cho-dang/` — git chỉ chứa landing, các file đó chỉ để trên máy) rồi `git commit -m "<vai>: <tóm tắt tiếng Việt>"`.
 3. Trả lời ngắn: đã làm gì, file nào, việc gì đang chờ chủ duyệt.
