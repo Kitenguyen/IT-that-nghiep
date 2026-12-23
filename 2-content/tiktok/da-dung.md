@@ -10,3 +10,9 @@
 | 2026-12-23 | my-pham-glow | khách cứ hỏi serum thật hay giả | khách soi gương được trên landing | bang-trang |
 | 2026-12-23 | me-be-mam | mẹ bỉm 2 giờ sáng vừa ru con vừa trả lời khách | landing ru được con ngủ | dien-anh |
 | 2026-12-23 | gia-dung-bep | chồng chê làm trang tốn tiền | mẹ chồng 70 tuổi phải tự đặt được | so-tay |
+| 2026-12-23 | do-cau-ca | khách đọc câu tủ rồi thách ông IT (thách đố) | khách tự câu hàng trên landing | dem |
+| 2026-12-23 | pate-meo | kể từ con mèo "giám đốc duyệt" — khách là mèo | chế độ cho mèo: chấm đỏ chạy | bang-trang |
+| 2026-12-23 | hoa-tuoi | anh bán hoa chưa tặng ai — cú lật: tự dùng landing tỏ tình | landing viết thiệp hộ | dien-anh |
+| 2026-12-23 | banh-bong-lan | cháu đặt landing làm quà sinh nhật bà (cảm động) | ai vào cũng nghe bà rao | so-tay |
+| 2026-12-23 | an-vat-cay | hai đứa cùng phòng cùng bán (đối đầu) | landing cay hơn đối thủ: thang đo cay | dem |
+| 2026-12-23 | li-xi-tet | nghề chỉ bán 30 ngày, đếm ngược tới Tết | lắc bao lì xì ra lộc | dien-anh |

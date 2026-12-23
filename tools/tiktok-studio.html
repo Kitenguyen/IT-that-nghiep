@@ -236,7 +236,7 @@ function bHook(c, el) {
 
 function bGoi(c, el) {
   const ten = c.ten || (KB.khach || {}).ten || 'Khách';
-  el.innerHTML = '<div class="call"><small>' + esc(c.nhan || 'Cuộc gọi đến') + '</small><div class="av"><i></i><i></i>' + esc((ten.trim().split(/\s+/).pop() || '?')[0].toUpperCase()) + '</div><b>' + esc(ten) + '</b><div class="tm"></div>' +
+  el.innerHTML = '<div class="call"><small>' + esc(c.nhan || 'Cuộc gọi đến') + '</small><div class="av"><i></i><i></i>' + esc(chuDau(ten)) + '</div><b>' + esc(ten) + '</b><div class="tm"></div>' +
     '<div class="say">' + (c.tin || []).map(m => '<p>' + esc(m.chu) + '</p>').join('') + '</div><div class="btns"><span style="background:#e5484d"></span><span style="background:#30a46c"></span></div></div>';
   const rings = [...el.querySelectorAll('.av i')], tm = el.querySelector('.tm'), btns = el.querySelector('.btns'), ps = [...el.querySelectorAll('.say p')];
   const pick = Math.min(1.6, c.dur * .2);
@@ -251,7 +251,7 @@ function bGoi(c, el) {
 
 function bChat(c, el) {
   const k = c.khach || KB.khach || { ten: 'Khách' };
-  el.innerHTML = '<div class="chat"><div class="ch-h"><i>' + esc((k.ten || 'K').replace(/^Chị\s+/i, '')[0]) + '</i><div><b>' + esc(k.ten) + '</b><small>' + esc(c.trang_thai || 'đang hoạt động') + '</small></div></div><div class="ch-b"><div class="ch-in"></div></div></div>';
+  el.innerHTML = '<div class="chat"><div class="ch-h"><i>' + esc(chuDau(k.ten || 'K')) + '</i><div><b>' + esc(k.ten) + '</b><small>' + esc(c.trang_thai || 'đang hoạt động') + '</small></div></div><div class="ch-b"><div class="ch-in"></div></div></div>';
   const box = el.querySelector('.ch-in'), body = el.querySelector('.ch-b');
   const ms = (c.tin || []).map(m => { const d = document.createElement('div'); d.className = 'msg ' + (m.ai === 'minh' ? 'me' : 'kh'); d.innerHTML = '<p>' + esc(m.chu) + '</p>'; d.style.display = 'none'; box.appendChild(d); return d; });
   const ty = document.createElement('div'); ty.className = 'msg kh typing'; ty.innerHTML = '<p><s></s><s></s><s></s></p>'; ty.style.display = 'none'; box.appendChild(ty);
@@ -267,7 +267,7 @@ function bChat(c, el) {
 }
 
 function bKe(c, el) {
-  el.innerHTML = (c.chu ? '<div class="ke-t">' + br(c.chu) + '</div>' : '') + '<div class="post"><div class="po-h"><i>' + esc((c.ten || 'S')[0]) + '</i><b>' + esc(c.ten || 'Một shop trên mạng') + '</b></div>' +
+  el.innerHTML = (c.chu ? '<div class="ke-t">' + br(c.chu) + '</div>' : '') + '<div class="post"><div class="po-h"><i>' + esc(chuDau(c.ten || 'S')) + '</i><b>' + esc(c.ten || 'Một shop trên mạng') + '</b></div>' +
     (c.anh ? '<div class="po-img"><img src="' + img(c.anh) + '"></div>' : '') + (c.mo_ta ? '<p>' + esc(c.mo_ta) + '</p>' : '') + '</div>';
   const t = el.querySelector('.ke-t'), po = el.querySelector('.post'), im = el.querySelector('.po-img img');
   return lt => {
@@ -309,7 +309,7 @@ function bVoDau(c, el) {
 // Đo các khối được chọn (c.khoi = [chỉ số khối]) rồi xếp chồng lên nhau thành bản phác thảo.
 function measure(c) {
   win.scrollTo(0, 0);
-  const out = [], sel = 'img,h1,h2,h3,p,a,button,input,textarea,select', HM = c.cao_khoi || 820;
+  const out = [], sel = 'img,svg,canvas,video,h1,h2,h3,p,a,button,input,textarea,select', HM = c.cao_khoi || 820;
   const pick = c.khoi || blocks.map((_, i) => i).slice(0, 4); let sy = 0;
   pick.forEach(bi => { const b = blocks[bi]; if (!b) return; const r = b.getBoundingClientRect(), bh = Math.min(r.height, HM), off = sy - r.top;
     out.push({ k: 'block', x: r.left, y: sy, w: r.width, h: bh, bi });
@@ -319,7 +319,7 @@ function measure(c) {
       const q = { left: q0.left, width: q0.width, top: q0.top + off, height: Math.min(q0.height, r.top + bh - q0.top) };
       if (q.width < 18 || q.height < 8 || q.left > 340 || e.offsetParent === null || getComputedStyle(e).visibility === 'hidden') return;
       const tg = e.tagName; let k = null;
-      if (tg === 'IMG') k = 'img'; else if (/^H[123]$/.test(tg)) k = 'h'; else if (tg === 'P') k = 'p';
+      if (tg === 'IMG') k = 'img'; else if (/^(svg|CANVAS|VIDEO)$/.test(tg)) k = q.width >= 60 && q.height >= 40 && !(tg === 'svg' && e.parentElement.closest('svg')) ? 'img' : null; else if (/^H[123]$/.test(tg)) k = 'h'; else if (tg === 'P') k = 'p';
       else if (/INPUT|TEXTAREA|SELECT/.test(tg)) k = ['hidden', 'checkbox', 'radio', 'submit'].includes(e.type) ? null : 'in';
       else if ((tg === 'A' || tg === 'BUTTON') && q.height >= 22 && (e.textContent || '').trim().length && (e.textContent || '').trim().length < 28) k = 'btn';
       if (!k || (k === 'p' && e.closest('a,button'))) return;
@@ -329,6 +329,9 @@ function measure(c) {
   return out;
 }
 
+// Chữ đầu trên hình đại diện: bỏ từ xưng hô (Chị, Chú, Bà…), lấy tên riêng đầu tiên.
+const chuDau = ten => { const XH = /^(chị|anh|em|chú|cô|bà|ông|bác|dì|mẹ|bố|ba|con|cháu|thím|mợ|cậu)$/i, [a, b = ''] = String(ten || '?').split('·'), up = w => w && !XH.test(w) && w[0] === w[0].toUpperCase() && w[0] !== w[0].toLowerCase();
+  const w = a.trim().split(/\s+/).find(up) || b.trim().split(/\s+/).find(up) || a.trim(); return (w || '?')[0].toUpperCase(); };
 function bPhac(c, el) {
   el.innerHTML = '<div class="pt-t">' + br(c.chu || 'Phác thảo trước đã') + '</div><div class="paper"><div class="cam"><svg class="wf"></svg><div class="txt"></div><svg class="arr"></svg></div><div class="nts"></div></div>';
   const E = measure(c), S = 250 / 360, OX = 6;

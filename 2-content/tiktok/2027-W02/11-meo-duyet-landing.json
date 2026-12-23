@@ -1,0 +1,39 @@
+{
+  "id": "tt-2027-W02-11-meo-duyet-landing",
+  "mau": "pate-meo",
+  "kieu": "bang-trang",
+  "khach": { "ten": "Chị Vy · pate mèo" },
+  "canh": [
+    { "loai": "hook", "chu": "Khách khó nhất|là một con mèo",
+      "loi": "Khách khó tính nhất mình từng gặp, không phải người. Là một con mèo." },
+    { "loai": "ke", "chu": "Giám đốc duyệt hàng", "ten": "Mỡ · mèo mướp 6 ký",
+      "mo_ta": "Chỉ ăn pate cá ngừ. Món nào Mỡ chê, chủ không bán.",
+      "loi": "Tên nó là Mỡ, sáu ký. Chủ nó là chị Vy, bán pate mèo. Món nào Mỡ chê, chị không nhập." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Em ơi làm landing bán pate cho chị" },
+        { "ai": "khach", "chu": "Nhưng phải đưa Mỡ duyệt" },
+        { "ai": "khach", "chu": "Mỡ nhìn màn hình mà quay đi là làm lại nhé" },
+        { "ai": "minh", "chu": "Dạ… con mèo duyệt ạ?" } ],
+      "loi": "Chị Vy nhắn: làm landing cho chị, nhưng phải đưa Mỡ duyệt. Mỡ nhìn màn hình mà quay đi, là làm lại." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Làm sao cho|mèo mê landing?", "y": [
+        { "chu": "Chèn tiếng mèo kêu khắp trang", "bo": true },
+        { "chu": "Cả trang toàn ảnh cá", "bo": true },
+        { "chu": "Bôi pate lên màn hình", "bo": true },
+        { "chu": "Một nút: bật chế độ cho mèo", "chon": true } ],
+      "loi": "Chèn tiếng mèo kêu khắp trang? Người mua giật mình. Cả trang toàn ảnh cá? Mèo đâu có đọc. Bôi pate lên màn hình? Thôi. Vậy thì: một nút, bật chế độ cho mèo." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Công tắc: chế độ cho mèo" },
+        { "khoi": 2, "chu": "Nỗi khổ của sen: mèo kén ăn" },
+        { "khoi": 3, "chu": "Thành phần ghi rõ phần trăm" },
+        { "khoi": 5, "chu": "1 hộp, 2 hộp, 4 hộp" },
+        { "khoi": 8, "chu": "Đặt hàng — phần của sen" } ],
+      "loi": "Phác ra giấy. Đầu trang có công tắc chế độ cho mèo. Nói đúng nỗi khổ của sen: mèo kén ăn. Thành phần ghi rõ từng phần trăm, cho sen yên tâm. Ba combo theo số mèo trong nhà. Và đặt hàng, phần đó để sen làm." },
+    { "loai": "dung", "chu": "Bật chế độ cho mèo", "loi": "Bật chế độ cho mèo. Một chấm đỏ chạy khắp màn hình." },
+    { "loai": "ket", "nhan": "Buổi duyệt landing…", "tin": [
+        { "ai": "khach", "chu": "Mỡ vồ cái điện thoại ba lần rồi em" },
+        { "ai": "khach", "chu": "Duyệt! Mai chị chạy luôn" },
+        { "ai": "minh", "chu": "Cho em gửi lời cảm ơn giám đốc 🐾" } ],
+      "loi": "Buổi duyệt. Chị Vy bật chế độ cho mèo. Mỡ nhìn chấm đỏ, rồi vồ cái điện thoại ba lần liền. Duyệt." }
+  ]
+}

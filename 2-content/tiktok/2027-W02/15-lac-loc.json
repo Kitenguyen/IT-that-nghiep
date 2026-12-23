@@ -1,0 +1,39 @@
+{
+  "id": "tt-2027-W02-15-lac-loc",
+  "mau": "li-xi-tet",
+  "kieu": "dien-anh",
+  "khach": { "ten": "Chú Phúc · lì xì in tên" },
+  "canh": [
+    { "loai": "hook", "chu": "Cả năm bán hàng|trong đúng 30 ngày",
+      "loi": "Có một nghề, cả năm chỉ bán được đúng ba mươi ngày." },
+    { "loai": "ke", "chu": "Nghề bán trước Tết", "ten": "Chú Phúc · lì xì in tên",
+      "mo_ta": "Ra Tết là hết khách. Trước Tết thì trả lời tin nhắn không kịp.",
+      "loi": "Chú Phúc in bao lì xì theo tên. Ra Tết là hết khách. Còn trước Tết, tin nhắn nhiều tới mức chú trả lời không kịp. Khách chờ lâu, là đi mất." },
+    { "loai": "goi-dien", "ten": "Chú Phúc", "tin": [
+        { "chu": "Còn bốn mươi ngày nữa là Tết rồi con" },
+        { "chu": "Con làm sao cho khách tự xem, tự đặt" },
+        { "chu": "Mà vào trang phải thấy Tết. Phải có lộc!" } ],
+      "loi": "Chú gọi mình: còn bốn mươi ngày nữa là Tết. Con làm sao cho khách tự xem, tự đặt. Mà vào trang là phải thấy Tết. Phải có lộc." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Landing|phải có lộc?", "y": [
+        { "chu": "Treo câu đối kín màn hình", "bo": true },
+        { "chu": "Ai vào trang cũng tặng tiền thật", "bo": true },
+        { "chu": "Bắn pháo hoa không ngừng", "bo": true },
+        { "chu": "Lắc bao lì xì, rơi ra lộc", "chon": true } ],
+      "loi": "Treo câu đối kín màn hình? Khách tìm không ra nút đặt. Ai vào trang cũng tặng tiền thật? Chú Phúc phá sản trước Tết. Bắn pháo hoa không ngừng? Điện thoại nóng ran. Vậy thì: lắc bao lì xì, rơi ra lộc." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Đỏ son, vàng kim: mở là thấy Tết" },
+        { "khoi": 2, "chu": "Lắc bao, rơi ra lộc" },
+        { "khoi": 3, "chu": "Gõ tên, thấy ngay trên bao" },
+        { "khoi": 5, "chu": "20 bao, 50 bao, doanh nghiệp" },
+        { "khoi": 8, "chu": "Đặt sớm, in kịp Tết" } ],
+      "loi": "Phác ra giấy. Đỏ son, vàng kim, mở ra là thấy Tết. Ngay dưới là bao lì xì to, lắc là rơi ra lộc. Gõ tên con cháu, thấy ngay trên bao. Ba gói, từ nhà mình tới doanh nghiệp. Và đặt sớm, in kịp Tết." },
+    { "loai": "dung", "chu": "Ráp landing, đếm ngược tới Tết", "loi": "Ráp landing. Bắt đầu đếm ngược." },
+    { "loai": "ket", "nhan": "Ba ngày sau…", "tin": [
+        { "ai": "khach", "chu": "Con ơi đêm qua chú ngủ được rồi" },
+        { "ai": "khach", "chu": "Sáng mở máy, đơn nằm sẵn đó" },
+        { "ai": "khach", "chu": "Tên con cháu ghi rõ ràng, khỏi hỏi lại" },
+        { "ai": "minh", "chu": "Chúc chú năm nay ngủ đủ giấc 🧧" } ],
+      "loi": "Ba ngày sau chú nhắn: đêm qua chú ngủ được rồi. Sáng mở máy, đơn nằm sẵn đó, tên con cháu ghi rõ ràng. Lần đầu tiên trước Tết, chú được ngủ." }
+  ]
+}

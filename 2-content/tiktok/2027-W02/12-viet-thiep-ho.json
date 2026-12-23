@@ -1,0 +1,45 @@
+{
+  "id": "tt-2027-W02-12-viet-thiep-ho",
+  "mau": "hoa-tuoi",
+  "kieu": "dien-anh",
+  "khach": { "ten": "Anh Khang · tiệm hoa" },
+  "canh": [
+    { "loai": "hook", "chu": "Bán hoa 5 năm|chưa tặng ai bó nào",
+      "loi": "Bán hoa năm năm, anh Khang chưa tặng ai được một bó." },
+    { "loai": "ke", "chu": "Viết gì lên thiệp?", "ten": "Anh Khang · tiệm hoa",
+      "mo_ta": "Khách mua hoa xong cứ quay lại hỏi: viết gì lên thiệp hả anh?",
+      "loi": "Ngày nào cũng có khách mua hoa xong quay lại hỏi: viết gì lên thiệp hả anh. Anh Khang cũng chịu. Chữ nghĩa anh dở nhất xóm." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Em làm landing bán hoa cho anh" },
+        { "ai": "khach", "chu": "Mà landing phải biết viết thiệp hộ khách" },
+        { "ai": "khach", "chu": "Ngọt mà không sến nhé" },
+        { "ai": "khach", "chu": "Anh viết không nổi đâu" },
+        { "ai": "minh", "chu": "Landing… làm thơ hả anh?" } ],
+      "loi": "Anh nhắn mình: làm landing bán hoa, mà landing phải biết viết thiệp hộ khách. Ngọt mà không sến. Vì anh, viết không nổi." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Landing|biết viết thiệp?", "y": [
+        { "chu": "Chép thơ tình trên mạng", "bo": true },
+        { "chu": "Để trống cho khách tự viết", "bo": true },
+        { "chu": "Thuê nhà thơ trực hai bốn giờ", "bo": true },
+        { "chu": "Chọn tặng ai, chọn độ liều, ra lời", "chon": true } ],
+      "loi": "Chép thơ tình trên mạng? Người nhận đọc rồi. Để trống cho khách tự viết? Thì lại quay về hỏi anh Khang. Thuê nhà thơ trực hai bốn giờ? Không đủ tiền. Vậy thì: chọn tặng ai, chọn độ mạnh dạn, landing tự viết ra lời." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Bó hoa thật, nắng cửa sổ" },
+        { "khoi": 2, "chu": "Mua hoa dễ, viết thiệp khó" },
+        { "khoi": 3, "chu": "Máy viết hộ lời thương" },
+        { "khoi": 5, "chu": "Ba gói, giao trong ngày" },
+        { "khoi": 8, "chu": "Lời thương chép thẳng vào đơn" } ],
+      "loi": "Phác ra giấy. Đầu trang là bó hoa thật, nắng cửa sổ. Nói trúng nỗi ngại: mua hoa thì dễ, viết thiệp mới khó. Rồi tới cái máy viết hộ lời thương. Ba gói, giao trong ngày. Lời thương chép thẳng vào đơn hàng." },
+    { "loai": "dung", "chu": "Ráp landing, dạy nó viết thiệp", "loi": "Ráp landing. Dạy nó viết thiệp." },
+    { "loai": "ket", "nhan": "Hai tuần sau…", "tin": [
+        { "ai": "khach", "chu": "Em ơi cái máy viết thiệp ấy" },
+        { "ai": "khach", "chu": "Anh bấm thử chế độ Liều luôn" },
+        { "ai": "khach", "chu": "Rồi gửi kèm bó hoa cho cô bán bánh mì đối diện" },
+        { "ai": "minh", "chu": "Rồi sao anh???" } ],
+      "loi": "Hai tuần sau, anh Khang nhắn: anh bấm thử chế độ liều luôn. Rồi gửi kèm bó hoa, cho cô bán bánh mì đối diện." },
+    { "loai": "goi-dien", "ten": "Cô bánh mì · Ngân", "tin": [
+        { "chu": "Anh Khang hả… hoa đẹp lắm" },
+        { "chu": "Mai anh qua ăn sáng nhé" } ],
+      "loi": "Tối đó cô ấy gọi: hoa đẹp lắm. Mai anh qua ăn sáng nhé. Năm năm bán hoa, bó đầu tiên anh tặng, là nhờ cái landing." }
+  ]
+}

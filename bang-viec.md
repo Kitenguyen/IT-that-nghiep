@@ -41,6 +41,14 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 2027-01-05 soi-guong — 6-cho-dang/2027-01-05-tiktok-soi-guong/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-01-07 ru-con — 6-cho-dang/2027-01-07-tiktok-ru-con/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-01-09 me-chong-tu-dat — 6-cho-dang/2027-01-09-tiktok-me-chong-tu-dat/ (giao bởi @video, 2026-12-23)
+- [x] @web Làm 6 mẫu mới: do-cau-ca, pate-meo, hoa-tuoi, banh-bong-lan, an-vat-cay, li-xi-tet (giao bởi @content, 2026-12-23) → 3-web/mau/, cua-hang/ (16 mẫu)
+- [x] @video Dựng 6 TikTok 2027-W02 (10–15) — 2-content/tiktok/2027-W02/ (giao bởi @chu, 2026-12-23) → 6-cho-dang/*-tiktok-*
+- [ ] @chu Duyệt & đăng TikTok 2027-01-11 cau-ca-tren-landing — 6-cho-dang/2027-01-11-tiktok-cau-ca-tren-landing/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-13 meo-duyet-landing — 6-cho-dang/2027-01-13-tiktok-meo-duyet-landing/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-15 viet-thiep-ho — 6-cho-dang/2027-01-15-tiktok-viet-thiep-ho/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-17 nghe-ba-rao — 6-cho-dang/2027-01-17-tiktok-nghe-ba-rao/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-19 landing-cay-hon — 6-cho-dang/2027-01-19-tiktok-landing-cay-hon/ (giao bởi @video, 2026-12-23)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-21 lac-loc — 6-cho-dang/2027-01-21-tiktok-lac-loc/ (giao bởi @video, 2026-12-23)
 
 ## Lưu trữ
 

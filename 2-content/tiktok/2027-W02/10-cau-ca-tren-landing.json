@@ -1,0 +1,40 @@
+{
+  "id": "tt-2027-W02-10-cau-ca-tren-landing",
+  "mau": "do-cau-ca",
+  "kieu": "dem",
+  "khach": { "ten": "Anh Tuấn · đồ câu" },
+  "canh": [
+    { "loai": "hook", "chu": "Khách thách tôi|câu cá trên landing",
+      "loi": "Có ông khách đọc được câu tủ của mình, rồi nhắn một câu thách thẳng mặt." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Anh hay nói chưa con cá nào lọt lưới đúng không?" },
+        { "ai": "khach", "chu": "Em bán đồ câu" },
+        { "ai": "khach", "chu": "Anh câu cho em con cá trên landing xem" },
+        { "ai": "khach", "chu": "Khách vào trang phải tự câu được hàng thì em mới tin" },
+        { "ai": "minh", "chu": "Thách thật đấy à anh?" } ],
+      "loi": "Anh Tuấn bán đồ câu. Anh nhắn: anh hay nói chưa con cá nào lọt lưới đúng không? Vậy câu cho em con cá trên landing xem. Khách vào trang phải tự câu được hàng, thì em mới tin." },
+    { "loai": "ke", "chu": "Tám năm bán qua tin nhắn", "ten": "Anh Tuấn · đồ câu",
+      "mo_ta": "Khách hỏi thông số, anh chụp tay gửi từng tấm",
+      "loi": "Tám năm bán đồ câu qua tin nhắn. Khách hỏi thông số, anh chụp tay gửi từng tấm. Hỏi mười người, chốt được hai." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Câu hàng|trên màn hình?", "y": [
+        { "chu": "Cho khách vuốt ngang như lướt hồ", "bo": true },
+        { "chu": "Làm game câu cá ba màn", "bo": true },
+        { "chu": "Bắt khách ngồi chờ cá cắn câu", "bo": true },
+        { "chu": "Một cái cần thả xuống, chạm đâu câu đó", "chon": true } ],
+      "loi": "Cho khách vuốt ngang như lướt hồ? Không ai hiểu. Làm game câu cá ba màn? Khách chơi xong quên mua. Bắt khách ngồi chờ cá cắn câu? Ông Tuấn còn chờ được, khách thì không. Vậy thì: một cái cần thả xuống, chạm vào món nào, câu món đó." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "cao_khoi": 1110, "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Mặt hồ: thả câu, câu được hàng" },
+        { "khoi": 2, "chu": "Nỗi khổ: hỏi mười, chốt hai" },
+        { "khoi": 3, "chu": "Thông số bày sẵn, khỏi chụp tay" },
+        { "khoi": 5, "chu": "Ba bộ: tập câu, câu hồ, câu biển" },
+        { "khoi": 8, "chu": "Câu xong đặt luôn" } ],
+      "loi": "Phác ra giấy. Đầu trang là mặt hồ, ba món hàng lượn như cá, thả câu là câu được. Nói thẳng nỗi khổ hỏi mười chốt hai. Thông số bày sẵn thành bảng, khỏi chụp tay. Ba bộ cho ba kiểu câu. Câu xong, đặt luôn." },
+    { "loai": "dung", "chu": "Ráp landing, thả cần", "loi": "Ráp landing. Thả cần." },
+    { "loai": "ket", "nhan": "Anh Tuấn thả thử một lần…", "tin": [
+        { "ai": "khach", "chu": "Câu trúng cái máy 5000 rồi anh ơi 😂" },
+        { "ai": "khach", "chu": "Được. Anh không để lọt cá thật" },
+        { "ai": "minh", "chu": "Mười lăm năm rồi anh ạ." } ],
+      "loi": "Anh Tuấn thả thử một lần. Câu trúng ngay cái máy câu. Anh nhắn lại đúng một câu: được, anh không để lọt cá thật." }
+  ]
+}

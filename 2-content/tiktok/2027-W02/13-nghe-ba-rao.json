@@ -1,0 +1,40 @@
+{
+  "id": "tt-2027-W02-13-nghe-ba-rao",
+  "mau": "banh-bong-lan",
+  "kieu": "so-tay",
+  "khach": { "ten": "Minh · cháu bà Năm" },
+  "canh": [
+    { "loai": "hook", "chu": "Đặt landing|làm quà cho bà",
+      "loi": "Có cậu sinh viên đặt landing, không phải để bán hàng cho mình. Mà làm quà sinh nhật cho bà." },
+    { "loai": "ke", "chu": "Ba mươi năm một góc chợ", "ten": "Bà Năm · bông lan trứng muối",
+      "mo_ta": "Năm nay chân yếu, bà không ra chợ rao bánh được nữa",
+      "loi": "Bà Năm rao bánh bông lan ở góc chợ ba mươi năm. Năm nay chân yếu, bà không ra chợ được nữa. Bánh vẫn làm, mà không biết bán cho ai." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Anh ơi em muốn làm landing bán bánh cho bà em" },
+        { "ai": "khach", "chu": "Tiền làm thêm em để dành được ít thôi" },
+        { "ai": "khach", "chu": "Mà em muốn ai vào trang cũng nghe được bà rao" },
+        { "ai": "khach", "chu": "Như hồi bà còn ra chợ ấy" },
+        { "ai": "minh", "chu": "…" } ],
+      "loi": "Minh, cháu bà, nhắn mình: em muốn làm landing bán bánh cho bà. Tiền làm thêm để dành được ít thôi. Mà em muốn ai vào trang, cũng nghe được tiếng bà rao. Như hồi bà còn ra chợ." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Đưa tiếng rao|lên landing?", "y": [
+        { "chu": "Mở trang là tự phát tiếng", "bo": true },
+        { "chu": "Ghi âm bà rao cả tiếng đồng hồ", "bo": true },
+        { "chu": "Chỉ ghi chữ: “bà rao đây”", "bo": true },
+        { "chu": "Một nút: Nghe bà rao, chữ chạy theo tiếng", "chon": true } ],
+      "loi": "Mở trang là tự phát tiếng? Khách đang trong giờ làm, giật mình tắt luôn. Ghi âm bà rao cả tiếng đồng hồ? Bà mệt. Chỉ ghi chữ, bà rao đây? Không có hồn. Vậy thì: một cái nút, nghe bà rao, chữ chạy theo từng tiếng." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Nút to: Nghe bà rao" },
+        { "khoi": 2, "chu": "Ba mươi năm một góc chợ" },
+        { "khoi": 3, "chu": "Bà làm bánh: 4 bước" },
+        { "khoi": 5, "chu": "Hộp 6, hộp 12, hộp quà" },
+        { "khoi": 8, "chu": "Đặt hôm nay, sáng mai bà nướng" } ],
+      "loi": "Phác ra giấy. Đầu trang là cái nút thật to: nghe bà rao. Kể chuyện ba mươi năm một góc chợ. Bà làm bánh thế nào, bốn bước. Hộp sáu, hộp mười hai, hộp quà. Đặt hôm nay, sáng mai bà nướng." },
+    { "loai": "dung", "chu": "Ráp landing, đưa tiếng bà vào", "loi": "Ráp landing. Đưa tiếng bà vào." },
+    { "loai": "ket", "nhan": "Sinh nhật bà…", "tin": [
+        { "ai": "khach", "chu": "Em mở landing cho bà xem rồi anh" },
+        { "ai": "khach", "chu": "Bà bấm nghe tiếng mình, rồi bà khóc" },
+        { "ai": "khach", "chu": "Bà bảo ba mươi năm rao, giờ bà mới được nghe mình rao" } ],
+      "loi": "Sinh nhật bà, Minh mở landing cho bà xem. Bà bấm nút, nghe tiếng mình rao. Rồi bà khóc. Bà bảo: ba mươi năm rao bánh, giờ bà mới được nghe mình rao." }
+  ]
+}

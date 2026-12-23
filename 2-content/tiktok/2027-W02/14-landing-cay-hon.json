@@ -1,0 +1,40 @@
+{
+  "id": "tt-2027-W02-14-landing-cay-hon",
+  "mau": "an-vat-cay",
+  "kieu": "dem",
+  "khach": { "ten": "Duy · phòng 304" },
+  "canh": [
+    { "loai": "hook", "chu": "Hai đứa cùng phòng|cùng bán bánh tráng",
+      "loi": "Phòng ba không bốn có hai đứa. Cùng bán bánh tráng trộn. Và không ưa nhau, vì chuyện đó." },
+    { "loai": "tin-nhan", "trang_thai": "11 giờ đêm", "tin": [
+        { "ai": "khach", "chu": "Thằng Tú cùng phòng bán rẻ hơn em năm nghìn" },
+        { "ai": "khach", "chu": "Cả lớp mua của nó hết" },
+        { "ai": "khach", "chu": "Anh làm cho em cái landing CAY hơn nó" },
+        { "ai": "minh", "chu": "Cay nghĩa đen hay nghĩa bóng em?" },
+        { "ai": "khach", "chu": "Cả hai!!!" } ],
+      "loi": "Mười một giờ đêm, Duy nhắn: thằng Tú cùng phòng bán rẻ hơn em năm nghìn, cả lớp mua của nó. Anh làm cho em cái landing cay hơn nó. Cay nghĩa đen hay nghĩa bóng? Cả hai." },
+    { "loai": "ke", "chu": "Vũ khí duy nhất", "ten": "Duy · sinh viên năm hai",
+      "mo_ta": "Sốt me tự làm, cay thật — nhưng khách không nếm được qua tin nhắn",
+      "loi": "Vũ khí duy nhất của Duy: sốt me tự làm, cay thật. Nhưng khách đâu có nếm được qua tin nhắn." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Làm sao cho|landing cay được?", "y": [
+        { "chu": "Cả trang tô đỏ chót", "bo": true },
+        { "chu": "Bắt khách ăn thử qua màn hình", "bo": true },
+        { "chu": "Nói xấu thằng Tú", "bo": true },
+        { "chu": "Thang đo cay: kéo tới đâu, nóng tới đó", "chon": true } ],
+      "loi": "Cả trang tô đỏ chót? Nhức mắt. Bắt khách ăn thử qua màn hình? Chưa ai làm được. Nói xấu thằng Tú? Không, mình không chê người khác. Vậy thì: một thang đo cay, kéo tới đâu, trang nóng tới đó." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Túi bánh trên nền than" },
+        { "khoi": 2, "chu": "Thang đo cay: kéo là nóng" },
+        { "khoi": 3, "chu": "Trong túi có gì: 6 món" },
+        { "khoi": 5, "chu": "3 túi, 10 túi, cả lớp" },
+        { "khoi": 8, "chu": "Đặt hàng, chọn luôn cấp cay" } ],
+      "loi": "Phác ra giấy. Đầu trang, túi bánh trên nền than đen. Ngay dưới là thang đo cay, kéo là nóng. Trong túi có gì, sáu món, ghi rõ. Ba túi, mười túi, hay cả lớp. Đặt hàng, chọn luôn cấp cay." },
+    { "loai": "dung", "chu": "Ráp landing, châm lửa", "loi": "Ráp landing. Châm lửa." },
+    { "loai": "ket", "nhan": "Một tuần sau, phòng 304…", "tin": [
+        { "ai": "khach", "chu": "Anh ơi cả lớp thi nhau kéo lên cấp 5 🔥" },
+        { "ai": "khach", "chu": "Mà anh biết ai đặt hai túi đầu tiên không" },
+        { "ai": "khach", "chu": "Thằng Tú 😂" } ],
+      "loi": "Một tuần sau, cả lớp thi nhau kéo thang lên cấp năm. Và người đặt hai túi đầu tiên, là thằng Tú." }
+  ]
+}
