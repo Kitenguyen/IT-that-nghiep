@@ -331,7 +331,7 @@ function measure(c) {
 
 // Chữ đầu trên hình đại diện: bỏ từ xưng hô (Chị, Chú, Bà…), lấy tên riêng đầu tiên.
 const chuDau = ten => { const XH = /^(chị|anh|em|chú|cô|bà|ông|bác|dì|mẹ|bố|ba|con|cháu|thím|mợ|cậu)$/i, [a, b = ''] = String(ten || '?').split('·'), up = w => w && !XH.test(w) && w[0] === w[0].toUpperCase() && w[0] !== w[0].toLowerCase();
-  const w = a.trim().split(/\s+/).find(up) || b.trim().split(/\s+/).find(up) || a.trim(); return (w || '?')[0].toUpperCase(); };
+  const w = a.trim().split(/\s+/).find(up) || b.trim().split(/\s+/).find(up) || a.trim().split(/\s+/).pop(); return (w || '?')[0].toUpperCase(); };
 function bPhac(c, el) {
   el.innerHTML = '<div class="pt-t">' + br(c.chu || 'Phác thảo trước đã') + '</div><div class="paper"><div class="cam"><svg class="wf"></svg><div class="txt"></div><svg class="arr"></svg></div><div class="nts"></div></div>';
   const E = measure(c), S = 250 / 360, OX = 6;
