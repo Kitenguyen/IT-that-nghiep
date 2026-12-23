@@ -1,0 +1,12 @@
+// Cloudflare Workers: chỉ đưa thư mục cua-hang/ (trang cửa hàng) lên mạng — không đưa video, công cụ, kịch bản.
+// cua-hang/ tạo bằng: npm run cua-hang (đã commit sẵn nên Cloudflare không cần build).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "it-that-nghiep",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./cua-hang",
+    "not_found_handling": "single-page-application"
+  }
+}
