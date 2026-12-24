@@ -72,7 +72,7 @@ header{position:sticky;top:0;z-index:40;background:var(--bang);color:var(--phan)
 .huy-hieu{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
 .huy-hieu li{font-size:.84rem;font-weight:600;border:1.5px dashed #f7f7f299;border-radius:999px;padding:4px 11px}
 .hero-hinh{position:relative}
-.hero-hinh svg{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px #0005)}
+.hero-hinh>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:2px solid #f7f7f2;border-radius:18px;box-shadow:0 18px 30px #0005}
 .tem{position:absolute;right:4px;bottom:0;width:92px;height:92px;border-radius:50%;background:var(--phuong);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--the-thao);line-height:1;transform:rotate(10deg);box-shadow:0 6px 0 #a3202b}
 .tem b{display:block;font-size:1.6rem}
 .tem small{font-size:.75rem;letter-spacing:.05em}
@@ -185,6 +185,9 @@ header{position:sticky;top:0;z-index:40;background:var(--bang);color:var(--phan)
 .goi.noi{background:var(--bang);color:var(--phan);border:0}
 .goi .ruy-bang{position:absolute;top:-13px;left:20px;background:var(--phuong);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
 .goi h3{font-size:1.9rem;text-transform:uppercase}
+.goi .anh-goi{width:100%;height:118px;object-fit:cover;border-radius:12px;margin:0 0 14px}
+.anh-that-luoi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 16px}
+.anh-that-luoi img{display:block;width:100%;height:118px;object-fit:cover;border:1px solid #f7f7f2;border-radius:10px}
 .goi .so-ao{font-family:var(--phan-chu);font-size:1.1rem;color:var(--ao)}
 .goi.noi .so-ao{color:var(--vang)}
 .goi .gia{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
@@ -322,35 +325,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
       <ul class="huy-hieu"><li>👕 Cotton 2 chiều</li><li>🔢 In tên + số từng bạn</li><li>📐 Size S–XXL</li><li>🚩 Trên 40 áo tặng cờ lớp</li></ul>
     </div>
     <div class="hero-hinh hien">
-      <svg viewBox="0 0 400 340" role="img" aria-label="Hai chiếc áo thun lớp nhìn từ sau lưng: áo xanh in tên MINH ANH số 17, áo đỏ in số 12, trên nền bảng đen có hoa phượng">
-        <g filter="url(#phan-nhoe)" fill="none" stroke="#f7f7f2" stroke-linecap="round" opacity=".55">
-          <path d="M20 52 q30 -12 60 0 t60 0" stroke-width="2"/>
-          <text x="20" y="34" font-family="Pangolin,cursive" font-size="22" fill="#f7f7f2" stroke="none">Kỷ niệm 12A1</text>
-          <path d="M300 34 l14 14 m0 -14 l-14 14" stroke-width="2.5"/>
-          <circle cx="352" cy="300" r="18" stroke-width="2"/>
-          <path d="M26 300 h70 M26 312 h44" stroke-width="2"/>
-        </g>
-        <g transform="translate(190 30) rotate(8 100 140)">
-          <path d="M70 12 L34 28 L4 70 L32 92 L52 78 L52 250 L188 250 L188 78 L208 92 L236 70 L206 28 L170 12 C160 24 80 24 70 12 Z" fill="#e63946" stroke="#1a1f1c" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M70 12 C90 22 150 22 170 12" fill="none" stroke="#1a1f1c" stroke-width="3"/>
-          <text x="120" y="80" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="22" fill="#f7f7f2" letter-spacing="1">BẢO NGỌC</text>
-          <text x="120" y="186" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="96" fill="#f7f7f2">12</text>
-        </g>
-        <g transform="translate(36 60) rotate(-5 110 140)">
-          <path d="M78 12 L38 30 L4 76 L36 100 L58 84 L58 266 L206 266 L206 84 L228 100 L260 76 L226 30 L186 12 C176 26 88 26 78 12 Z" fill="#2b6cb0" stroke="#1a1f1c" stroke-width="3.5" stroke-linejoin="round"/>
-          <path d="M78 12 C98 24 166 24 186 12" fill="none" stroke="#1a1f1c" stroke-width="3.5"/>
-          <path d="M70 120 C90 130 92 200 76 250 M190 120 C176 150 178 210 194 250" fill="none" stroke="#1a1f1c" stroke-opacity=".18" stroke-width="3"/>
-          <text x="132" y="86" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="26" fill="#f7f7f2" letter-spacing="1.5">MINH ANH</text>
-          <text x="132" y="200" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="110" fill="#f4c542" stroke="#1a1f1c" stroke-width="2">17</text>
-          <text x="132" y="240" text-anchor="middle" font-family="Pangolin,cursive" font-size="16" fill="#f7f7f2">12A1 · 2024–2027</text>
-        </g>
-        <g id="hoa-phuong-hero">
-          <g transform="translate(40 290)"><use href="#hoa-phuong"/></g>
-          <g transform="translate(70 312) scale(.7)"><use href="#hoa-phuong"/></g>
-          <g transform="translate(360 70) scale(.8)"><use href="#hoa-phuong"/></g>
-          <g transform="translate(334 50) scale(.55)"><use href="#hoa-phuong"/></g>
-        </g>
-      </svg>
+      <img src="anh/ao-hero.jpg" alt="Áo lớp cotton xanh và trắng in số sau lưng, chụp trước bảng xanh và hoa phượng">
+      
       <div class="tem"><span><small>CHỈ TỪ</small><b>99K</b><small>/ ÁO · MẪU</small></span></div>
     </div>
   </div>
@@ -448,6 +424,11 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
         </svg>
       </div>
       <div class="hien">
+        <div class="anh-that-luoi" aria-label="Ảnh chụp áo lớp thực tế">
+          <img src="anh/ao-combo.jpg" alt="Các màu áo lớp cotton cùng thước dây chọn size" loading="lazy">
+          <img src="anh/ao-detail.jpg" alt="Cận cảnh vải cotton và hình in số áo lớp" loading="lazy">
+          <img src="anh/ao-thuc-te.jpg" alt="Học sinh hư cấu mặc áo lớp chụp từ phía sau ở sân trường" loading="lazy">
+        </div>
         <div class="chon-mau" id="chon-mau">
           <button type="button" data-mau="co-dien" aria-pressed="true"><b>CỔ ĐIỂN</b><span>Chữ LỚP MÌNH + tên lớp to giữa ngực</span></button>
           <button type="button" data-mau="phuong" aria-pressed="false"><b>PHƯỢNG ĐỎ</b><span>Ba bông phượng, chữ viết tay</span></button>
@@ -520,12 +501,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
     <!-- SỬA: giá thật -->
     <div class="goi-luoi">
       <article class="goi the hien">
+        <img class="anh-goi" src="anh/ao-detail.jpg" alt="Chi tiết áo lớp cotton có in số" loading="lazy">
         <h3>Dưới 20 áo</h3><p class="so-ao">nhóm bạn, câu lạc bộ</p>
         <div class="gia"><strong>120.000đ</strong><small>/ áo</small></div>
         <ul><li>In tên + số từng bạn</li><li>Chọn 1 trong 4 mẫu, 6 màu vải</li><li>Gửi bản xem trước trước khi in</li></ul>
         <a class="nut xanh" href="#dat-hang" data-goi="duoi-20">Chọn gói này</a>
       </article>
       <article class="goi noi the hien">
+        <img class="anh-goi" src="anh/ao-combo.jpg" alt="Nhiều màu áo lớp trong gói tập thể" loading="lazy">
         <span class="ruy-bang">Lớp hay chọn</span>
         <h3>20–40 áo</h3><p class="so-ao">trọn một lớp học</p>
         <div class="gia"><s>120.000đ</s><strong>110.000đ</strong><small>/ áo</small><span class="tag-mau">Ưu đãi mẫu</span></div>
@@ -533,6 +516,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
         <a class="nut" href="#dat-hang" data-goi="20-40">Chọn gói này</a>
       </article>
       <article class="goi the hien">
+        <img class="anh-goi" src="anh/ao-thuc-te.jpg" alt="Nhóm học sinh mặc áo lớp trên sân trường" loading="lazy">
         <h3>Trên 40 áo</h3><p class="so-ao">lớp đông, cả khối</p>
         <div class="gia"><s>120.000đ</s><strong>99.000đ</strong><small>/ áo</small><span class="tag-mau">Ưu đãi mẫu</span></div>
         <ul><li>Tất cả quyền lợi gói 20–40 áo</li><li><b>Tặng 1 cờ lớp</b> in tên lớp</li><li>Giao một lần tới trường</li></ul>

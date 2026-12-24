@@ -74,7 +74,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(251,243,228,.95);backdro
 .huy-hieu{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .huy-hieu li{border:1.5px dashed var(--nau);border-radius:999px;padding:3px 12px;font-size:.86rem;background:#fff8ec}
 .hero-hinh{position:relative}
-.hero-hinh svg{width:100%;height:auto;display:block}
+.hero-hinh img{width:100%;height:auto;display:block;border:2px solid var(--do);border-radius:18px;box-shadow:var(--bong)}
 .phe-hero{position:absolute;left:5%;top:7%;font-family:var(--f-tay);font-size:1.1rem;color:var(--do);transform:rotate(-6deg);line-height:1.1;text-align:center}
 .phe-hero:after{content:"";display:block;width:70px;height:2px;background:var(--do);margin:2px auto 0;transform:rotate(-4deg)}
 
@@ -84,8 +84,8 @@ header{position:sticky;top:0;z-index:30;background:rgba(251,243,228,.95);backdro
 .the-hs{background:#fffdf7;border:2px solid var(--muc);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:4px 4px 0 var(--muc)}
 .the-dau{background:var(--muc);color:#fff;font-size:.66rem;letter-spacing:1.5px;text-transform:uppercase;padding:5px 8px;display:flex;justify-content:space-between}
 .the-anh{background:var(--nen,#fde6ec);display:grid;place-items:center;padding:8px 0 2px;border-bottom:1px dashed var(--muc)}
-.the-anh svg{width:min(120px,90%);height:auto;transform-origin:50% 8%;animation:du 3.2s ease-in-out infinite}
-.the-hs:nth-child(2n) .the-anh svg{animation-delay:-1.2s}
+.the-anh img{width:min(100%,240px);height:150px;object-fit:cover;border-radius:8px;transform-origin:50% 8%;animation:du 3.2s ease-in-out infinite}
+.the-hs:nth-child(2n) .the-anh img{animation-delay:-1.2s}
 @keyframes du{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
 .the-noi{padding:9px 10px 12px;display:flex;flex-direction:column;gap:3px;flex:1;font-size:.82rem}
 .the-noi h3{font-size:1.02rem;margin:0}
@@ -156,6 +156,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(251,243,228,.95);backdro
 /* ===== GÓI ===== */
 #bang-gia{background:linear-gradient(180deg,rgba(244,167,185,.14),transparent)}
 .goi-luoi{display:grid;gap:20px;margin-top:26px}
+.anh-goi{width:100%;height:150px;object-fit:cover;border-radius:8px;border:1px solid var(--do)}
 .goi{display:flex;flex-direction:column;gap:8px}
 .goi h3{font-size:1.4rem;margin:0}
 .goi .so{font-family:var(--f-giay);font-size:2rem;font-weight:700;color:var(--do);line-height:1}
@@ -283,30 +284,7 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size
       </div>
       <ul class="huy-hieu"><li>Móc tay 100%</li><li>Len cotton mềm</li><li>Kèm thẻ tên viết tay</li></ul>
     </div>
-    <div class="hero-hinh hien" role="img" aria-label="Chiếc cặp học sinh màu hồng treo hai móc khoá len hình nhím và cá voi, bên cạnh cuộn len và kim móc">
-      <svg viewBox="0 0 420 400" aria-hidden="true">
-        <defs><pattern id="o-hero" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 8h16" stroke="#e7a39b" stroke-width="1" opacity=".6"/></pattern></defs>
-        <rect x="10" y="20" width="400" height="370" rx="18" fill="#fffaf0" stroke="#c8423b" stroke-width="2"/>
-        <rect x="18" y="28" width="384" height="354" rx="12" fill="url(#o-hero)" stroke="#c8423b" stroke-width="1"/>
-        <!-- cặp -->
-        <path d="M150 74q50-40 100 0" fill="none" stroke="#23395b" stroke-width="12" stroke-linecap="round"/>
-        <path d="M150 74q50-40 100 0" fill="none" stroke="#e2849b" stroke-width="6" stroke-linecap="round"/>
-        <rect x="96" y="70" width="210" height="270" rx="44" fill="#f4a7b9" stroke="#23395b" stroke-width="4"/>
-        <path d="M96 150q105 30 210 0" fill="none" stroke="#23395b" stroke-width="3"/>
-        <rect x="128" y="196" width="146" height="110" rx="26" fill="#f8c3cf" stroke="#23395b" stroke-width="3.5"/>
-        <path d="M140 216h122" stroke="#23395b" stroke-width="3" stroke-dasharray="6 5"/>
-        <rect x="186" y="208" width="30" height="16" rx="4" fill="#fbf3e4" stroke="#23395b" stroke-width="2.5"/>
-        <path d="M118 126h40" stroke="#23395b" stroke-width="3" stroke-dasharray="5 5"/>
-        <circle cx="168" cy="236" r="10" fill="#9bc97a" stroke="#23395b" stroke-width="2.5"/><path d="M164 236l3 3 6-6" fill="none" stroke="#23395b" stroke-width="2.5" stroke-linecap="round"/>
-        <!-- thú len treo -->
-        <g class="du-hero"><use href="#tl-nhim" x="236" y="200" width="104" height="122"/></g>
-        <use href="#tl-ca-voi" x="58" y="150" width="88" height="104" transform="rotate(10 102 160)"/>
-        <path d="M238 214q-6-14-20-6" fill="none" stroke="#9aa3b5" stroke-width="3"/>
-        <!-- cuộn len + kim móc -->
-        <g transform="translate(316 300)"><circle r="40" fill="#9bc97a" stroke="#23395b" stroke-width="3.5"/><path d="M-34-18q34 10 66-4M-38 4q36 10 74-2M-30 24q30 8 56-6M-14-36q-6 36 8 74M10-38q-10 40 4 76" fill="none" stroke="#6fa34f" stroke-width="3"/><path d="M30 26q30 20 50 4" fill="none" stroke="#9bc97a" stroke-width="4" stroke-linecap="round"/></g>
-        <g transform="rotate(-24 120 360)"><rect x="30" y="354" width="170" height="8" rx="4" fill="#d7dbe3" stroke="#23395b" stroke-width="2.5"/><path d="M200 354q12 0 10 8" fill="none" stroke="#23395b" stroke-width="3"/><rect x="60" y="350" width="60" height="16" rx="8" fill="#a8714a" stroke="#23395b" stroke-width="2.5"/></g>
-      </svg>
-      <div class="phe-hero">Hạnh kiểm:<br>Tốt!</div>
+    <div class="hero-hinh hien"><img src="anh/hero.jpg" alt="Ba móc khoá thú len móc tay đặt trên nền sổ học trò và cuộn len" fetchpriority="high"></div>
     </div>
   </div>
 </section>
@@ -397,7 +375,7 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size
     <h2 class="tieu-de" id="tt-gia">Bảng <em>học phí</em></h2>
     <div class="goi-luoi">
       <!-- SỬA: giá các gói -->
-      <div class="giay goi hien">
+      <div class="giay goi hien"><img class="anh-goi" src="anh/hero.jpg" alt="Một móc khoá thú len móc tay" loading="lazy">
         <h3>1 con</h3>
         <div class="so">35.000đ <s>45.000đ</s></div>
         <ul><li>Chọn 1 trong 6 bạn len</li><li>Kèm thẻ tên viết tay</li><li>Túi giấy kraft xinh</li></ul>
@@ -405,14 +383,14 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size
         <button class="btn btn-vien" type="button" data-goi="1 con — 35.000đ">Chọn gói này</button>
       </div>
       <div class="giay goi noi hien">
-        <span class="tem">Hay làm quà</span>
+        <img class="anh-goi" src="anh/bo-ba.jpg" alt="Bộ ba móc khoá len làm quà" loading="lazy"><span class="tem">Hay làm quà</span>
         <h3>Bộ 3 con</h3>
         <div class="so">99.000đ <s>105.000đ</s></div>
         <ul><li>3 bạn len tuỳ chọn</li><li>Hộp quà + thiệp viết tay</li><li>Hợp tặng sinh nhật bạn thân</li></ul>
         <p class="phe">“Tiến bộ rõ, có tinh thần đồng đội.”</p>
         <button class="btn btn-do" type="button" data-goi="Bộ 3 con — 99.000đ">Chọn gói này</button>
       </div>
-      <div class="giay goi hien">
+      <div class="giay goi hien"><img class="anh-goi" src="anh/ca-nhom.jpg" alt="Nhóm móc khoá thú len nhiều màu" loading="lazy">
         <h3>Cả nhóm 10 con</h3>
         <div class="so">300.000đ <s>350.000đ</s></div>
         <ul><li>Chỉ 30.000đ một con</li><li>Móc khoá đồng phục cho nhóm, CLB</li><li>Thêu chữ cái tên từng bạn</li></ul>
@@ -600,7 +578,7 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size
     {id:'ech',ten:'Ếch Cốm',loai:'Lưỡng cư',nen:'#e6f2da',so:'Nhảy dây, nhảy xa, nhảy cóc',phe:'Thể dục xuất sắc, cần giữ trật tự.'}
   ];
   var THEO_ID={};THU_LEN.forEach(function(t){THEO_ID[t.id]=t;});
-  function hinh(id){return '<svg viewBox="0 0 120 140" aria-hidden="true"><use href="#tl-'+id+'"/></svg>';}
+  function hinh(id){var ten=THEO_ID[id].ten;var anh=id==='nhim'?'anh/hero.jpg':id==='gau'?'anh/bo-ba.jpg':id==='ca-voi'?'anh/ca-nhom.jpg':id==='nam'?'anh/ca-nhom.jpg':id==='meo'?'anh/treo-cap.jpg':'anh/bo-ba.jpg';return '<img src="'+anh+'" alt="Móc khoá len '+ten+' móc tay" loading="lazy">';}
 
   var thongBao=document.getElementById('thong-bao'),tbHen;
   function bao(t){thongBao.textContent=t;thongBao.classList.add('hien-ra');clearTimeout(tbHen);tbHen=setTimeout(function(){thongBao.classList.remove('hien-ra');},2000);}

@@ -70,7 +70,9 @@ header{position:sticky;top:0;z-index:40;background:#1d1a17f2;color:var(--giay);b
 .huyhieu div{background:#fffaf0aa;border:1px solid var(--line);border-radius:14px;padding:10px 8px;text-align:center;font-size:.74rem;font-weight:700;line-height:1.3}
 .huyhieu svg{width:26px;height:26px;margin:0 auto 4px}
 .hero-art{position:relative;max-width:520px;margin:0 auto;width:100%}
-.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 22px 30px #3a2a1426)}
+.hero-art .anh-hero{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.anh-san-pham{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px}
+.chu-the .anh-san-pham{height:104px;object-fit:cover;margin-bottom:10px;border-radius:12px}
 .hero-note{position:absolute;right:4%;bottom:6%;background:var(--muc);color:var(--giay);border-radius:14px;padding:9px 13px;font-size:.74rem;font-weight:600;transform:rotate(2deg);box-shadow:var(--shadow)}
 .hero-note b{color:var(--kim2)}
 
@@ -270,56 +272,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--kim2)}
     </div>
     <div class="hero-art reveal">
       <!-- Minh hoạ: bức "Phúc" treo trên dây, nghiên mực, bút lông, cành mai -->
-      <svg viewBox="0 0 520 520" role="img" aria-label="Bức thư pháp chữ Phúc trên giấy dó, bên cạnh nghiên mực và bút lông">
-        <defs>
-          <filter id="hGiay" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".015 .7" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .55 0 0 0 0 .45 0 0 0 0 .28 0 0 0 .22 0"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter>
-          <filter id="hMuc"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
-          <linearGradient id="hCan" x1="0" x2="1"><stop offset="0" stop-color="#6b4a2b"/><stop offset=".5" stop-color="#a77b4c"/><stop offset="1" stop-color="#5c3e23"/></linearGradient>
-          <radialGradient id="hNghien" cx=".45" cy=".35"><stop offset="0" stop-color="#4a4540"/><stop offset="1" stop-color="#151311"/></radialGradient>
-        </defs>
-        <circle cx="270" cy="230" r="210" fill="#ebdcbb" opacity=".55"/>
-        <!-- cành mai -->
-        <g stroke="#5a3d26" stroke-width="5" stroke-linecap="round" fill="none"><path d="M520 70 C440 80 400 110 360 150"/><path d="M450 86 C440 60 420 50 404 46"/><path d="M410 120 C400 140 404 160 396 176"/></g>
-        <g fill="#c9a227"><circle cx="404" cy="44" r="9"/><circle cx="440" cy="76" r="8"/><circle cx="394" cy="178" r="8"/><circle cx="372" cy="140" r="7"/><circle cx="486" cy="74" r="9"/></g>
-        <g fill="#e6cf7a"><circle cx="404" cy="44" r="3"/><circle cx="440" cy="76" r="3"/><circle cx="394" cy="178" r="3"/><circle cx="486" cy="74" r="3"/></g>
-        <!-- dây treo -->
-        <path d="M150 40 L260 10 L370 40" stroke="#7a5a3a" stroke-width="2" fill="none"/>
-        <circle cx="260" cy="10" r="5" fill="#7a5a3a"/>
-        <!-- trục cuộn -->
-        <rect x="130" y="36" width="260" height="14" rx="7" fill="url(#hCan)"/>
-        <rect x="120" y="38" width="14" height="10" rx="3" fill="#3a2717"/><rect x="386" y="38" width="14" height="10" rx="3" fill="#3a2717"/>
-        <!-- giấy dó -->
-        <path d="M146 50 H374 V380 Q372 386 366 384 H154 Q148 386 146 380 Z" fill="#f6edd8" filter="url(#hGiay)"/>
-        <rect x="160" y="64" width="200" height="300" fill="none" stroke="#c9a22766" stroke-width="1"/>
-        <text x="255" y="250" text-anchor="middle" font-family="Charm, cursive" font-weight="700" font-size="86" fill="#1d1a17" filter="url(#hMuc)">Phúc</text>
-        <g fill="#1d1a17" opacity=".85"><circle cx="178" cy="300" r="3"/><circle cx="188" cy="306" r="1.6"/></g>
-        <text x="346" y="78" font-family="Be Vietnam Pro, sans-serif" font-size="10" fill="#6d6151" writing-mode="tb">Xuân Đinh Mùi</text>
-        <rect x="318" y="320" width="34" height="34" rx="3" fill="#b3261e" transform="rotate(-3 335 337)"/>
-        <text x="335" y="344" text-anchor="middle" font-family="Charm, cursive" font-weight="700" font-size="20" fill="#f6edd8" transform="rotate(-3 335 337)">Nhỏ</text>
-        <!-- trục dưới -->
-        <rect x="138" y="380" width="244" height="12" rx="6" fill="url(#hCan)"/>
-        <!-- mặt bàn -->
-        <path d="M0 440 Q260 418 520 440 V520 H0Z" fill="#5c432c"/>
-        <path d="M0 440 Q260 418 520 440" stroke="#7a5a3a" stroke-width="3" fill="none"/>
-        <!-- nghiên mực -->
-        <ellipse cx="120" cy="458" rx="92" ry="26" fill="#0e0d0c" opacity=".35"/>
-        <ellipse cx="120" cy="448" rx="88" ry="28" fill="url(#hNghien)"/>
-        <ellipse cx="128" cy="444" rx="56" ry="15" fill="#0a0908"/>
-        <ellipse cx="116" cy="440" rx="20" ry="4" fill="#ffffff22"/>
-        <rect x="160" y="408" width="30" height="58" rx="5" fill="#2b2622" transform="rotate(30 175 437)"/>
-        <rect x="160" y="408" width="30" height="12" rx="4" fill="#c9a227" transform="rotate(30 175 437)"/>
-        <!-- bút lông -->
-        <g transform="rotate(-18 380 450)">
-          <rect x="260" y="440" width="210" height="13" rx="6" fill="url(#hCan)"/>
-          <rect x="430" y="440" width="10" height="13" fill="#3a2717"/>
-          <circle cx="474" cy="446" r="6" fill="none" stroke="#b3261e" stroke-width="2.5"/>
-          <rect x="246" y="438" width="20" height="17" rx="3" fill="#2b2622"/>
-          <path d="M248 438 C220 438 196 444 182 447 C196 450 220 455 248 455 Z" fill="#1d1a17"/>
-          <path d="M248 441 C226 442 210 445 198 447" stroke="#e8dcc4" stroke-width="1" opacity=".5" fill="none"/>
-        </g>
-        <!-- giọt mực -->
-        <circle cx="236" cy="488" r="7" fill="#1d1a17"/><circle cx="250" cy="494" r="3" fill="#1d1a17"/>
-      </svg>
+      <img class="anh-san-pham anh-hero" src="anh/buc-phuc.jpg" alt="B&#7913;c th&#432; ph&#225;p ch&#7919; Ph&#250;c tr&#234;n gi&#7845;y d&#243;, c&#7841;nh nghi&#234;n m&#7921;c v&#224; b&#250;t l&#244;ng" fetchpriority="high">
       <div class="hero-note">Viết theo tên bạn gõ · <b>giao toàn quốc</b></div>
     </div>
   </div>
@@ -424,12 +377,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--kim2)}
     <h2 class="h2">6 chữ được chọn nhiều dịp Tết</h2>
     <p class="lead">Chưa biết viết gì? Chọn một chữ hợp với người nhận. Bấm vào thẻ để xem bút chạy chữ đó.</p>
     <div class="sau-chu" id="sauChu">
-      <article class="chu-the reveal" data-chu="An"><span class="trien-nho"></span><div class="chu">An</div><h3>An — bình an</h3><p>Một năm êm ả, nhà cửa yên vui.</p><span class="hop">Hợp tặng: ông bà, bố mẹ</span><button type="button">Xem bút chạy</button></article>
-      <article class="chu-the reveal" data-chu="Phúc"><span class="trien-nho"></span><div class="chu">Phúc</div><h3>Phúc — phúc lành</h3><p>Điều tốt đẹp đến với cả gia đình.</p><span class="hop">Hợp tặng: treo phòng khách</span><button type="button">Xem bút chạy</button></article>
-      <article class="chu-the reveal" data-chu="Lộc"><span class="trien-nho"></span><div class="chu">Lộc</div><h3>Lộc — may mắn</h3><p>Lộc xuân đầu năm, việc gì cũng hanh thông.</p><span class="hop">Hợp tặng: cô chú bán hàng</span><button type="button">Xem bút chạy</button></article>
-      <article class="chu-the reveal" data-chu="Nhẫn"><span class="trien-nho"></span><div class="chu">Nhẫn</div><h3>Nhẫn — kiên nhẫn</h3><p>Bình tĩnh một chút, mọi chuyện sẽ ổn.</p><span class="hop">Hợp tặng: bạn ôn thi</span><button type="button">Xem bút chạy</button></article>
-      <article class="chu-the reveal" data-chu="Tâm"><span class="trien-nho"></span><div class="chu">Tâm</div><h3>Tâm — tấm lòng</h3><p>Sống tử tế, làm việc bằng cả trái tim.</p><span class="hop">Hợp tặng: thầy cô</span><button type="button">Xem bút chạy</button></article>
-      <article class="chu-the reveal" data-chu="Hiếu"><span class="trien-nho"></span><div class="chu">Hiếu</div><h3>Hiếu — hiếu thảo</h3><p>Lời cảm ơn thầm lặng gửi bố mẹ.</p><span class="hop">Hợp tặng: con tặng bố mẹ</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="An"><img class="anh-san-pham" src="anh/buc-an-khung.jpg" alt="Tranh ch&#7919; An vi&#7871;t tay tr&#234;n gi&#7845;y d&#243;" loading="lazy"><span class="trien-nho"></span><div class="chu">An</div><h3>An — bình an</h3><p>Một năm êm ả, nhà cửa yên vui.</p><span class="hop">Hợp tặng: ông bà, bố mẹ</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Phúc"><img class="anh-san-pham" src="anh/buc-phuc.jpg" alt="Tranh ch&#7919; Ph&#250;c vi&#7871;t tay tr&#234;n gi&#7845;y d&#243;" loading="lazy"><span class="trien-nho"></span><div class="chu">Phúc</div><h3>Phúc — phúc lành</h3><p>Điều tốt đẹp đến với cả gia đình.</p><span class="hop">Hợp tặng: treo phòng khách</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Lộc"><img class="anh-san-pham" src="anh/bo-ba-chu.jpg" alt="Tranh ch&#7919; L&#7897;c vi&#7871;t tay tr&#234;n gi&#7845;y d&#243;" loading="lazy"><span class="trien-nho"></span><div class="chu">Lộc</div><h3>Lộc — may mắn</h3><p>Lộc xuân đầu năm, việc gì cũng hanh thông.</p><span class="hop">Hợp tặng: cô chú bán hàng</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Nhẫn"><img class="anh-san-pham" src="anh/tay-viet-thu-phap.jpg" alt="Tay h&#7885;c sinh c&#7847;m b&#250;t l&#244;ng vi&#7871;t tr&#234;n gi&#7845;y d&#243;" loading="lazy"><span class="trien-nho"></span><div class="chu">Nhẫn</div><h3>Nhẫn — kiên nhẫn</h3><p>Bình tĩnh một chút, mọi chuyện sẽ ổn.</p><span class="hop">Hợp tặng: bạn ôn thi</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Tâm"><img class="anh-san-pham" src="anh/buc-an-khung.jpg" alt="C&#7853;n c&#7843;nh tranh th&#432; ph&#225;p th&#7911; c&#244;ng" loading="lazy"><span class="trien-nho"></span><div class="chu">Tâm</div><h3>Tâm — tấm lòng</h3><p>Sống tử tế, làm việc bằng cả trái tim.</p><span class="hop">Hợp tặng: thầy cô</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Hiếu"><img class="anh-san-pham" src="anh/bo-ba-chu.jpg" alt="B&#7897; tranh th&#432; ph&#225;p l&#224;m qu&#224; t&#7863;ng" loading="lazy"><span class="trien-nho"></span><div class="chu">Hiếu</div><h3>Hiếu — hiếu thảo</h3><p>Lời cảm ơn thầm lặng gửi bố mẹ.</p><span class="hop">Hợp tặng: con tặng bố mẹ</span><button type="button">Xem bút chạy</button></article>
     </div>
   </div>
 </section>
@@ -470,7 +423,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--kim2)}
     <p class="lead">Giá đã gồm viết tay, đóng triện và ống/hộp đựng chống gập. <!-- SỬA: giá các gói --></p>
     <div class="goi-grid">
       <div class="goi reveal">
-        <div class="minh"><svg viewBox="0 0 90 110" aria-hidden="true"><rect x="10" y="6" width="70" height="98" fill="#f6edd8" stroke="#c9b99a"/><text x="45" y="64" text-anchor="middle" font-family="Charm" font-weight="700" font-size="30" fill="#1d1a17">An</text><rect x="62" y="84" width="12" height="12" fill="#b3261e"/></svg></div>
+        <div class="minh"><img class="anh-san-pham" src="anh/buc-phuc.jpg" alt="B&#7913;c th&#432; ph&#225;p ch&#7919; An tr&#234;n gi&#7845;y d&#243; kh&#7893; A4" loading="lazy"></div>
         <h3>Bức A4</h3><span class="kich">21 × 30 cm · giấy dó cuộn ống</span>
         <div class="gia-goi"><s>129.000đ</s><b>89.000đ</b></div>
         <ul><li>1 tên hoặc 1 chữ Tết</li><li>Đóng triện đỏ, ghi lạc khoản</li><li>Ống giấy chống gập</li></ul>
@@ -478,14 +431,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--kim2)}
       </div>
       <div class="goi noi reveal">
         <span class="nhan">Hay được tặng</span>
-        <div class="minh"><svg viewBox="0 0 110 110" aria-hidden="true"><rect x="4" y="4" width="102" height="102" rx="3" fill="#c9a227"/><rect x="10" y="10" width="90" height="90" fill="#3a2717"/><rect x="14" y="14" width="82" height="82" fill="#f6edd8"/><text x="55" y="66" text-anchor="middle" font-family="Charm" font-weight="700" font-size="30" fill="#1d1a17">Phúc</text><rect x="78" y="80" width="11" height="11" fill="#b3261e"/></svg></div>
+        <div class="minh"><img class="anh-san-pham" src="anh/buc-an-khung.jpg" alt="Tranh th&#432; ph&#225;p ch&#7919; An trong khung g&#7895;" loading="lazy"></div>
         <h3>Bức A3 có khung</h3><span class="kich">30 × 42 cm · khung gỗ, kính mica</span>
         <div class="gia-goi"><s>249.000đ</s><b>189.000đ</b></div>
         <ul><li>Tên + câu chúc ngắn</li><li>Khung gỗ có móc treo sẵn</li><li>Hộp quà giấy kraft, thiệp viết tay</li></ul>
         <a href="#dat-hang" class="btn btn-kim" data-goi="a3">Chọn bức A3</a>
       </div>
       <div class="goi reveal">
-        <div class="minh"><svg viewBox="0 0 150 110" aria-hidden="true"><g><rect x="4" y="14" width="44" height="84" fill="#f6edd8" stroke="#c9b99a"/><text x="26" y="64" text-anchor="middle" font-family="Charm" font-weight="700" font-size="20">An</text></g><g><rect x="53" y="6" width="44" height="92" fill="#f6edd8" stroke="#c9b99a"/><text x="75" y="60" text-anchor="middle" font-family="Charm" font-weight="700" font-size="20">Phúc</text></g><g><rect x="102" y="14" width="44" height="84" fill="#f6edd8" stroke="#c9b99a"/><text x="124" y="64" text-anchor="middle" font-family="Charm" font-weight="700" font-size="20">Lộc</text></g></svg></div>
+        <div class="minh"><img class="anh-san-pham" src="anh/bo-ba-chu.jpg" alt="B&#7897; ba tranh th&#432; ph&#225;p An, Ph&#250;c v&#224; L&#7897;c tr&#234;n gi&#7845;y d&#243;" loading="lazy"></div>
         <h3>Bộ 3 chữ</h3><span class="kich">3 bức A4 · chọn chữ tuỳ ý</span>
         <div class="gia-goi"><s>387.000đ</s><b>239.000đ</b></div>
         <ul><li>3 chữ hoặc 3 tên khác nhau</li><li>Hợp tặng cả nhà, cả nhóm bạn</li><li>Gói chung một ống lớn</li></ul>

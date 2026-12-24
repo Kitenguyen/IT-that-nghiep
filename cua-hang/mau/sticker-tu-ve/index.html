@@ -73,7 +73,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,253,246,.94);backdro
 .huy-hieu li{background:#fff;border:2px solid var(--muc);border-radius:999px;padding:4px 12px;font-size:.86rem;font-weight:600}
 .huy-hieu li:nth-child(1){transform:rotate(-2deg)}.huy-hieu li:nth-child(2){transform:rotate(1.5deg);background:var(--bacha)}.huy-hieu li:nth-child(3){transform:rotate(-1deg);background:var(--chanh)}
 .hero-hinh{position:relative}
-.hero-hinh svg{width:100%;height:auto;display:block}
+.hero-hinh img{width:100%;height:auto;display:block;border:4px solid var(--muc);border-radius:26px;box-shadow:var(--bong)}
 .ghi-chu-tay{position:absolute;font-family:var(--f-tay);font-size:1.1rem;background:#fff;border:2px solid var(--muc);border-radius:12px;padding:2px 10px;box-shadow:3px 3px 0 var(--muc)}
 .gc1{right:4%;top:-6px;transform:rotate(4deg)}
 .gc2{left:2%;bottom:4%;transform:rotate(-5deg);background:var(--chanh)}
@@ -113,7 +113,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,253,246,.94);backdro
 .tam{background:#fff;border:3px solid var(--muc);border-radius:var(--bo);overflow:hidden;box-shadow:var(--bong);display:flex;flex-direction:column}
 .tam:nth-child(odd){transform:rotate(-.8deg)}.tam:nth-child(even){transform:rotate(.8deg)}
 .tam-hinh{background:var(--nen,#fde3ef);padding:10px;border-bottom:3px solid var(--muc)}
-.tam-hinh svg{width:100%;height:auto;display:block}
+.tam-hinh img{width:100%;height:100%;min-height:170px;object-fit:cover;display:block;border-radius:14px}
 .tam-chu{padding:10px 10px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
 .tam-chu h3{font-size:1.08rem;margin:0}
 .tam-chu p{margin:0;color:var(--muc-nhat);font-size:.82rem;line-height:1.4}
@@ -135,6 +135,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,253,246,.94);backdro
 
 /* ===== GÓI ===== */
 .goi-luoi{display:grid;gap:22px;margin-top:28px}
+.anh-goi{width:100%;height:150px;object-fit:cover;border-radius:16px;border:2px solid var(--muc)}
 .goi{background:#fff;border:3px solid var(--muc);border-radius:var(--bo);padding:24px 20px;box-shadow:var(--bong);position:relative;display:flex;flex-direction:column;gap:10px}
 .goi h3{font-size:1.5rem;margin:0}
 .goi .so{font-family:var(--f-tron);font-weight:800;font-size:2.2rem;line-height:1}
@@ -263,38 +264,7 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size
         <li>Cắt sẵn từng hình</li><li>Có lớp phủ bóng</li><li>Hẹn giao ở cổng trường</li>
       </ul>
     </div>
-    <div class="hero-hinh hien" role="img" aria-label="Tấm sticker 12 hình vẽ tay đặt trên bàn học cạnh bút chì và cuốn vở">
-      <svg viewBox="0 0 420 380" aria-hidden="true">
-        <defs><pattern id="o-ban" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#3fc6aa" stroke-width="1"/></pattern></defs>
-        <rect x="6" y="18" width="408" height="350" rx="30" fill="#5ce1c6" stroke="#2f2545" stroke-width="4"/>
-        <rect x="6" y="18" width="408" height="350" rx="30" fill="url(#o-ban)" opacity=".7"/>
-        <!-- cuốn vở -->
-        <g transform="rotate(8 330 120)"><rect x="262" y="40" width="140" height="180" rx="10" fill="#8b6cff" stroke="#2f2545" stroke-width="4"/><rect x="284" y="70" width="96" height="40" rx="6" fill="#fff" stroke="#2f2545" stroke-width="3"/><path d="M294 84h70M294 96h50" stroke="#c9c0e8" stroke-width="3" stroke-linecap="round"/><use href="#st-sao" x="340" y="150" width="48" height="48" class="st-svg"/></g>
-        <!-- tấm sticker -->
-        <g transform="rotate(-5 180 210)">
-          <rect x="40" y="70" width="270" height="270" rx="18" fill="#2f2545" opacity=".18" transform="translate(8 10)"/>
-          <rect x="40" y="70" width="270" height="270" rx="18" fill="#fff" stroke="#2f2545" stroke-width="4"/>
-          <text x="58" y="98" font-family="Baloo 2,sans-serif" font-weight="800" font-size="16" fill="#2f2545">BƠ STUDIO · tấm số 01</text>
-          <g fill="none" stroke="#c9c0e8" stroke-width="2" stroke-dasharray="5 5">
-            <circle cx="92" cy="140" r="30"/><circle cx="155" cy="140" r="30"/><circle cx="218" cy="140" r="30"/><circle cx="276" cy="140" r="26"/>
-            <circle cx="92" cy="208" r="30"/><circle cx="155" cy="208" r="30"/><circle cx="218" cy="208" r="30"/><circle cx="276" cy="208" r="26"/>
-            <circle cx="92" cy="276" r="30"/><circle cx="155" cy="276" r="30"/><circle cx="218" cy="276" r="30"/>
-          </g>
-          <use href="#st-meo" x="66" y="114" width="52" height="52"/><use href="#st-banh-bao" x="129" y="114" width="52" height="52"/><use href="#st-cuc-tay" x="192" y="114" width="52" height="52"/><use href="#st-binh-sua" x="252" y="116" width="48" height="48"/>
-          <use href="#st-may" x="66" y="182" width="52" height="52"/><use href="#st-sao" x="129" y="182" width="52" height="52"/><use href="#st-but-chi" x="192" y="182" width="52" height="52"/><use href="#st-dau-tay" x="252" y="184" width="48" height="48"/>
-          <use href="#st-cau-vong" x="66" y="250" width="52" height="52"/><use href="#st-kem" x="129" y="250" width="52" height="52"/><use href="#st-meo" x="192" y="250" width="52" height="52"/>
-          <!-- ô trống: hình đã bóc -->
-          <path d="M252 258c10-12 34-10 44 4" fill="none" stroke="#2f2545" stroke-width="2" stroke-dasharray="4 4"/>
-          <text x="248" y="300" font-family="Patrick Hand,cursive" font-size="15" fill="#6b6280">đã bóc!</text>
-        </g>
-        <!-- hình vừa bóc bay ra -->
-        <use href="#st-banh-bao" x="318" y="244" width="78" height="78" class="st-svg" transform="rotate(14 357 283)"/>
-        <!-- bút chì -->
-        <g transform="rotate(-28 120 352)"><rect x="40" y="340" width="150" height="20" rx="4" fill="#ffe14d" stroke="#2f2545" stroke-width="4"/><path d="M190 340l28 10-28 10z" fill="#f6c999" stroke="#2f2545" stroke-width="4" stroke-linejoin="round"/><path d="M210 347l8 3-8 3z" fill="#2f2545"/><rect x="24" y="340" width="20" height="20" rx="4" fill="#ff7eb6" stroke="#2f2545" stroke-width="4"/></g>
-      </svg>
-      <span class="ghi-chu-tay gc1">vẽ tay 100%</span>
-      <span class="ghi-chu-tay gc2">bóc là dán, không cần kéo cắt</span>
-    </div>
+    <div class="hero-hinh hien"><img src="anh/hero.jpg" alt="Tấm sticker 12 hình cắt sẵn trên bàn học kẻ ô, phối màu hồng, bạc hà và vàng" fetchpriority="high"></div>
   </div>
 </section>
 
@@ -379,20 +349,20 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size
     <h2 class="tieu-de-khoi" id="tt-gia">Chọn gói <mark>vừa túi</mark></h2>
     <div class="goi-luoi">
       <!-- SỬA: giá các gói -->
-      <div class="goi hien">
+      <div class="goi hien"><img class="anh-goi" src="anh/hero.jpg" alt="Một tấm sticker 12 hình cắt sẵn" loading="lazy">
         <h3>1 tấm</h3>
         <div class="so">15.000đ <s>20.000đ</s></div>
         <ul><li>12 hình cắt sẵn</li><li>Chọn 1 trong 6 chủ đề</li><li>Hợp để thử dán lần đầu</li></ul>
         <button class="btn btn-trang" type="button" data-goi="1 tấm — 15.000đ">Chọn gói này</button>
       </div>
       <div class="goi noi hien">
-        <span class="ruy-bang">Nhiều bạn chọn</span>
+        <img class="anh-goi" src="anh/combo.jpg" alt="Nhiều tấm sticker phối chủ đề trong combo năm tấm" loading="lazy"><span class="ruy-bang">Nhiều bạn chọn</span>
         <h3>Combo 5 tấm</h3>
         <div class="so">65.000đ <s>75.000đ</s></div>
         <ul><li>60 hình, trộn chủ đề tuỳ ý</li><li>Tặng 1 hình vẽ tay của Bơ</li><li>Đủ dán vở cả học kỳ</li></ul>
         <button class="btn btn-vang" type="button" data-goi="Combo 5 tấm — 65.000đ">Chọn gói này</button>
       </div>
-      <div class="goi hien">
+      <div class="goi hien"><img class="anh-goi" src="anh/ca-lop.jpg" alt="Cận cảnh sticker thật trong gói dành cho cả lớp" loading="lazy">
         <h3>Cả lớp 40 tấm</h3>
         <div class="so">480.000đ <s>600.000đ</s></div>
         <ul><li>Chỉ 12.000đ một tấm</li><li>In thêm tên lớp lên góc tấm</li><li>Giao một lần cho lớp trưởng</li></ul>
@@ -736,7 +706,8 @@ body>footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size
     var o=[[8,8,-8],[108,4,7],[8,104,6],[108,104,-6]];
     var uses=t.hinh.map(function(id,j){return '<g transform="rotate('+o[j][2]+' '+(o[j][0]+46)+' '+(o[j][1]+46)+')"><use href="#st-'+id+'" x="'+o[j][0]+'" y="'+o[j][1]+'" width="92" height="92"/></g>';}).join('');
     var the=document.createElement('article');the.className='tam hien';
-    the.innerHTML='<div class="tam-hinh" style="--nen:'+t.nen+'"><svg viewBox="0 0 210 210" role="img" aria-label="Tấm sticker '+t.ten+'"><rect x="2" y="2" width="206" height="206" rx="16" fill="#fff" stroke="#2f2545" stroke-width="3"/>'+uses+'<text x="196" y="202" text-anchor="end" font-family="Patrick Hand,cursive" font-size="13" fill="#6b6280">+8 hình nữa</text></svg></div>'+
+    var anh=['anh/hero.jpg','anh/combo.jpg','anh/su-dung.jpg','anh/chi-tiet.jpg','anh/ca-lop.jpg','anh/combo.jpg'][i];
+    the.innerHTML='<div class="tam-hinh"><img src="'+anh+'" alt="Ảnh chụp thật các mẫu sticker cắt sẵn của bộ sưu tập" loading="lazy"></div>'+
       '<div class="tam-chu"><span class="tay" style="color:#6b6280">Tấm số 0'+(i+1)+' · 12 hình</span><h3>'+t.ten+'</h3><p>'+t.mo+'</p><div class="tam-duoi"><b>15.000đ</b><button class="btn btn-nho btn-vang" type="button" data-tam="'+t.ten+'">Chọn tấm này</button></div></div>';
     bst.appendChild(the);
   });
