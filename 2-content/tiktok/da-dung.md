@@ -34,3 +34,9 @@
 | 2027-02-01 | che-tang-tu-chon | Na đứng mười lăm phút chọn topping | kéo topping xếp ly, cộng giá, khuấy rồi đặt | bang-trang |
 | 2027-02-01 | pho-ganh-gio-mo | hẹn 5 giờ sáng nhưng phở đã hết | giờ thật 5–9, ngoài giờ gánh ngủ, hiện suất còn | dem |
 | 2027-02-01 | nuong-ngoi-chia-bill | lần hẹn sáu lộ Na là con bà chủ, khảo sát landing | chia hóa đơn; nút chia đôi né vài lượt rồi dừng | so-tay |
+| 2027-02-08 | com-hop-ktx | gọi từ hành lang KTX | bấm sơ đồ phòng, sáng đèn và đơn gắn số; nồi đếm tới 10:30 | dem |
+| 2027-02-08 | bac-si-laptop | tin nhắn nhóm lớp | chọn triệu chứng, mặt laptop đổi và phiếu khám ra khoảng giá/lời dặn | so-tay |
+| 2027-02-08 | pass-do-cuoi-ky | gặp ở căn tin | kéo đồ vào thùng carton; món có chủ dán ĐÃ PASS | bang-trang |
+| 2027-02-08 | nen-thom-ba-dua | comment dưới ảnh nến | kéo diêm thắp, khói hiện ghi chú hương, sáp mô phỏng chảy ra giá | dien-anh |
+| 2027-02-08 | anh-the-profile | email lúc 2 giờ sáng | thanh biểu cảm, nút chụp có màn trập/flash rồi lộ lịch trống | so-tay |
+| 2027-02-08 | photo-tai-lieu-dem-thi | đứng chờ trước cửa | chọn trang/gáy, bấm In, tờ cuối là bảng giá; có chế độ khẩn cấp | dem |

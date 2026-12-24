@@ -1,0 +1,143 @@
+{
+  "id": "tt-2027-W06-37-nen-thom-ba-dua",
+  "mau": "nen-thom-ba-dua",
+  "kieu": "dien-anh",
+  "khach": {
+    "ten": "Mai, Hân và Thảo"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Ba bạn làm nến|khói trên landing kể mùi?",
+      "dur": 7,
+      "loi": "Dưới ảnh ba chiếc nến tự đổ, có người bình luận: nhìn xinh, mà mùi ra sao? Ba bạn sinh viên ít vốn nhìn nhau. Mùi không chui qua màn hình được.",
+      "start": 0
+    },
+    {
+      "loai": "ke",
+      "chu": "Một hũ nến, ba câu hỏi",
+      "ten": "Ba Đứa Đốt Nến",
+      "mo_ta": "Nến thủ công theo mẻ nhỏ, có thành phần và ghi chú hương.",
+      "dur": 8,
+      "loi": "Mai, Hân và Thảo chia nhau đổ sáp, dán nhãn, ghi thành phần sau giờ học. Khách phân vân giữa trà, vỏ cam và gỗ. Anh nghĩ cách kể bằng chữ.",
+      "start": 7
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Nhóm Ba Đứa Đốt Nến",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Mùi nào hợp lúc học bài vậy anh?"
+        },
+        {
+          "ai": "khach",
+          "chu": "Thắp nến trên trang được không?"
+        },
+        {
+          "ai": "minh",
+          "chu": "Mô phỏng thôi, khói hiện ghi chú."
+        }
+      ],
+      "dur": 9,
+      "loi": "Hân gửi ảnh bình luận vào nhóm, hỏi thắp nến trên landing được không. Anh nói làm mô phỏng: chọn mùi, kéo que diêm, khói hiện tên với ghi chú hương.",
+      "start": 15
+    },
+    {
+      "loai": "cau-tu",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Kể mùi hương kiểu gì?",
+      "y": [
+        {
+          "chu": "Gửi khói qua loa",
+          "bo": true
+        },
+        {
+          "chu": "Bật lửa bằng cổng sạc",
+          "bo": true
+        },
+        {
+          "chu": "Ngửi mùi qua wifi",
+          "bo": true
+        },
+        {
+          "chu": "Kéo diêm, khói ghi chú hương",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Anh gạch gửi khói qua loa, bật lửa cổng sạc, ngửi mùi bằng wifi. Chọn que diêm kéo thắp nến minh hoạ; khói bay thành tên mùi và ghi chú.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác mùi hương bằng hình",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh thật ba hũ nến"
+        },
+        {
+          "khoi": 2,
+          "chu": "Chọn mùi, xem thành phần"
+        },
+        {
+          "khoi": 3,
+          "chu": "Kéo diêm thắp tim nến"
+        },
+        {
+          "khoi": 4,
+          "chu": "Khói ghi tên và nốt hương"
+        },
+        {
+          "khoi": 8,
+          "chu": "Sáp chảy mô phỏng, giá rõ"
+        }
+      ],
+      "dur": 11,
+      "loi": "Anh vẽ ba hũ nến bằng ảnh thật, mỗi hũ có tên mùi và thành phần. Khối chọn mùi đổi nhãn theo lựa chọn. Que diêm kéo ngang thắp tim nến; khói hiện mô tả đã viết. Giữ thao tác thì sáp minh hoạ chảy dần, giá hiện bên cạnh. Có nút bỏ qua để khách xem nội dung ngay.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thắp nến mô phỏng",
+      "dur": 9,
+      "loi": "Anh ráp que diêm kéo, ngọn lửa nhỏ và khói chữ. Sáp minh hoạ thấp dần, giá hiện bên cạnh. Thảo nhắc ghi rõ mô phỏng; anh đồng ý.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Ba bạn xem thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Khói hiện đúng tên mùi rồi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Ghi chú rõ, không cần ngửi qua máy."
+        },
+        {
+          "ai": "khach",
+          "chu": "Bọn em trả công anh một hũ nha."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Ba bạn chọn mùi vỏ cam, khói hiện ghi chú tươi sáng. Mai nói khách dễ hình dung hơn. Các bạn trả công anh một hũ nến; tối đó phòng trọ thơm dịu. Không ai hứa mùi qua màn hình cả.",
+      "start": 56
+    }
+  ]
+}

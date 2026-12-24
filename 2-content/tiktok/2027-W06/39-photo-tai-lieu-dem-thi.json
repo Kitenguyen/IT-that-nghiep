@@ -1,0 +1,141 @@
+{
+  "id": "tt-2027-W06-39-photo-tai-lieu-dem-thi",
+  "mau": "photo-tai-lieu-dem-thi",
+  "kieu": "dem",
+  "khach": {
+    "ten": "Bình và nhóm Photo Tầng Ba"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Đứng trước cửa phòng|máy photo chạy trên landing?",
+      "dur": 7,
+      "loi": "Có bạn đứng chờ anh trước cửa, tay ôm xấp đề cương. Bình định photo giao tận phòng mùa thi, vốn ít nên bắt đầu bằng máy mượn của chú.",
+      "start": 0
+    },
+    {
+      "loai": "ke",
+      "chu": "Đề cương cần ra giấy",
+      "ten": "Photo Tầng Ba",
+      "mo_ta": "In tài liệu theo yêu cầu, hẹn giao tận phòng.",
+      "dur": 8,
+      "loi": "Bình học năm hai, nhận in sau giờ học. Tin mùa thi tới dồn: bao nhiêu trang, ghim hay lò xo, giao lúc nào? Cậu muốn gom lựa chọn rõ.",
+      "start": 7
+    },
+    {
+      "loai": "goi-dien",
+      "ten": "Bình",
+      "nhan": "Cuộc gọi ngay trước cửa",
+      "tin": [
+        {
+          "chu": "Ai cũng hỏi số trang anh ơi."
+        },
+        {
+          "chu": "Đóng gáy lò xo hay ghim nữa."
+        },
+        {
+          "chu": "Đêm trước thi có khẩn cấp nhé?"
+        }
+      ],
+      "dur": 9,
+      "loi": "Bình gọi anh ngay ngoài cửa, xin máy photo trên landing chạy giấy từng tờ. Anh bảo mô phỏng được. Đơn thật vẫn cần xác nhận số trang, kiểu gáy.",
+      "start": 15
+    },
+    {
+      "loai": "cau-tu",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Máy chạy giấy, đơn sao gọn?",
+      "y": [
+        {
+          "chu": "Nuốt cả giáo trình",
+          "bo": true
+        },
+        {
+          "chu": "Giấy tự giao tận phòng",
+          "bo": true
+        },
+        {
+          "chu": "Đồng hồ ép học nhanh",
+          "bo": true
+        },
+        {
+          "chu": "Chọn trang, gáy, bấm In",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Anh gạch máy nuốt giáo trình, giấy tự giao tận phòng, đồng hồ ép học nhanh. Chọn máy photo mô phỏng: nhập trang, chọn gáy, bấm In; tờ cuối hiện giá.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác máy photo mùa thi",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Máy photo và lời giới thiệu"
+        },
+        {
+          "khoi": 2,
+          "chu": "Nhập số trang, chọn kiểu gáy"
+        },
+        {
+          "khoi": 3,
+          "chu": "Bấm In, từng tờ giấy chạy ra"
+        },
+        {
+          "khoi": 4,
+          "chu": "Tờ cuối hiện bảng giá"
+        },
+        {
+          "khoi": 8,
+          "chu": "Khẩn cấp, chờ xác nhận giờ"
+        }
+      ],
+      "dur": 11,
+      "loi": "Anh vẽ máy photo lớn đầu trang, có ô số trang và kiểu đóng gáy. Bấm In, từng tờ giấy minh hoạ chạy ra. Tờ cuối lật mặt, hiện bảng giá do Bình nhập. Công tắc “khẩn cấp đêm trước thi” gửi yêu cầu ưu tiên để Bình xác nhận thời gian, không hứa giao tức thì.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, cho máy chạy giấy",
+      "dur": 9,
+      "loi": "Anh ráp giấy chạy lần lượt, tờ cuối xoay ra bảng giá. Chế độ khẩn cấp có đèn riêng, nhưng ghi rõ chờ Bình xác nhận giờ, không hứa giao tức thì.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Sáng sau buổi in",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Tờ cuối in bảng giá rõ ghê."
+        },
+        {
+          "ai": "minh",
+          "chu": "Khẩn cấp vẫn chờ xác nhận giờ."
+        },
+        {
+          "ai": "khach",
+          "chu": "Thầy thấy rồi, hỏi ai làm đó."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Bình bấm In, cười khi tờ cuối hiện bảng giá. Đêm trước thi nhóm gửi yêu cầu khẩn cấp rồi xác nhận giờ. Sáng sau thầy hỏi ai thiết kế landing. Bình nói rõ thời gian trước khi nhận đơn.",
+      "start": 56
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "tt-2027-W06-38-anh-the-profile",
+  "mau": "anh-the-profile",
+  "kieu": "so-tay",
+  "khach": {
+    "ten": "Duy"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Email 2 giờ sáng|ảnh hồ sơ cười tới đâu?",
+      "dur": 7,
+      "loi": "Hai giờ sáng, anh nhận email ba dòng: em cần ảnh hồ sơ, nghiêm túc mà đừng giống bị gọi lên bảng. Người gửi là Duy, sinh viên mê chụp ảnh.",
+      "start": 0
+    },
+    {
+      "loai": "ke",
+      "chu": "Nghiêm túc, nhưng vẫn là mình",
+      "ten": "Duy Chụp Ảnh Hồ Sơ",
+      "mo_ta": "Ảnh thẻ và ảnh hồ sơ theo lịch hẹn.",
+      "dur": 8,
+      "loi": "Duy chụp ảnh thẻ và hồ sơ giá sinh viên bằng máy ảnh cũ. Bạn bè hỏi ảnh nào hợp xin việc, giờ nào trống, rồi ngại nhắn thêm.",
+      "start": 7
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Email · 02:07",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Cho khách thử biểu cảm trước nhé?"
+        },
+        {
+          "ai": "minh",
+          "chu": "Được, ảnh mẫu đổi nét theo thanh."
+        }
+      ],
+      "dur": 9,
+      "loi": "Duy gửi ảnh mẫu tự dàn dựng, muốn khách thử biểu cảm trước khi đặt lịch. Anh nói thanh kéo làm được; chỉnh tính cách thì chịu, anh cũng chưa biết cách.",
+      "start": 15
+    },
+    {
+      "loai": "cau-tu",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Ảnh hồ sơ cần nét nào?",
+      "y": [
+        {
+          "chu": "Ảnh tự phỏng vấn",
+          "bo": true
+        },
+        {
+          "chu": "Thanh kéo chỉnh tính cách",
+          "bo": true
+        },
+        {
+          "chu": "Bắt khách cười theo lệnh",
+          "bo": true
+        },
+        {
+          "chu": "Chọn nét, chụp thử, xem lịch",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Anh loại ảnh tự phỏng vấn, thanh chỉnh tính cách, bắt khách cười theo lệnh. Chốt thanh nghiêm túc tới tươi tắn đổi ảnh mẫu, nút chụp nháy flash.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác góc chụp trên landing",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh mẫu hồ sơ sáng rõ"
+        },
+        {
+          "khoi": 2,
+          "chu": "Thanh nghiêm túc ↔ tươi tắn"
+        },
+        {
+          "khoi": 3,
+          "chu": "Ảnh mẫu đổi biểu cảm tự nhiên"
+        },
+        {
+          "khoi": 4,
+          "chu": "Nút chụp, màn trập và flash"
+        },
+        {
+          "khoi": 8,
+          "chu": "Lịch trống để hẹn Duy"
+        }
+      ],
+      "dur": 11,
+      "loi": "Anh phác ảnh mẫu ở đầu trang. Khối thanh kéo chạy từ nghiêm túc sang tươi tắn, ảnh đổi biểu cảm tương ứng, không bóp méo khuôn mặt. Nút “Chụp” có màn trập ngắn và flash nháy. Sau hiệu ứng là lịch giờ trống do Duy cập nhật, cùng lời nhắc đặt hẹn trực tiếp.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thử một kiểu cười",
+      "dur": 9,
+      "loi": "Anh làm thanh kéo đổi ảnh mẫu; bấm chụp thì flash lóe, màn trập kêu ngắn. Lịch giờ trống hiện kế tiếp. Duy thử trên điện thoại, anh giật mình.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Ở thư viện hôm sau",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Thanh kéo nhìn vui ghê anh."
+        },
+        {
+          "ai": "minh",
+          "chu": "Lịch trống hiện sau nút chụp."
+        },
+        {
+          "ai": "khach",
+          "chu": "Thầy thấy rồi, hỏi ai làm đó."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Duy kéo sang tươi tắn, bấm chụp rồi thấy chiều thứ bảy còn giờ. Thầy cô bắt gặp hai đứa thử landing ở thư viện, hỏi màn hình nháy; anh cúi đọc sách. Thầy hỏi giờ chụp; Duy mở lịch, anh giả vờ bận đọc giáo trình.",
+      "start": 56
+    }
+  ]
+}

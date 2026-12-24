@@ -1,0 +1,138 @@
+{
+  "id": "tt-2027-W06-34-com-hop-ktx",
+  "mau": "com-hop-ktx",
+  "kieu": "dem",
+  "khach": {
+    "ten": "Linh và Phúc"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Nấu cơm trong KTX|mà bản đồ biết ai đói?",
+      "dur": 7,
+      "loi": "Điện thoại anh reo lúc đang ăn mì nguội. Hai bạn sinh viên muốn giao cơm hộp trong ký túc xá, nhưng khách nhắn dãy phòng lẫn như sơ đồ mê cung.",
+      "start": 0
+    },
+    {
+      "loai": "goi-dien",
+      "ten": "Linh và Phúc",
+      "nhan": "Cuộc gọi từ hành lang KTX",
+      "tin": [
+        {
+          "chu": "Anh ơi, khách nhắn phòng rối quá."
+        },
+        {
+          "chu": "Cho bấm ô phòng là đèn sáng nhé?"
+        }
+      ],
+      "dur": 9,
+      "loi": "Linh gọi từ hành lang, bảo Phúc nhận đơn còn mình đóng hộp. Khách hỏi món xong lại nhắn tầng, dãy, số phòng. Linh sợ giao nhầm, Phúc sợ bỏ sót.",
+      "start": 7
+    },
+    {
+      "loai": "ke",
+      "chu": "Địa chỉ trong tin nhắn",
+      "ten": "Linh và Phúc · Cơm Hành Lang",
+      "mo_ta": "Cơm trưa nhà nấu, nhận đơn theo phòng ký túc xá.",
+      "dur": 8,
+      "loi": "Anh nghe dép chạy cầu thang với nồi cơm bật tách. Ý tưởng nhỏ thôi: nấu bữa trưa cho bạn cùng khu. Nhưng khách gõ sai một số là hộp cơm đi lạc tầng.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Giao cơm sao khỏi lạc?",
+      "y": [
+        {
+          "chu": "Bắt khách gửi định vị",
+          "bo": true
+        },
+        {
+          "chu": "Cho nồi cơm đi thang máy",
+          "bo": true
+        },
+        {
+          "chu": "Anh chạy từng tầng",
+          "bo": true
+        },
+        {
+          "chu": "Bấm phòng, sáng ô, gắn đơn",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Anh gạch ba ý: khách gửi định vị, nồi cơm tự đi thang máy, anh chạy phát phiếu. Chọn sơ đồ bấm được: chọn ô phòng thì sáng, phiếu tự ghi số.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác sơ đồ giao cơm",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Hộp cơm trưa, tên nhóm"
+        },
+        {
+          "khoi": 2,
+          "chu": "Sơ đồ toà, tầng, ô phòng"
+        },
+        {
+          "khoi": 3,
+          "chu": "Bấm đúng ô thì phòng sáng"
+        },
+        {
+          "khoi": 4,
+          "chu": "Món ăn và phiếu gắn số phòng"
+        },
+        {
+          "khoi": 8,
+          "chu": "Đồng hồ chốt trước 10 giờ 30"
+        }
+      ],
+      "dur": 11,
+      "loi": "Anh phác đầu trang là hộp cơm trưa và tên nhóm. Khối sơ đồ chia toà, tầng, ô phòng; bấm ô nào thì đèn ô đó sáng. Khối món cho khách chọn phần ăn. Phiếu đơn gom món với số phòng đã chọn. Cuối trang là đồng hồ nồi cơm, đếm tới mười giờ ba mươi để chốt đơn.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, bấm đúng phòng",
+      "dur": 9,
+      "loi": "Anh làm ô phòng sáng theo lựa chọn, rồi đẩy số phòng sang phiếu đơn. Đồng hồ đếm ngược tới giờ chốt. Linh bấm thử, Phúc kiểm tra tầng.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Nhóm Cơm Hành Lang",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Bấm phòng là sáng thật anh ơi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Phiếu cũng ghi đúng dãy."
+        },
+        {
+          "ai": "khach",
+          "chu": "Có đơn đầu tiên từ bạn cùng tầng rồi."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Linh bấm phòng mình, Phúc thấy phiếu ghi đúng dãy. Hôm sau nhóm kể có đơn đầu tiên từ bạn cùng tầng. Anh mừng rồi hỏi cơm có phần cho người thử landing không.",
+      "start": 56
+    }
+  ]
+}

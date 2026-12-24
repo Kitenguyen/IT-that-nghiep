@@ -1,0 +1,139 @@
+{
+  "id": "tt-2027-W06-35-bac-si-laptop",
+  "mau": "bac-si-laptop",
+  "kieu": "so-tay",
+  "khach": {
+    "ten": "Khoa"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Laptop kêu như ấm nước|ai khám cho nó đây?",
+      "dur": 7,
+      "loi": "Nhóm lớp đang bàn bài tập thì có tin laptop kêu như ấm nước. Khoa học CNTT, nhận sửa máy cho bạn cùng trường, vốn chỉ có tua vít và kiên nhẫn.",
+      "start": 0
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Nhóm lớp · Khoa nhắn anh",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Máy nóng, chậm, rơi nước, kêu rè."
+        },
+        {
+          "ai": "minh",
+          "chu": "Gộp thành phiếu khám nhé."
+        }
+      ],
+      "dur": 9,
+      "loi": "Khoa nhắn rằng bạn nào cũng kể bệnh bằng tiếng tượng thanh: rè rè, ù ù, rồi hỏi giá. Em chưa rõ lỗi đã phải báo mò. Anh gợi ý phiếu triệu chứng.",
+      "start": 7
+    },
+    {
+      "loai": "ke",
+      "chu": "Bốn triệu chứng, một phiếu",
+      "ten": "Khoa · Sửa Máy Giờ Ra Chơi",
+      "mo_ta": "Hẹn kiểm tra laptop và trao đổi rõ tình trạng.",
+      "dur": 8,
+      "loi": "Khoa nhận việc nhỏ sau giờ học. Em không muốn khách tưởng phiếu landing là chẩn đoán thật. Anh đồng ý; hồi trước anh nhìn máy in thật lâu, nó vẫn kẹt giấy.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Máy than bệnh, hỏi sao?",
+      "y": [
+        {
+          "chu": "Laptop tự mở bụng",
+          "bo": true
+        },
+        {
+          "chu": "Cho máy uống nước",
+          "bo": true
+        },
+        {
+          "chu": "Chọn linh kiện theo cung",
+          "bo": true
+        },
+        {
+          "chu": "Chọn triệu chứng, nhận phiếu",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Anh gạch laptop tự mở bụng, máy uống nước, chọn linh kiện theo cung. Chốt khách chọn nóng, chậm, rơi nước hoặc kêu rè; mặt máy đổi nét.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác phiếu khám laptop",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Laptop vui vẻ, tiêu đề gần gũi"
+        },
+        {
+          "khoi": 2,
+          "chu": "Bốn triệu chứng dễ chọn"
+        },
+        {
+          "khoi": 3,
+          "chu": "Mặt máy đổi biểu cảm"
+        },
+        {
+          "khoi": 4,
+          "chu": "Khoảng giá do Khoa nhập"
+        },
+        {
+          "khoi": 8,
+          "chu": "Lời dặn và hẹn kiểm tra thật"
+        }
+      ],
+      "dur": 11,
+      "loi": "Anh phác laptop đang cười ở đầu trang. Khối triệu chứng có bốn nút: nóng, chậm, rơi nước, kêu rè. Chọn mục nào, mặt máy đổi biểu cảm tương ứng. Phiếu bên dưới ghi triệu chứng, khoảng giá tham khảo và lời dặn; dính nước thì tắt nguồn, đừng tự cấp điện. Hẹn kiểm tra trực tiếp mới chốt.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, khám bằng nút bấm",
+      "dur": 9,
+      "loi": "Anh ráp bốn nút, khuôn mặt chuyển từ tỉnh táo sang nhăn nhó. Phiếu hiện khoảng giá tham khảo và lời dặn. Khoa thử mục rơi nước rồi nhắc tắt nguồn.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Nhóm lớp xem bản thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Mặt laptop hoảng nhìn đúng ghê."
+        },
+        {
+          "ai": "minh",
+          "chu": "Nhớ tắt nguồn khi dính nước."
+        },
+        {
+          "ai": "khach",
+          "chu": "Em trả công anh bằng vệ sinh máy nha."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Khoa gửi bản thử vào nhóm. Bạn chọn rơi nước, mặt laptop hoảng hốt; cả nhóm nhắc nhau đừng bật máy. Khoa trả công anh một lần vệ sinh laptop miễn phí. Anh mong máy mình chịu hợp tác.",
+      "start": 56
+    }
+  ]
+}
