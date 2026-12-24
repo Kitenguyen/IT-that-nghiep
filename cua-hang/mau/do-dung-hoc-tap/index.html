@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4cbb6c">
+<!-- SỬA: tên shop, mô tả -->
+<title>Hộp Bút Khủng Long RẦM RẦM · Đồ dùng học tập cho bé</title>
+<meta name="description" content="Hộp bút hình khủng long kèm 6 bút màu sáp và gọt chì hình quả trứng. Bộ đồ dùng học tập vui nhộn cho bé 6–10 tuổi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{
+  --xanh:#4cbb6c;--xanh-dam:#2f8f4c;--xanh-nhat:#c9f0b9;
+  --cam:#ff9f1c;--do:#ef476f;--troi:#3a86ff;--vang:#ffd166;--tim:#9b5de5;
+  --giay:#fffaf0;--muc:#1d1b1a;--mo:#5b5550;--trang:#fff;
+  --tron:'Baloo 2',system-ui,sans-serif;--sap:'Patrick Hand','Baloo 2',cursive;--chu:'Be Vietnam Pro',system-ui,sans-serif;
+  --bo:18px 26px 16px 30px/28px 16px 30px 18px;
+  --bo-nho:12px 18px 10px 20px/18px 10px 20px 12px;
+  --bong:4px 5px 0 var(--muc);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--chu);color:var(--muc);background:var(--giay);background-image:radial-gradient(#eadfc6 1.1px,transparent 1.2px);background-size:22px 22px;overflow-x:hidden;line-height:1.6}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+h1,h2,h3{font-family:var(--tron);line-height:1.08;margin:0 0 .4em}
+p{margin:0 0 1em}
+.khung{width:min(1120px,calc(100% - 36px));margin-inline:auto}
+.net{border:3px solid var(--muc);border-radius:var(--bo);box-shadow:var(--bong);background:var(--trang)}
+.sap{font-family:var(--sap)}
+.nhan-nho{display:inline-block;font-family:var(--sap);font-size:1.15rem;color:var(--do);transform:rotate(-2deg)}
+.tieu-de{text-align:center;max-width:680px;margin:0 auto 28px}
+.tieu-de h2{font-size:clamp(2rem,7vw,3.2rem);font-weight:800;position:relative;display:inline-block;padding-bottom:10px}
+.tieu-de h2::after{content:"";position:absolute;left:6%;right:6%;bottom:0;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12'%3E%3Cpath d='M2 7 C20 1 34 11 52 6 S86 1 104 7 S140 11 158 5 S186 3 198 7' fill='none' stroke='%23ff9f1c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.tieu-de p{color:var(--mo)}
+section{padding:64px 0;position:relative}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border:3px solid var(--muc);border-radius:16px 22px 14px 24px/22px 14px 24px 16px;background:var(--cam);color:var(--muc);font-family:var(--tron);font-weight:800;font-size:1.08rem;text-decoration:none;box-shadow:var(--bong);transition:transform .15s,box-shadow .15s}
+.nut:hover{transform:translate(-1px,-2px);box-shadow:6px 7px 0 var(--muc)}
+.nut:active{transform:translate(3px,4px);box-shadow:1px 1px 0 var(--muc)}
+.nut.xanh{background:var(--xanh)}.nut.trang{background:var(--trang)}.nut.nho{min-height:42px;padding:8px 14px;font-size:.95rem}
+.nhip{animation:nhip 1.8s ease-in-out infinite}
+@keyframes nhip{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.hien{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.hien.vao{opacity:1;transform:none}
+.an-di{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:40;background:var(--giay);border-bottom:3px solid var(--muc)}
+.thanh-km{background:var(--do);color:#fff;text-align:center;font-weight:700;font-size:.82rem;padding:6px 10px;letter-spacing:.01em}
+.thanh-km b{font-variant-numeric:tabular-nums;background:#0003;padding:1px 6px;border-radius:6px}
+.dau{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--tron);font-weight:800;font-size:1.25rem;line-height:1}
+.logo svg{width:44px;height:36px}
+.logo small{display:block;font-family:var(--sap);font-weight:400;font-size:.85rem;color:var(--xanh-dam)}
+.menu{display:none;gap:22px;font-weight:600}
+.menu a{text-decoration:none}.menu a:hover{color:var(--xanh-dam)}
+
+/* ===== 1 HERO ===== */
+#hero{padding:34px 0 56px;overflow:hidden}
+.hero-luoi{display:grid;gap:22px;align-items:center}
+.hero-chu h1{font-size:clamp(2.35rem,10vw,4.4rem);font-weight:800;letter-spacing:-.01em}
+.hero-chu h1 .ram{color:var(--xanh-dam);display:inline-block;transform:rotate(-3deg)}
+.hero-chu h1 .gach{background:linear-gradient(transparent 62%,var(--vang) 62%,var(--vang) 92%,transparent 92%)}
+.hero-chu .mo-ta{font-size:1.05rem;color:var(--mo);max-width:520px}
+.gia-hero{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:6px 0 18px}
+.gia-hero s{font-size:1.15rem;color:var(--mo);text-decoration-color:var(--do);text-decoration-thickness:3px}
+.gia-hero strong{font-family:var(--tron);font-size:2.6rem;line-height:1;color:var(--do)}
+.gia-hero span{font-family:var(--sap);font-size:1.1rem}
+.cum-nut{display:flex;flex-wrap:wrap;gap:12px}
+.huy-hieu{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.huy-hieu li{font-size:.86rem;font-weight:600;padding:5px 11px;border:2px solid var(--muc);border-radius:999px;background:var(--trang)}
+.hero-hinh{position:relative;padding:14px}
+.hero-hinh .net{padding:6px;background:#fff7e3;transform:rotate(1.5deg)}
+.hero-hinh svg{display:block;width:100%;height:auto}
+.tem-tron{position:absolute;top:-6px;left:-2px;width:96px;height:96px;border-radius:50%;background:var(--vang);border:3px solid var(--muc);display:grid;place-items:center;text-align:center;font-family:var(--tron);font-weight:800;font-size:.85rem;line-height:1.05;transform:rotate(-12deg);box-shadow:3px 3px 0 var(--muc)}
+.tem-tron b{display:block;font-size:1.35rem;color:var(--do)}
+.ghi-chu-hero{position:absolute;right:6px;bottom:-14px;font-family:var(--sap);font-size:1.1rem;background:var(--trang);border:2px dashed var(--muc);padding:2px 10px;border-radius:10px;transform:rotate(-3deg)}
+
+/* ===== 2 BẢN THIẾT KẾ ===== */
+#ban-ve{background:var(--xanh-nhat);border-block:3px solid var(--muc)}
+.ve-luoi{display:grid;gap:26px;align-items:start}
+.to-giay{position:relative;padding:14px;background:#fff;background-image:linear-gradient(#cfe0ff 1px,transparent 1px);background-size:100% 26px;border:3px solid var(--muc);border-radius:6px;box-shadow:var(--bong);transform:rotate(-1.5deg)}
+.to-giay::before,.to-giay::after{content:"";position:absolute;width:74px;height:24px;background:#ffe9a8cc;border:1px solid #d8bf6a;top:-12px}
+.to-giay::before{left:16px;transform:rotate(-8deg)}.to-giay::after{right:16px;transform:rotate(7deg)}
+.to-giay svg{display:block;width:100%;height:auto}
+.chu-ky{position:absolute;right:16px;bottom:8px;font-family:var(--sap);font-size:1.05rem;color:var(--troi);transform:rotate(-4deg)}
+.chu-thich{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.chu-thich li{display:grid;grid-template-columns:38px 1fr;gap:10px;align-items:start;padding:12px 14px}
+.chu-thich .so{width:34px;height:34px;border-radius:50%;border:3px solid var(--muc);display:grid;place-items:center;font-family:var(--tron);font-weight:800;background:var(--vang)}
+.chu-thich .be{font-family:var(--sap);font-size:1.22rem;line-height:1.25;display:block;color:var(--troi)}
+.chu-thich .xuong{font-size:.92rem;color:var(--mo);display:block;margin-top:3px}
+.chu-thich .xuong b{color:var(--xanh-dam)}
+.minh-hoa{font-size:.8rem;color:var(--mo);margin-top:12px;font-style:italic}
+
+/* ===== 3 TRONG HỘP ===== */
+.luoi-mon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mon{padding:16px 12px 14px;text-align:center;position:relative}
+.mon:nth-child(odd){transform:rotate(-1deg)}.mon:nth-child(even){transform:rotate(1.2deg)}
+.mon svg{width:72px;height:72px;display:block;margin:0 auto 6px}
+.mon h3{font-size:1.1rem;margin-bottom:4px}
+.mon p{font-size:.86rem;color:var(--mo);margin:0}
+.mon .stt{position:absolute;top:-12px;left:-8px;background:var(--do);color:#fff;font-family:var(--tron);font-weight:800;border:2px solid var(--muc);border-radius:50%;width:32px;height:32px;display:grid;place-items:center}
+.thuoc-do{margin-top:22px;text-align:center;font-family:var(--sap);font-size:1.15rem}
+
+/* ===== 4 KHỦNG LONG DẪN ĐƯỜNG ===== */
+#dan-duong{background:var(--troi);color:#fff;border-block:3px solid var(--muc);overflow:hidden}
+#dan-duong .tieu-de p{color:#e8f0ff}
+#dan-duong .tieu-de h2::after{filter:brightness(1.2)}
+.dd-luoi{display:grid;gap:22px;align-items:center}
+.san-khau{position:relative;background:#fffaf0;color:var(--muc);padding:18px 16px 16px;min-height:300px;overflow:hidden}
+.san-khau::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;background:repeating-linear-gradient(-30deg,#8fd18f 0 6px,#6cc070 6px 12px);border-top:3px solid var(--muc)}
+.dino-to{position:relative;z-index:2;display:block;width:min(260px,78%);margin:44px auto 0;background:none;border:0;padding:0;-webkit-tap-highlight-color:transparent}
+.dino-to svg{width:100%;height:auto;display:block;overflow:visible}
+.loi-san{position:absolute;z-index:3;left:14px;right:14px;top:12px;margin:0;font-family:var(--sap);font-size:1.25rem;line-height:1.2;background:#fff;border:3px solid var(--muc);border-radius:16px;padding:8px 12px;text-align:center;transition:transform .2s}
+.loi-san.bat{animation:nay .35s}
+@keyframes nay{40%{transform:scale(1.07) rotate(-1deg)}}
+.dem-gam{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;font-weight:700}
+.dem-gam b{font-family:var(--tron);font-size:1.4rem;color:var(--do)}
+.buoc{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:b}
+.buoc li{background:#fff;color:var(--muc);padding:14px 16px 14px 60px;position:relative;counter-increment:b}
+.buoc li::before{content:counter(b);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--cam);border:3px solid var(--muc);display:grid;place-items:center;font-family:var(--tron);font-weight:800}
+.buoc b{font-family:var(--tron);font-size:1.12rem;display:block}
+.buoc span{font-size:.92rem;color:var(--mo)}
+.meo{font-family:var(--sap);font-size:1.15rem;margin-top:14px}
+
+/* ===== 5 BẢNG GIÁ ===== */
+.luoi-goi{display:grid;gap:22px;align-items:stretch}
+.goi{--nen-the:#fff;background:var(--nen-the);padding:22px 18px 20px;position:relative;display:flex;flex-direction:column}
+.goi.noi{--nen-the:#fff3d1;transform:rotate(-.8deg)}
+.goi .ruy-bang{position:absolute;top:-16px;right:14px;background:var(--do);color:#fff;font-family:var(--tron);font-weight:800;font-size:.85rem;padding:4px 12px;border:2px solid var(--muc);border-radius:10px;transform:rotate(3deg)}
+.goi h3{font-size:1.5rem;margin-bottom:2px}
+.goi .ai-mua{font-family:var(--sap);font-size:1.1rem;color:var(--xanh-dam);margin-bottom:10px}
+.goi ul{padding:0;margin:0 0 16px;list-style:none;display:grid;gap:6px;font-size:.93rem}
+.goi li::before{content:"✓";font-weight:800;color:var(--xanh-dam);margin-right:7px}
+.goi .nut{margin-top:auto}
+.gia{min-height:96px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;margin:4px 0 12px}
+.gia-goc{position:relative;display:inline-block;font-family:var(--tron);font-weight:800;font-size:2.3rem;line-height:1.1;transition:font-size .4s,color .4s}
+.vet-can{position:absolute;right:-16px;top:-14px;width:44px;height:44px;opacity:0;pointer-events:none;background:radial-gradient(circle at 26% 62%,var(--nen-the) 0 10px,transparent 10.5px),radial-gradient(circle at 52% 40%,var(--nen-the) 0 12px,transparent 12.5px),radial-gradient(circle at 74% 70%,var(--nen-the) 0 10px,transparent 10.5px),radial-gradient(circle at 70% 22%,var(--nen-the) 0 9px,transparent 9.5px)}
+.vun{position:absolute;width:6px;height:6px;border-radius:2px;background:var(--muc);right:4px;top:4px;opacity:0}
+.gia-moi{display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
+.gia-moi strong{font-family:var(--tron);font-size:2.3rem;line-height:1.1;color:var(--do)}
+.gia-moi em{font-style:normal;font-size:.75rem;font-weight:700;background:var(--vang);border:2px solid var(--muc);border-radius:8px;padding:1px 7px}
+.goi.bi-can .gia-goc{font-size:1.25rem;color:var(--mo);text-decoration:line-through;text-decoration-color:var(--do);text-decoration-thickness:3px}
+.goi.bi-can .vet-can{opacity:1;transition:opacity .1s}
+.goi.bi-can .gia-moi{max-height:80px;opacity:1}
+.goi.bi-can .gia-moi strong{animation:bat-ra .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bat-ra{0%{transform:scale(.3)}100%{transform:scale(1)}}
+.goi.bi-can .vun{animation:vun-bay .8s ease-out forwards}
+.goi.bi-can .vun:nth-child(2){--x:22px;--y:-26px}.goi.bi-can .vun:nth-child(3){--x:34px;--y:6px;animation-delay:.05s}.goi.bi-can .vun:nth-child(4){--x:10px;--y:30px;animation-delay:.1s}.goi.bi-can .vun:nth-child(5){--x:40px;--y:-12px;animation-delay:.08s}
+@keyframes vun-bay{0%{opacity:1;transform:none}100%{opacity:0;transform:translate(var(--x,20px),var(--y,20px)) rotate(200deg)}}
+.goi-chua{font-family:var(--sap);font-size:1rem;color:var(--mo)}
+.goi.bi-can .goi-chua{display:none}
+.chu-y-gia{text-align:center;margin-top:20px;font-size:.88rem;color:var(--mo)}
+
+/* ===== 6 ĐÁNH GIÁ ===== */
+#danh-gia{background:#fff1e0;border-block:3px solid var(--muc)}
+.nhan-mau{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--muc);color:#fff;padding:3px 10px;border-radius:999px}
+.luoi-dg{display:grid;gap:18px}
+.dg{padding:18px;position:relative}
+.dg .sao{color:var(--cam);letter-spacing:2px;font-size:1.1rem}
+.dg p{font-size:.98rem}
+.dg .ai{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.92rem}
+.dg .ai svg{width:44px;height:44px;flex:none}
+.dg .ai small{display:block;font-weight:400;color:var(--mo)}
+.dg .nhan-mau{position:absolute;top:-12px;right:12px}
+
+/* ===== 7 HỎI ĐÁP ===== */
+.hoi-dap{max-width:760px;margin:0 auto;display:grid;gap:12px}
+.hoi-dap details{padding:0;overflow:hidden}
+.hoi-dap summary{list-style:none;cursor:pointer;padding:16px 50px 16px 18px;font-family:var(--tron);font-weight:700;font-size:1.1rem;position:relative}
+.hoi-dap summary::-webkit-details-marker{display:none}
+.hoi-dap summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border:2px solid var(--muc);border-radius:50%;display:grid;place-items:center;font-size:1.2rem;background:var(--vang);transition:transform .25s}
+.hoi-dap details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.hoi-dap .tra-loi{padding:0 18px 16px;color:var(--mo)}
+
+/* ===== 8 ĐẶT HÀNG ===== */
+#dat-hang{background:var(--xanh);border-top:3px solid var(--muc)}
+.dh-luoi{display:grid;gap:24px;align-items:start}
+.dh-chu{color:var(--muc)}
+.dh-chu h2{font-size:clamp(2rem,7vw,3rem)}
+.dong-ho{display:flex;gap:10px;margin:14px 0}
+.dong-ho div{background:#fff;border:3px solid var(--muc);border-radius:14px;box-shadow:3px 3px 0 var(--muc);min-width:68px;text-align:center;padding:6px 4px}
+.dong-ho b{display:block;font-family:var(--tron);font-size:1.9rem;line-height:1;font-variant-numeric:tabular-nums}
+.dong-ho small{font-size:.75rem;font-weight:600}
+form.don{padding:20px 16px}
+.o{margin-bottom:14px}
+.o label{display:block;font-weight:700;margin-bottom:5px;font-size:.95rem}
+.o input,.o select,.o textarea{width:100%;padding:12px 13px;border:2.5px solid var(--muc);border-radius:12px;background:#fffdf7;font-size:1rem}
+.o textarea{min-height:76px;resize:vertical}
+.o input:focus,.o select:focus,.o textarea:focus{outline:3px solid var(--troi);outline-offset:1px}
+.o.loi input,.o.loi select,.o.loi textarea{border-color:var(--do);background:#fff0f3}
+.bao-loi{display:none;color:var(--do);font-size:.85rem;font-weight:600;margin-top:4px}
+.o.loi .bao-loi{display:block}
+.hai-o{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mau-chon{display:flex;gap:10px;flex-wrap:wrap;border:0;padding:0;margin:0 0 14px}
+.mau-chon legend{font-weight:700;font-size:.95rem;margin-bottom:6px;padding:0}
+.mau-chon label{position:relative;cursor:pointer}
+.mau-chon input{position:absolute;opacity:0;width:1px;height:1px}
+.mau-chon span{display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 8px;border:2.5px solid var(--muc);border-radius:999px;background:#fff;font-weight:600;font-size:.9rem}
+.mau-chon i{width:20px;height:20px;border-radius:50%;border:2px solid var(--muc);display:inline-block}
+.mau-chon input:checked+span{background:var(--vang);box-shadow:2px 2px 0 var(--muc)}
+.mau-chon input:focus-visible+span{outline:3px solid var(--troi)}
+.tong{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin:4px 0 14px;padding:10px 12px;border:2px dashed var(--muc);border-radius:12px;background:#fffbe9}
+.tong b{font-family:var(--tron);font-size:1.4rem;color:var(--do)}
+form.don .nut{width:100%}
+.nho-xiu{font-size:.8rem;color:var(--mo);margin:10px 0 0;text-align:center}
+.thanh-cong{display:none;text-align:center;padding:26px 18px}
+.thanh-cong.hien-ra{display:block;animation:bat-ra .5s cubic-bezier(.3,1.6,.5,1)}
+.thanh-cong h3{font-size:1.9rem;color:var(--xanh-dam)}
+.thanh-cong svg{width:120px;height:auto}
+
+/* ===== FOOTER ===== */
+footer{background:var(--muc);color:#f5efe2;padding:44px 0 120px;font-size:.92rem}
+.chan-luoi{display:grid;gap:24px}
+footer h3{font-size:1.15rem;color:var(--vang)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--vang)}
+.ban-quyen{border-top:1px dashed #ffffff40;margin-top:26px;padding-top:16px;font-size:.8rem;color:#cfc7b8}
+
+/* ===== NỔI: THANH ĐẶT, ZALO, KHỦNG LONG ===== */
+.thanh-dat{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--giay);border-top:3px solid var(--muc)}
+.thanh-dat small{display:block;font-size:.75rem;color:var(--mo)}
+.thanh-dat strong{font-family:var(--tron);font-size:1.4rem;color:var(--do);line-height:1}
+.thanh-dat .nut{min-height:46px;padding:8px 18px}
+.zalo-noi{position:fixed;right:12px;bottom:86px;z-index:51;width:56px;height:56px;border-radius:50%;background:var(--troi);color:#fff;border:3px solid var(--muc);box-shadow:3px 3px 0 var(--muc);display:grid;place-items:center;font-family:var(--tron);font-weight:800;font-size:.82rem;text-decoration:none}
+#khung-long{position:fixed;left:0;top:0;z-index:45;width:64px;height:64px;padding:0;border:0;background:none;will-change:transform;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#khung-long:focus-visible{outline:3px dashed var(--troi);outline-offset:2px;border-radius:50%}
+#khung-long .huong{position:absolute;inset:0;display:grid;place-items:center;transition:transform .35s}
+#khung-long .huong.xuong{transform:scaleX(-1) rotate(90deg)}
+#khung-long .huong.len{transform:rotate(-90deg)}
+#khung-long .huong.an{transform:scaleX(-1)}
+#khung-long svg{width:64px;height:48px;overflow:visible;transition:transform .12s}
+#khung-long.ep svg{transform:scale(.86,.8)}
+.duong-mon{position:fixed;top:0;bottom:0;right:3px;width:0;border-right:3px dashed #1d1b1a22;z-index:1;pointer-events:none}
+#bong-bong{position:fixed;left:0;top:0;z-index:46;max-width:220px;padding:9px 13px;background:#fff;border:3px solid var(--muc);border-radius:16px;box-shadow:3px 3px 0 var(--muc);font-family:var(--sap);font-size:1.12rem;line-height:1.2;opacity:0;transform:scale(.6);transform-origin:right center;transition:opacity .2s,transform .25s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
+#bong-bong.bat{opacity:1;transform:scale(1)}
+#bong-bong b{color:var(--do);font-family:var(--tron)}
+
+/* khủng long: chuyển động */
+.dino .chan{transform-box:view-box}
+.dino .chan-a{transform-origin:44px 64px}.dino .chan-b{transform-origin:68px 64px}
+.dino .duoi{transform-box:view-box;transform-origin:36px 56px;animation:vay 1.1s ease-in-out infinite}
+.dino .ham{transform-box:view-box;transform-origin:86px 45px}
+.dino .than-dino{transform-box:view-box;transform-origin:60px 80px}
+@keyframes vay{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes buoc{0%,100%{transform:rotate(20deg)}50%{transform:rotate(-20deg)}}
+@keyframes nhun{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes nhai{0%,100%{transform:rotate(0)}50%{transform:rotate(30deg)}}
+@keyframes gam-ham{0%{transform:rotate(0)}15%,80%{transform:rotate(36deg)}100%{transform:rotate(0)}}
+@keyframes rung{0%,100%{transform:translate(0)}25%{transform:translate(-2px,1px)}75%{transform:translate(2px,-1px)}}
+.dang-di .chan-a{animation:buoc .38s linear infinite}
+.dang-di .chan-b{animation:buoc .38s linear infinite;animation-delay:-.19s}
+.dang-di .than-dino{animation:nhun .19s ease-in-out infinite}
+.dang-di .duoi{animation-duration:.4s}
+.nhai .ham{animation:nhai .3s ease-in-out 3}
+.gam .ham{animation:gam-ham 1.5s ease-in-out}
+.gam .than-dino{animation:rung .09s linear 14}
+.dino-to.gam svg{animation:rung .09s linear 14}
+.chu-nhai{position:absolute;left:-46px;top:-14px;font-family:var(--tron);font-weight:800;font-size:.95rem;color:var(--do);white-space:nowrap;opacity:0;transform:rotate(-12deg);pointer-events:none;text-shadow:2px 2px 0 #fff}
+#khung-long.nhai .chu-nhai{animation:chu-nhay .9s ease-out}
+@keyframes chu-nhay{0%{opacity:0;transform:translateY(6px) rotate(-12deg)}20%,70%{opacity:1;transform:translateY(-4px) rotate(-12deg)}100%{opacity:0;transform:translateY(-12px) rotate(-12deg)}}
+
+@media (min-width:700px){
+  .luoi-mon{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .luoi-dg{grid-template-columns:repeat(3,1fr)}
+  .chan-luoi{grid-template-columns:2fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .menu{display:flex}
+  section{padding:92px 0}
+  .hero-luoi{grid-template-columns:1.05fr 1fr;gap:40px}
+  .ve-luoi{grid-template-columns:1.1fr 1fr;gap:44px}
+  .dd-luoi{grid-template-columns:1fr 1fr;gap:44px}
+  .luoi-goi{grid-template-columns:repeat(3,1fr)}
+  .dh-luoi{grid-template-columns:1fr 1.1fr;gap:44px}
+  .thanh-dat{display:none}
+  .zalo-noi{bottom:22px}
+  footer{padding-bottom:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hien{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- SỬA: nội dung thanh khuyến mãi -->
+  <div class="thanh-km">Tặng nhãn tên dán · Ưu đãi mẫu còn <b id="km-dem">--:--:--</b></div>
+  <div class="khung dau">
+    <a class="logo" href="#hero" aria-label="RẦM RẦM — về đầu trang">
+      <svg viewBox="0 0 44 36" aria-hidden="true"><path d="M4 30 C2 14 14 4 28 6 C38 8 42 16 40 22 C39 27 34 29 28 29 L14 30 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="2.6" stroke-linejoin="round"/><path d="M8 9 l3-7 l4 6 M16 6 l4-6 l3 6" fill="#ff9f1c" stroke="#1d1b1a" stroke-width="2" stroke-linejoin="round"/><circle cx="28" cy="14" r="4" fill="#fff" stroke="#1d1b1a" stroke-width="2"/><circle cx="29" cy="14.5" r="1.8" fill="#1d1b1a"/><path d="M20 29 l2 4 l2-4 M27 29 l2 4 l2-4" fill="#fff" stroke="#1d1b1a" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <span>RẦM RẦM<small>đồ dùng học tập</small></span>
+    </a>
+    <nav class="menu" aria-label="Mục chính">
+      <a href="#ban-ve">Bản vẽ của bé</a><a href="#trong-hop">Trong hộp</a><a href="#dan-duong">Khủng long dẫn đường</a><a href="#bang-gia">Bảng giá</a>
+    </nav>
+    <a class="nut nho" href="#dat-hang">Đặt ngay</a>
+  </div>
+</header>
+
+<section id="hero">
+  <div class="khung hero-luoi">
+    <div class="hero-chu hien">
+      <span class="nhan-nho">Đồ đi học mà như đồ chơi!</span>
+      <!-- SỬA: tiêu đề chính -->
+      <h1>Hộp bút khủng long <span class="ram">RẦM RẦM</span> — <span class="gach">bé tự cất bút</span>, mẹ đỡ đi tìm</h1>
+      <p class="mo-ta">Một hộp bút hình khủng long, 6 bút màu sáp và cục gọt chì hình quả trứng. Bút nằm gọn trong bụng khủng long, bé mở ra là muốn tô, đóng lại là gọn cặp.</p>
+      <div class="gia-hero"><s>99.000đ</s><strong>79.000đ</strong><span>/ bộ 8 món</span></div>
+      <div class="cum-nut">
+        <a class="nut nhip" href="#dat-hang">Đặt bộ cho bé</a>
+        <a class="nut trang" href="#trong-hop">Xem trong hộp có gì</a>
+      </div>
+      <!-- SỬA: chính sách thật của shop -->
+      <ul class="huy-hieu">
+        <li>🦖 Thiết kế theo tranh của bé</li><li>🚚 Giao toàn quốc</li><li>🔁 Đổi mẫu trong 7 ngày</li><li>🎁 Gói quà miễn phí</li>
+      </ul>
+    </div>
+    <div class="hero-hinh hien">
+      <div class="net">
+        <svg viewBox="0 0 360 270" role="img" aria-label="Hộp bút hình khủng long màu xanh trên bàn học, bên cạnh 6 bút màu sáp và cục gọt chì hình quả trứng">
+          <g filter="url(#sap)">
+            <path d="M0 214 C90 204 270 206 360 216 L360 270 L0 270 Z" fill="#ffd8a8" stroke="#1d1b1a" stroke-width="3"/>
+            <path d="M20 236 h40 M110 244 h60 M220 238 h30 M290 250 h50" stroke="#e8b47a" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="314" cy="44" r="21" fill="#ffd166" stroke="#1d1b1a" stroke-width="3"/>
+            <path d="M314 12 v-8 M337 21 l6-6 M346 44 h8 M291 21 l-6-6 M282 44 h-8 M337 67 l6 6" stroke="#ff9f1c" stroke-width="4" stroke-linecap="round"/>
+            <path d="M34 62 c-2-13 16-19 24-10 c5-13 29-11 30 4 c12-1 15 17 1 18 h-50 c-13 0-15-15-5-12z" fill="#fff" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M66 152 C42 150 22 138 8 116 C14 150 36 178 72 182 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M82 114 L94 88 L106 112 Z M116 110 L130 80 L144 110 Z M154 110 L168 80 L182 110 Z M192 110 L206 82 L220 110 Z M228 114 L240 90 L252 116 Z" fill="#ff9f1c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M88 194 v18 c0 6 22 6 22 0 v-18 Z M210 194 v18 c0 6 22 6 22 0 v-18 Z" fill="#2f8f4c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="58" y="106" width="212" height="96" rx="42" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="4"/>
+            <path d="M80 178 C122 196 204 196 248 178 C232 192 202 199 162 199 C122 199 94 192 80 178 Z" fill="#c9f0b9"/>
+            <circle cx="112" cy="150" r="7" fill="#3fa25d"/><circle cx="150" cy="162" r="5" fill="#3fa25d"/><circle cx="196" cy="148" r="8" fill="#3fa25d"/><circle cx="230" cy="166" r="5" fill="#3fa25d"/>
+            <path d="M72 128 C132 119 204 119 264 128" fill="none" stroke="#1d1b1a" stroke-width="3" stroke-dasharray="6 4"/>
+            <path d="M190 124 l7 20 h-12 z" fill="#ef476f" stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M246 122 C244 88 274 70 304 72 C332 75 348 94 344 116 C342 130 330 138 314 138 L262 142 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M262 141 L316 138 C332 138 338 147 332 155 C324 163 296 163 270 159 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M282 140 l4 9 l4-9 M298 139 l4 9 l4-9 M314 138 l3 8 l3-8" fill="#fff" stroke="#1d1b1a" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="304" cy="100" r="12" fill="#fff" stroke="#1d1b1a" stroke-width="3"/><circle cx="307" cy="101" r="5.5" fill="#1d1b1a"/><circle cx="309" cy="98" r="1.8" fill="#fff"/>
+            <path d="M292 84 q10-6 20 0" fill="none" stroke="#1d1b1a" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="336" cy="108" r="2.4" fill="#1d1b1a"/>
+            <ellipse cx="322" cy="126" rx="7" ry="4" fill="#ff8fab"/>
+            <g stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round">
+              <g transform="translate(26 260) rotate(-8)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#ef476f"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#ef476f"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
+              <g transform="translate(46 262) rotate(4)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#ff9f1c"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#ff9f1c"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
+              <g transform="translate(66 260) rotate(-5)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#ffd166"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#ffd166"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
+              <g transform="translate(86 262) rotate(6)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#4cbb6c"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#4cbb6c"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
+              <g transform="translate(106 260) rotate(-3)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#3a86ff"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#3a86ff"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
+              <g transform="translate(126 262) rotate(8)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#9b5de5"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#9b5de5"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
+            </g>
+            <path d="M300 186 C316 186 326 206 326 222 C326 240 314 250 300 250 C286 250 274 240 274 222 C274 206 284 186 300 186 Z" fill="#fff4d6" stroke="#1d1b1a" stroke-width="3"/>
+            <path d="M276 218 l6-6 l6 6 l6-6 l6 6 l6-6 l6 6 l6-6 l6 6" fill="none" stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="290" cy="202" r="3.5" fill="#4cbb6c"/><circle cx="310" cy="236" r="4" fill="#4cbb6c"/><circle cx="288" cy="238" r="2.5" fill="#4cbb6c"/>
+            <ellipse cx="303" cy="230" rx="6" ry="4" fill="#1d1b1a"/>
+          </g>
+        </svg>
+      </div>
+      <div class="tem-tron"><span>CHỈ<b>79K</b>/BỘ</span></div>
+      <span class="ghi-chu-hero">← bụng đựng vừa 6 bút màu</span>
+    </div>
+  </div>
+</section>
+
+<section id="ban-ve">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-nho">Khách hàng khó tính nhất: 7 tuổi</span>
+      <h2>Bản thiết kế của khách hàng nhí</h2>
+      <p>Hộp bút này bắt đầu từ một bức tranh bút sáp. Xưởng làm theo đúng từng “yêu cầu kỹ thuật” của bé — trừ chuyện to bằng con khủng long thật.</p>
+    </div>
+    <div class="ve-luoi">
+      <figure class="to-giay hien" style="margin:0">
+        <svg viewBox="0 0 320 240" role="img" aria-label="Tranh bút sáp của bé vẽ một con khủng long xanh có răng nhọn, gai cam, bụng đựng bút và quả trứng">
+          <g filter="url(#sap-manh)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="36" cy="34" r="16" stroke="#ffb703" stroke-width="5"/>
+            <path d="M26 30 l8 -6 l6 8 l6 -6" stroke="#ffd166" stroke-width="4"/>
+            <path d="M36 8 v-6 M58 18 l6-5 M64 36 h8 M14 18 l-6-5 M8 36 h-6 M56 54 l6 5" stroke="#ff9f1c" stroke-width="4"/>
+            <path d="M8 222 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14 l6-12 l4 12 l6-14 l4 14" stroke="#4cbb6c" stroke-width="3"/>
+            <path d="M90 108 l10 -24 l10 22 l12 -28 l10 26 l12 -28 l10 26 l12 -26 l10 24 l10 -20" stroke="#ff9f1c" stroke-width="5"/>
+            <path d="M72 156 C62 112 112 94 162 102 C204 110 232 124 236 154 C240 182 200 194 150 192 C102 192 78 182 72 156 Z" stroke="#2f8f4c" stroke-width="5"/>
+            <path d="M88 160 l8 -36 l8 40 l8 -46 l8 48 l8 -48 l8 50 l8 -50 l8 48 l8 -46 l8 44 l8 -40 l8 36 l8 -30" stroke="#4cbb6c" stroke-width="3" opacity=".75"/>
+            <path d="M74 152 C50 150 32 138 18 116 C26 146 46 168 78 172" stroke="#2f8f4c" stroke-width="5"/>
+            <path d="M28 130 l6 -10 l6 14 l6 -12 l6 14" stroke="#4cbb6c" stroke-width="3"/>
+            <path d="M220 124 C212 92 246 74 274 86 C298 96 300 130 274 138 C254 144 230 140 220 124 Z" stroke="#2f8f4c" stroke-width="5"/>
+            <path d="M232 136 l6 12 l6 -12 l6 12 l6 -12 l6 12 l6 -12 l6 10" stroke="#1d1b1a" stroke-width="3"/>
+            <circle cx="262" cy="104" r="10" stroke="#1d1b1a" stroke-width="3"/><circle cx="264" cy="105" r="3" fill="#1d1b1a" stroke="#1d1b1a"/>
+            <path d="M118 190 v24 l-8 4 M118 214 l8 4 M190 190 v24 l-8 4 M190 214 l8 4" stroke="#2f8f4c" stroke-width="5"/>
+            <rect x="122" y="140" width="62" height="34" rx="6" stroke="#1d1b1a" stroke-width="3"/>
+            <path d="M132 168 v-22 M142 168 v-22 M152 168 v-22 M162 168 v-22 M172 168 v-22" stroke-width="5"/>
+            <path d="M132 168 v-22" stroke="#ef476f" stroke-width="5"/><path d="M142 168 v-22" stroke="#ff9f1c" stroke-width="5"/><path d="M152 168 v-22" stroke="#ffd166" stroke-width="5"/><path d="M162 168 v-22" stroke="#3a86ff" stroke-width="5"/><path d="M172 168 v-22" stroke="#9b5de5" stroke-width="5"/>
+            <path d="M272 176 C282 176 290 190 290 200 C290 212 282 218 272 218 C262 218 254 212 254 200 C254 190 262 176 272 176 Z" stroke="#ff9f1c" stroke-width="4"/>
+            <path d="M256 198 l5 -5 l5 5 l5 -5 l5 5 l5 -5 l5 5 l5 -4" stroke="#1d1b1a" stroke-width="2.5"/>
+            <path d="M262 160 q10 6 6 14" stroke="#1d1b1a" stroke-width="2" stroke-dasharray="3 4"/>
+          </g>
+          <g font-family="Baloo 2, sans-serif" font-weight="800" font-size="15" text-anchor="middle">
+            <circle cx="248" cy="160" r="12" fill="#ffd166" stroke="#1d1b1a" stroke-width="2.5"/><text x="248" y="165">1</text>
+            <circle cx="152" cy="128" r="12" fill="#ffd166" stroke="#1d1b1a" stroke-width="2.5"/><text x="152" y="133">2</text>
+            <circle cx="30" cy="102" r="12" fill="#ffd166" stroke="#1d1b1a" stroke-width="2.5"/><text x="30" y="107">3</text>
+            <circle cx="128" cy="76" r="12" fill="#ffd166" stroke="#1d1b1a" stroke-width="2.5"/><text x="128" y="81">4</text>
+            <circle cx="300" cy="182" r="12" fill="#ffd166" stroke="#1d1b1a" stroke-width="2.5"/><text x="300" y="187">5</text>
+          </g>
+        </svg>
+        <figcaption class="chu-ky">— Su, 7 tuổi ♥</figcaption>
+      </figure>
+      <div class="hien">
+        <ol class="chu-thich">
+          <li class="net"><span class="so">1</span><span><span class="be">“Phải có RĂNG thật nhọn, nhưng không được cắn bạn!”</span><span class="xuong">Xưởng: <b>răng may bằng vải nỉ mềm</b>, chỉ cắn… giá tiền ở bảng giá bên dưới.</span></span></li>
+          <li class="net"><span class="so">2</span><span><span class="be">“Bụng để đựng bút. Cả bút của em gái nữa.”</span><span class="xuong">Xưởng: <b>ngăn chính vừa 6 bút màu</b>, 1 bút chì và thước 15 cm.</span></span></li>
+          <li class="net"><span class="so">3</span><span><span class="be">“Đuôi giấu cục tẩy bí mật, suỵt!”</span><span class="xuong">Xưởng: <b>ngăn khoá kéo nhỏ ở đuôi</b>, vừa cục tẩy và vài kẹp tóc.</span></span></li>
+          <li class="net"><span class="so">4</span><span><span class="be">“Gai màu cam như quả cam.”</span><span class="xuong">Xưởng: <b>gai vải mềm màu cam</b>, nhồi bông nhẹ, không cấn tay.</span></span></li>
+          <li class="net"><span class="so">5</span><span><span class="be">“Có trứng khủng long nữa mới được!”</span><span class="xuong">Xưởng: <b>gọt chì hình quả trứng</b>, có nắp giữ vụn chì không rơi ra cặp.</span></span></li>
+        </ol>
+        <p class="minh-hoa">(Câu chuyện minh hoạ — bé Su là nhân vật hư cấu, tranh vẽ lại theo phong cách bút sáp.)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="trong-hop">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-nho">Mở bụng khủng long ra xem nào</span>
+      <h2>Trong hộp có 6 món</h2>
+      <p>Đủ cho một năm học vui vẻ: đựng, tô, gọt, dán tên, giấu đồ bí mật và trang trí vở.</p>
+    </div>
+    <div class="luoi-mon">
+      <article class="mon net hien"><span class="stt">1</span>
+        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M12 30 l4-9 l4 8 M22 28 l4-10 l4 10 M32 28 l4-9 l4 9" fill="#ff9f1c"/><rect x="6" y="28" width="46" height="28" rx="13" fill="#4cbb6c"/><path d="M44 32 C42 18 60 14 64 28 C66 36 58 40 48 40 Z" fill="#4cbb6c"/><circle cx="55" cy="27" r="2.8" fill="#1d1b1a" stroke="none"/><path d="M12 36 h30" stroke-dasharray="3 3" fill="none"/></g></svg>
+        <h3>Hộp bút khủng long</h3><p>Vải canvas dày, khoá kéo trơn, dài khoảng 22 cm.</p></article>
+      <article class="mon net hien"><span class="stt">2</span>
+        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="2.6" stroke-linejoin="round"><g transform="translate(24 64) rotate(-18)"><rect x="-6" y="-40" width="12" height="40" rx="2" fill="#ef476f"/><path d="M-6 -40 L0 -52 L6 -40Z" fill="#ef476f"/></g><g transform="translate(36 64)"><rect x="-6" y="-40" width="12" height="40" rx="2" fill="#ffd166"/><path d="M-6 -40 L0 -52 L6 -40Z" fill="#ffd166"/></g><g transform="translate(48 64) rotate(18)"><rect x="-6" y="-40" width="12" height="40" rx="2" fill="#3a86ff"/><path d="M-6 -40 L0 -52 L6 -40Z" fill="#3a86ff"/></g></g></svg>
+        <h3>6 bút màu sáp</h3><p>Đỏ, cam, vàng, xanh lá, xanh trời, tím. Thân to vừa tay bé.</p></article>
+      <article class="mon net hien"><span class="stt">3</span>
+        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M36 8 C50 8 60 28 60 42 C60 58 50 66 36 66 C22 66 12 58 12 42 C12 28 22 8 36 8Z" fill="#fff4d6"/><path d="M14 40 l6-6 l6 6 l6-6 l6 6 l6-6 l6 6 l6-6 l4 4" fill="none"/><circle cx="28" cy="24" r="3" fill="#4cbb6c" stroke="none"/><circle cx="46" cy="56" r="3.5" fill="#4cbb6c" stroke="none"/><ellipse cx="38" cy="50" rx="5" ry="3.5" fill="#1d1b1a"/></g></svg>
+        <h3>Gọt chì quả trứng</h3><p>Nắp đậy giữ vụn chì lại, không rơi lung tung trong cặp.</p></article>
+      <article class="mon net hien"><span class="stt">4</span>
+        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M10 20 h40 l12 16 l-12 16 h-40 z" fill="#ffd166"/><circle cx="18" cy="36" r="4" fill="#fff"/><path d="M28 31 h18 M28 41 h12" stroke="#3a86ff" stroke-linecap="round"/></g></svg>
+        <h3>12 nhãn tên dán</h3><p>Bé viết tên lên bút, lên thước. Đỡ lẫn đồ với bạn cùng bàn.</p></article>
+      <article class="mon net hien"><span class="stt">5</span>
+        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M62 30 C46 28 24 30 6 14 C12 40 34 58 62 54 Z" fill="#4cbb6c"/><path d="M20 30 C32 40 46 42 58 42" fill="none" stroke-dasharray="3 3"/><rect x="34" y="44" width="16" height="9" rx="2" fill="#ef476f" transform="rotate(-8 42 48)"/><text x="16" y="62" font-family="Baloo 2" font-weight="800" font-size="16" fill="#1d1b1a" stroke="none">?</text></g></svg>
+        <h3>Ngăn bí mật ở đuôi</h3><p>Chỗ giấu cục tẩy, kẹp tóc hay “kho báu” nho nhỏ của bé.</p></article>
+      <article class="mon net hien"><span class="stt">6</span>
+        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="2.6" stroke-linejoin="round"><rect x="6" y="8" width="60" height="56" rx="8" fill="#fff" stroke-dasharray="5 3"/><g fill="#4cbb6c"><ellipse cx="24" cy="44" rx="8" ry="9"/><ellipse cx="16" cy="28" rx="3.5" ry="5"/><ellipse cx="25" cy="24" rx="3.5" ry="5"/><ellipse cx="34" cy="28" rx="3.5" ry="5"/></g><g fill="#ff9f1c" transform="translate(22 -6)"><ellipse cx="24" cy="44" rx="7" ry="8"/><ellipse cx="17" cy="30" rx="3" ry="4.5"/><ellipse cx="25" cy="27" rx="3" ry="4.5"/><ellipse cx="33" cy="30" rx="3" ry="4.5"/></g></g></svg>
+        <h3>Sticker dấu chân</h3><p>Một tấm sticker dấu chân khủng long để bé trang trí vở.</p></article>
+    </div>
+    <!-- SỬA: kích thước, chất liệu thật -->
+    <p class="thuoc-do hien">📏 Hộp bút dài ~22 cm · rộng ~8 cm · nặng ~180 g (cả bộ)</p>
+  </div>
+</section>
+
+<section id="dan-duong">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-nho" style="color:var(--vang)">Nhìn sang mép phải màn hình đi!</span>
+      <h2>Khủng long dẫn đường</h2>
+      <p>Trên landing này có một bạn khủng long bút sáp đi bộ theo bạn suốt từ đầu tới cuối trang. Bé lướt tới đâu, bạn ấy lạch bạch tới đó.</p>
+    </div>
+    <div class="dd-luoi">
+      <div class="san-khau net hien">
+        <p class="loi-san" id="loi-san" aria-live="polite">Chạm vào tớ thử xem! 👇</p>
+        <button type="button" class="dino-to" id="dino-to" aria-label="Chạm để khủng long gầm RẦM RẦM"><span data-dino="to"></span></button>
+        <div class="dem-gam"><span>Số lần gầm: <b id="so-lan-gam">0</b></span><a class="nut nho trang" href="#bang-gia">Dẫn tớ tới bảng giá →</a></div>
+      </div>
+      <ol class="buoc hien">
+        <li class="net"><b>Lướt trang — khủng long đi theo</b><span>Chân bước lạch bạch, đuôi vẫy vẫy dọc mép màn hình. Lướt lên thì quay đầu đi lên.</span></li>
+        <li class="net"><b>Tới bảng giá — khủng long “NHAI” giá</b><span>Bạn ấy chạy vào, há miệng cắn mất một miếng giá gốc, để lại giá ưu đãi mẫu.</span></li>
+        <li class="net"><b>Chạm vào — “RẦM RẦM!”</b><span>Bạn ấy gầm một tiếng (chỉ phát khi bạn chạm) và nói một câu vui trong bong bóng.</span></li>
+      </ol>
+    </div>
+    <p class="meo hien" style="text-align:center">Mẹo: bé nào chịu cất bút gọn gàng thì được chạm cho khủng long gầm một lần 😄</p>
+  </div>
+</section>
+
+<section id="bang-gia">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-nho">Cẩn thận, có khủng long đói đi ngang!</span>
+      <h2>Chọn gói cho nhà mình</h2>
+      <p>Mua lẻ cho bé, mua đôi cho hai anh em hay đặt cho cả lớp làm quà khai giảng.</p>
+    </div>
+    <!-- SỬA: giá thật. data-moi = giá sau khi khủng long cắn (Ưu đãi mẫu) -->
+    <div class="luoi-goi">
+      <article class="goi net hien" data-goi="Bộ lẻ">
+        <h3>Bộ lẻ</h3><p class="ai-mua">cho một bé đi học</p>
+        <div class="gia"><span class="gia-goc">99.000đ<i class="vet-can"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i></span><span class="gia-moi"><strong>79.000đ</strong><em>Ưu đãi mẫu</em></span><span class="goi-chua">khủng long đang tới…</span></div>
+        <ul><li>1 hộp bút khủng long</li><li>6 bút màu + gọt chì trứng</li><li>12 nhãn tên + sticker</li></ul>
+        <a class="nut trang" href="#dat-hang" data-chon="le">Chọn bộ lẻ</a>
+      </article>
+      <article class="goi noi net hien" data-goi="Bộ 2 anh em">
+        <span class="ruy-bang">Nhà 2 bé chọn nhiều</span>
+        <h3>Bộ 2 anh em</h3><p class="ai-mua">hết cảnh tranh hộp bút</p>
+        <div class="gia"><span class="gia-goc">198.000đ<i class="vet-can"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i></span><span class="gia-moi"><strong>149.000đ</strong><em>Ưu đãi mẫu</em></span><span class="goi-chua">khủng long đang tới…</span></div>
+        <ul><li>2 bộ đầy đủ, chọn 2 màu khác nhau</li><li>Thêm 1 tấm sticker dấu chân</li><li>Gói quà chung một hộp</li></ul>
+        <a class="nut" href="#dat-hang" data-chon="doi">Chọn bộ 2 anh em</a>
+      </article>
+      <article class="goi net hien" data-goi="Cả lớp 20 bộ">
+        <h3>Cả lớp 20 bộ</h3><p class="ai-mua">quà khai giảng, quà cuối năm</p>
+        <div class="gia"><span class="gia-goc">1.980.000đ<i class="vet-can"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i></span><span class="gia-moi"><strong>1.390.000đ</strong><em>Ưu đãi mẫu</em></span><span class="goi-chua">khủng long đang tới…</span></div>
+        <ul><li>20 bộ đầy đủ, trộn màu tuỳ ý</li><li>In sẵn tên từng bé lên nhãn</li><li>Giao một lần tới trường</li></ul>
+        <a class="nut trang" href="#dat-hang" data-chon="lop">Chọn gói cả lớp</a>
+      </article>
+    </div>
+    <p class="chu-y-gia">Giá trên landing là giá mẫu để minh hoạ. Shop sẽ xác nhận giá và phí giao khi gọi lại.</p>
+  </div>
+</section>
+
+<section id="danh-gia">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-mau">Nội dung mẫu</span>
+      <h2 style="margin-top:10px">Nhà có bé nói gì</h2>
+      <p>Các nhận xét dưới đây là nội dung mẫu để shop thay bằng phản hồi thật của khách.</p>
+    </div>
+    <div class="luoi-dg">
+      <article class="dg net hien"><span class="nhan-mau">Nội dung mẫu</span><div class="sao">★★★★★</div>
+        <p>“Con mình tối nào cũng tự cất bút vào bụng khủng long rồi mới đi ngủ. Sáng ra khỏi phải hỏi ‘bút đâu rồi’.”</p>
+        <div class="ai"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ffd8a8" stroke="#1d1b1a" stroke-width="2.5"/><path d="M6 18 C8 4 36 4 38 18 C32 12 14 12 6 18Z" fill="#5a3825"/><circle cx="16" cy="22" r="2" fill="#1d1b1a"/><circle cx="28" cy="22" r="2" fill="#1d1b1a"/><path d="M16 30 q6 5 12 0" fill="none" stroke="#1d1b1a" stroke-width="2"/></svg><span>Chị Hạnh<small>mẹ bé Na, lớp 2 · minh hoạ</small></span></div></article>
+      <article class="dg net hien"><span class="nhan-mau">Nội dung mẫu</span><div class="sao">★★★★★</div>
+        <p>“Mua hai bộ cho hai đứa cháu, mỗi đứa một màu. Cái gọt chì quả trứng hai đứa thích nhất.”</p>
+        <div class="ai"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#f6cfa4" stroke="#1d1b1a" stroke-width="2.5"/><path d="M8 16 C12 8 32 8 36 16" fill="none" stroke="#bdbdbd" stroke-width="4"/><circle cx="16" cy="22" r="4" fill="none" stroke="#1d1b1a" stroke-width="2"/><circle cx="28" cy="22" r="4" fill="none" stroke="#1d1b1a" stroke-width="2"/><path d="M20 22h4" stroke="#1d1b1a" stroke-width="2"/><path d="M16 31 q6 4 12 0" fill="none" stroke="#1d1b1a" stroke-width="2"/></svg><span>Ông Tư<small>mua quà cho cháu · minh hoạ</small></span></div></article>
+      <article class="dg net hien"><span class="nhan-mau">Nội dung mẫu</span><div class="sao">★★★★★</div>
+        <p>“Lớp đặt 20 bộ làm quà khai giảng, nhãn tên in sẵn nên phát cho các con rất nhanh, không ai cầm nhầm.”</p>
+        <div class="ai"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ffd8a8" stroke="#1d1b1a" stroke-width="2.5"/><path d="M4 24 C2 6 42 6 40 24 C38 14 30 10 22 12 C14 10 6 14 4 24Z" fill="#2b1d14"/><circle cx="16" cy="23" r="2" fill="#1d1b1a"/><circle cx="28" cy="23" r="2" fill="#1d1b1a"/><path d="M16 30 q6 5 12 0" fill="none" stroke="#1d1b1a" stroke-width="2"/></svg><span>Cô Lan<small>giáo viên chủ nhiệm · minh hoạ</small></span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="hoi-dap">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-nho">Bố mẹ hay hỏi</span>
+      <h2>Câu hỏi thường gặp</h2>
+    </div>
+    <!-- SỬA: câu trả lời theo thông tin thật của shop -->
+    <div class="hoi-dap">
+      <details class="net hien" open><summary>Bút màu có an toàn cho bé không?</summary><div class="tra-loi">Bút màu sáp đầu tròn, không mùi nồng. Shop gửi kèm thông tin chất lượng của nhà sản xuất khi bố mẹ cần xem. Bé nhỏ dùng nên có người lớn để ý vì bộ có chi tiết nhỏ (nắp gọt chì, nhãn dán).</div></details>
+      <details class="net hien"><summary>Hộp bút có bền không, giặt được không?</summary><div class="tra-loi">Vỏ hộp bằng vải canvas dày, đường may kép ở hai đầu khoá kéo. Khi bẩn có thể lau bằng khăn ẩm hoặc giặt tay nhẹ, phơi chỗ thoáng. Không nên giặt máy để gai và răng vải giữ dáng lâu hơn.</div></details>
+      <details class="net hien"><summary>Có những màu khủng long nào?</summary><div class="tra-loi">Có 3 màu: xanh lá, cam và đỏ dâu. Bộ 2 anh em và gói cả lớp được chọn trộn màu, ghi rõ trong phần ghi chú khi đặt.</div></details>
+      <details class="net hien"><summary>Bao lâu thì nhận được hàng?</summary><div class="tra-loi">Shop gọi xác nhận đơn rồi mới gửi. Thời gian giao tuỳ khu vực, shop báo cụ thể khi gọi. Gói cả lớp in tên cần thêm thời gian chuẩn bị nhãn.</div></details>
+      <details class="net hien"><summary>Nhận hàng không vừa ý thì sao?</summary><div class="tra-loi">Bố mẹ được kiểm tra hàng khi nhận. Trong 7 ngày, hộp bút còn nguyên nhãn có thể đổi sang màu khác theo chính sách của shop.</div></details>
+    </div>
+  </div>
+</section>
+
+<section id="dat-hang">
+  <div class="khung dh-luoi">
+    <div class="dh-chu hien">
+      <span class="nhan-nho" style="color:var(--muc)">Khủng long đã sẵn sàng lên đường</span>
+      <h2>Đặt hộp bút cho bé</h2>
+      <p>Điền thông tin, shop gọi lại xác nhận màu và gói trước khi gửi. Không cần chuyển khoản trước.</p>
+      <p style="font-weight:700;margin-bottom:4px">Ưu đãi mẫu kết thúc sau:</p>
+      <div class="dong-ho" aria-label="Đếm ngược ưu đãi mẫu"><div><b id="dh-gio">--</b><small>giờ</small></div><div><b id="dh-phut">--</b><small>phút</small></div><div><b id="dh-giay">--</b><small>giây</small></div></div>
+      <p class="sap" style="font-size:1.2rem">Hết giờ thì… khủng long lại đi cắn giá cho ngày mai 🦖</p>
+    </div>
+    <div class="net hien">
+      <!-- SỬA: sau này nối Google Sheet ở hàm guiDon() trong script cuối trang -->
+      <form class="don" id="form-don" novalidate>
+        <div class="o"><label for="ho_ten">Họ tên người nhận</label><input id="ho_ten" name="ho_ten" autocomplete="name" placeholder="Nguyễn Minh Anh"><span class="bao-loi">Bạn nhập họ tên giúp shop nhé.</span></div>
+        <div class="o"><label for="sdt">Số điện thoại</label><input id="sdt" name="sdt" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"><span class="bao-loi">Số điện thoại cần 10 số, bắt đầu bằng 0.</span></div>
+        <div class="o"><label for="dia_chi">Địa chỉ nhận hàng</label><input id="dia_chi" name="dia_chi" autocomplete="street-address" placeholder="Số nhà, đường, phường/xã, tỉnh"><span class="bao-loi">Địa chỉ hơi ngắn, bạn ghi rõ thêm nhé.</span></div>
+        <div class="hai-o">
+          <div class="o"><label for="goi">Gói</label><select id="goi" name="goi"><option value="">— Chọn gói —</option><option value="le" data-gia="79000">Bộ lẻ</option><option value="doi" data-gia="149000">Bộ 2 anh em</option><option value="lop" data-gia="1390000">Cả lớp 20 bộ</option></select><span class="bao-loi">Chọn một gói nhé.</span></div>
+          <div class="o"><label for="so_luong">Số lượng</label><input id="so_luong" name="so_luong" type="number" min="1" max="50" value="1" inputmode="numeric"></div>
+        </div>
+        <fieldset class="mau-chon"><legend>Màu khủng long</legend>
+          <label><input type="radio" name="mau" value="Xanh lá" checked><span><i style="background:#4cbb6c"></i>Xanh lá</span></label>
+          <label><input type="radio" name="mau" value="Cam"><span><i style="background:#ff9f1c"></i>Cam</span></label>
+          <label><input type="radio" name="mau" value="Đỏ dâu"><span><i style="background:#ef476f"></i>Đỏ dâu</span></label>
+        </fieldset>
+        <div class="o"><label for="ghi_chu">Tên bé muốn in lên nhãn (không bắt buộc)</label><textarea id="ghi_chu" name="ghi_chu" placeholder="Ví dụ: Su - lớp 2A"></textarea></div>
+        <div class="tong"><span>Tạm tính</span><b id="tam-tinh">0đ</b></div>
+        <button class="nut" type="submit">Gửi đơn cho shop 🦖</button>
+        <p class="nho-xiu">Thông tin chỉ dùng để shop gọi xác nhận đơn.</p>
+      </form>
+      <div class="thanh-cong" id="thanh-cong" role="status" aria-live="polite">
+        <svg viewBox="0 0 120 90" aria-hidden="true"><use href="#dino-nho"/></svg>
+        <h3>Đặt hàng thành công!</h3>
+        <p id="tom-tat">Shop sẽ gọi lại trong giờ làm việc để xác nhận đơn.</p>
+        <button type="button" class="nut trang nho" id="dat-them">Đặt thêm đơn khác</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="khung">
+    <div class="chan-luoi">
+      <div>
+        <h3>RẦM RẦM · Đồ dùng học tập</h3>
+        <!-- SỬA: thông tin shop thật -->
+        <p>Hộp bút khủng long và đồ dùng học tập vui nhộn cho bé tiểu học.<br>Hotline: 0900 000 000 · Giờ làm việc 8:00–21:00</p>
+      </div>
+      <div><h3>Chính sách</h3><ul><li><a href="#hoi-dap">Đổi mẫu trong 7 ngày</a></li><li><a href="#hoi-dap">Giao hàng &amp; kiểm hàng</a></li><li><a href="#dat-hang">Bảo mật thông tin</a></li></ul></div>
+      <div><h3>Mua nhanh</h3><ul><li><a href="#bang-gia">Bảng giá</a></li><li><a href="#trong-hop">Trong hộp có gì</a></li><li><a href="#dat-hang">Đặt hàng</a></li></ul></div>
+    </div>
+    <p class="ban-quyen">© RẦM RẦM — landing mẫu. Thương hiệu, nhân vật và nhận xét trên trang là hư cấu để minh hoạ.</p>
+  </div>
+</footer>
+
+<div class="duong-mon" aria-hidden="true"></div>
+<aside class="thanh-dat" aria-label="Đặt hàng nhanh"><span><small>Bộ 8 món · giá mẫu</small><strong>79.000đ</strong></span><a class="nut nho nhip" href="#dat-hang">Đặt cho bé</a></aside>
+<!-- SỬA: số Zalo thật -->
+<a class="zalo-noi" href="https://zalo.me/0900000000" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho shop">Zalo</a>
+<button type="button" id="khung-long" aria-label="Khủng long dẫn đường — chạm để nghe gầm"><span class="huong xuong"><span data-dino="nho"></span></span><span class="chu-nhai" aria-hidden="true">NHAI NHAI!</span></button>
+<div id="bong-bong" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="sap" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="9" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -2.4 0 0 0 .85" result="ga"/>
+      <feComposite in="ga" in2="d" operator="in" result="hat"/>
+      <feMerge><feMergeNode in="d"/><feMergeNode in="hat"/></feMerge>
+    </filter>
+    <filter id="sap-manh" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="2" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="5" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -2.6 0 0 0 .95" result="ga"/>
+      <feComposite in="ga" in2="d" operator="in" result="hat"/>
+      <feMerge><feMergeNode in="d"/><feMergeNode in="hat"/></feMerge>
+    </filter>
+    <g id="dino-nho">
+      <path d="M36 52 C22 52 12 46 4 36 C8 52 20 62 38 64 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M40 38 L43 28 L49 35 Z M50 33 L55 22 L61 31 Z M62 30 L67 20 L72 30 Z" fill="#ff9f1c" stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M38 64 v16 c0 4 12 4 12 0 v-16 Z M62 64 v16 c0 4 12 4 12 0 v-16 Z" fill="#2f8f4c" stroke="#1d1b1a" stroke-width="3"/>
+      <path d="M30 52 C30 34 48 26 66 30 C78 33 84 42 84 52 C84 66 70 72 56 72 C40 72 30 66 30 52 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5"/>
+      <path d="M74 38 C72 20 84 12 98 14 C110 16 116 24 114 34 C113 40 106 44 98 44 L84 46 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M84 45 L100 44 C108 44 112 47 110 51 C108 55 98 56 88 54 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="100" cy="26" r="5" fill="#fff" stroke="#1d1b1a" stroke-width="2.5"/><circle cx="101.5" cy="26" r="2.4" fill="#1d1b1a"/>
+      <path d="M94 34 q4 6 10 2" fill="none" stroke="#1d1b1a" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+</svg>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const giamDong = matchMedia('(prefers-reduced-motion: reduce)');
+  const it = () => giamDong.matches;
+
+  /* ---------- Vẽ khủng long bút sáp (dùng chung cho con đi bộ và con trên sân khấu) ---------- */
+  const veDino = (loai) => `
+  <svg class="dino" viewBox="0 0 120 90" aria-hidden="true" focusable="false"><g filter="url(#sap)"><g class="than-dino">
+    <path class="duoi" d="M36 50 C22 50 12 46 4 36 C8 52 20 62 38 64 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M38 40 L41 29 L47 36 Z M48 34 L53 22 L59 31 Z M60 30 L65 19 L71 29 Z M72 31 L78 22 L81 33 Z" fill="#ff9f1c" stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round"/>
+    <g class="chan chan-b"><path d="M62 62 v18 c0 4 12 4 12 0 v-18 Z" fill="#2f8f4c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/><path d="M64 84 v-3 M68 84 v-3 M72 84 v-3" stroke="#1d1b1a" stroke-width="1.6"/></g>
+    <path d="M30 52 C30 34 48 26 66 30 C78 33 84 42 84 52 C84 66 70 72 56 72 C40 72 30 66 30 52 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5"/>
+    <path d="M42 60 C48 70 70 70 78 58 C70 64 52 65 42 60 Z" fill="#c9f0b9"/>
+    <circle cx="48" cy="46" r="3" fill="#3fa25d"/><circle cx="60" cy="40" r="2.4" fill="#3fa25d"/><circle cx="66" cy="52" r="3.2" fill="#3fa25d"/>
+    <g class="chan chan-a"><path d="M38 62 v18 c0 4 12 4 12 0 v-18 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/><path d="M40 84 v-3 M44 84 v-3 M48 84 v-3" stroke="#1d1b1a" stroke-width="1.6"/></g>
+    <path d="M80 54 C87 55 90 59 87 63" fill="none" stroke="#1d1b1a" stroke-width="3" stroke-linecap="round"/>
+    <g class="ham"><path d="M84 45 L101 44 C109 44 113 47 111 51 C109 56 98 57 88 55 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/><path d="M94 45 l2 4 l2 -4 M102 45 l2 4 l2 -4" fill="#fff" stroke="#1d1b1a" stroke-width="1.5" stroke-linejoin="round"/></g>
+    <path d="M74 38 C72 20 84 12 98 14 C110 16 116 24 114 34 C113 40 106 44 98 44 L84 46 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M90 44 l2 4 l2 -4 M98 44 l2 4 l2 -4 M106 43 l2 3.5 l2 -3.5" fill="#fff" stroke="#1d1b1a" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="100" cy="26" r="5.5" fill="#fff" stroke="#1d1b1a" stroke-width="2.5"/><circle cx="101.6" cy="26.4" r="2.6" fill="#1d1b1a"/><circle cx="102.4" cy="25.2" r=".9" fill="#fff"/>
+    <path d="M94 18 q6 -4 12 0" fill="none" stroke="#1d1b1a" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="111" cy="29" r="1.3" fill="#1d1b1a"/>
+    <ellipse cx="104" cy="37" rx="3.6" ry="2.2" fill="#ff8fab"/>
+  </g></g></svg>`;
+  $$('[data-dino]').forEach(el => { el.outerHTML = veDino(el.dataset.dino); });
+
+  /* ---------- Hiện dần khi cuộn ---------- */
+  const ioHien = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vao'); ioHien.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('.hien').forEach(el => ioHien.observe(el));
+
+  /* ---------- Đếm ngược tới nửa đêm (ưu đãi mẫu) ---------- */
+  const hai = n => String(n).padStart(2, '0');
+  const demNguoc = () => {
+    const now = new Date(), het = new Date(now); het.setHours(24, 0, 0, 0);
+    let s = Math.max(0, Math.floor((het - now) / 1000));
+    const g = Math.floor(s / 3600), p = Math.floor(s % 3600 / 60), gi = s % 60;
+    $('#km-dem').textContent = `${hai(g)}:${hai(p)}:${hai(gi)}`;
+    $('#dh-gio').textContent = hai(g); $('#dh-phut').textContent = hai(p); $('#dh-giay').textContent = hai(gi);
+  };
+  demNguoc(); setInterval(demNguoc, 1000);
+
+  /* ---------- Âm thanh WebAudio: chỉ tạo khi khách chạm ---------- */
+  let am = null;
+  const gamRamRam = () => {
+    try {
+      am = am || new (window.AudioContext || window.webkitAudioContext)();
+      if (am.state === 'suspended') am.resume();
+      const t = am.currentTime, ra = am.createGain(); ra.gain.value = .8; ra.connect(am.destination);
+      // hai tiếng "RẦM" trầm
+      [0, .26].forEach(d => {
+        const o = am.createOscillator(), g = am.createGain();
+        o.type = 'sine'; o.frequency.setValueAtTime(120, t + d); o.frequency.exponentialRampToValueAtTime(42, t + d + .24);
+        g.gain.setValueAtTime(.0001, t + d); g.gain.exponentialRampToValueAtTime(.9, t + d + .012); g.gain.exponentialRampToValueAtTime(.0001, t + d + .3);
+        o.connect(g).connect(ra); o.start(t + d); o.stop(t + d + .32);
+      });
+      // tiếng gầm: răng cưa + nhiễu, rung giọng
+      const b = .55, dai = 1.05;
+      const o = am.createOscillator(); o.type = 'sawtooth';
+      o.frequency.setValueAtTime(140, t + b); o.frequency.linearRampToValueAtTime(230, t + b + .18); o.frequency.exponentialRampToValueAtTime(75, t + b + dai);
+      const lfo = am.createOscillator(), lg = am.createGain(); lfo.frequency.value = 26; lg.gain.value = 22; lfo.connect(lg).connect(o.frequency);
+      const buf = am.createBuffer(1, Math.floor(am.sampleRate * (dai + .1)), am.sampleRate), ch = buf.getChannelData(0);
+      for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
+      const n = am.createBufferSource(); n.buffer = buf;
+      const nf = am.createBiquadFilter(); nf.type = 'bandpass'; nf.frequency.value = 700; nf.Q.value = .8;
+      const ng = am.createGain(); ng.gain.value = .5;
+      const lp = am.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.setValueAtTime(1400, t + b); lp.frequency.exponentialRampToValueAtTime(500, t + b + dai);
+      const g = am.createGain(); g.gain.setValueAtTime(.0001, t + b); g.gain.exponentialRampToValueAtTime(.55, t + b + .08); g.gain.setValueAtTime(.55, t + b + .45); g.gain.exponentialRampToValueAtTime(.0001, t + b + dai);
+      o.connect(lp); n.connect(nf).connect(ng).connect(lp); lp.connect(g).connect(ra);
+      o.start(t + b); lfo.start(t + b); n.start(t + b); o.stop(t + b + dai + .05); lfo.stop(t + b + dai + .05); n.stop(t + b + dai + .05);
+    } catch (e) { /* trình duyệt không hỗ trợ âm thanh: bỏ qua */ }
+  };
+
+  /* ---------- Câu nói ngẫu nhiên ---------- */
+  const cauNoi = [
+    'Hôm nay bạn gọt bút chì chưa đấy?',
+    'Tớ ăn chay nha, tớ chỉ nhai… giá tiền thôi!',
+    'Bút màu đỏ là của tớ, cấm lấy tô mặt trời!',
+    'Tớ 65 triệu tuổi rồi mà vẫn chưa thuộc bảng cửu chương.',
+    'Cất bút vào bụng tớ đi, tớ giữ kỹ lắm!',
+    'Đuôi tớ có ngăn bí mật. Suỵt, đừng kể với ai!',
+    'Ai làm bài xong trước thì được vuốt gai tớ!',
+    'Gầm nhỏ thôi kẻo cô giáo nghe thấy…',
+    'Tớ đi bộ suốt trang này, mỏi chân quá à!'
+  ];
+  let cauTruoc = -1;
+  const layCau = () => { let i; do { i = Math.floor(Math.random() * cauNoi.length); } while (i === cauTruoc); cauTruoc = i; return cauNoi[i]; };
+  let soLanGam = 0;
+  const demGam = () => { soLanGam++; $('#so-lan-gam').textContent = soLanGam; };
+
+  /* ---------- Khủng long dẫn đường ---------- */
+  const dino = $('#khung-long'), huong = $('.huong', dino), bong = $('#bong-bong');
+  const KT = 64;
+  const vt = { x: innerWidth - 70, y: 90 }, dich = { x: 0, y: 0 };
+  let cheDo = 'mep', cuonTruoc = scrollY, diXuong = true, hetDi = 0, hetBong = 0;
+  const hangCan = [], daXep = new WeakSet();
+  let dangCan = null;
+
+  const viTriMep = () => {
+    const toiDa = document.documentElement.scrollHeight - innerHeight;
+    const p = toiDa > 0 ? Math.min(1, Math.max(0, scrollY / toiDa)) : 0;
+    const tren = document.querySelector('header').getBoundingClientRect().bottom + 8, duoi = innerHeight - KT - (innerWidth < 1024 ? 160 : 100);
+    return { x: innerWidth - KT + 6, y: tren + p * Math.max(0, duoi - tren) };
+  };
+  const datHuong = (c) => { huong.classList.remove('xuong', 'len', 'an'); huong.classList.add(c); };
+
+  const noiBong = (html, ms = 2800) => {
+    bong.innerHTML = html; bong.classList.add('bat'); hetBong = performance.now() + ms;
+    viTriBong();
+  };
+  const viTriBong = () => {
+    const w = bong.offsetWidth, h = bong.offsetHeight;
+    let x = vt.x - w - 6, y = vt.y + KT / 2 - h / 2;
+    x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(70, Math.min(innerHeight - h - 90, y));
+    bong.style.transform = `translate(${x}px,${y}px) scale(${bong.classList.contains('bat') ? 1 : .6})`;
+  };
+
+  // khi giá vào giữa màn hình → xếp hàng cho khủng long cắn
+  const ioGia = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const the = e.target.closest('.goi');
+    if (the.classList.contains('bi-can') || daXep.has(the)) return;
+    daXep.add(the); ioGia.unobserve(e.target);
+    if (it()) { the.classList.add('bi-can'); return; }
+    hangCan.push(the);
+  }), { rootMargin: '-22% 0px -30% 0px' });
+  $$('.goi .gia-goc').forEach(g => ioGia.observe(g));
+
+  const batDauCan = () => {
+    dangCan = hangCan.shift(); cheDo = 'can'; datHuong('an');
+    dangCan._bd = performance.now(); dangCan._toi = 0;
+  };
+  const viTriCan = () => {
+    const r = $('.gia-goc', dangCan).getBoundingClientRect();
+    return { x: r.right - 12, y: Math.max(70, Math.min(innerHeight - KT - 90, r.top + r.height / 2 - 35)), r };
+  };
+  const xongCan = () => { dangCan = null; cheDo = 'mep'; datHuong(diXuong ? 'xuong' : 'len'); };
+
+  const vong = (now) => {
+    const y = scrollY, dy = y - cuonTruoc; cuonTruoc = y;
+    if (Math.abs(dy) > .5) { diXuong = dy > 0; hetDi = now + 180; if (cheDo === 'mep') datHuong(diXuong ? 'xuong' : 'len'); }
+
+    if (cheDo === 'mep' && hangCan.length && !dino.classList.contains('gam')) batDauCan();
+
+    let d;
+    if (cheDo === 'can') {
+      const c = viTriCan(); d = c;
+      const ngoai = c.r.bottom < 0 || c.r.top > innerHeight;
+      if (ngoai) { dangCan.classList.add('bi-can'); xongCan(); d = viTriMep(); }
+      else if (!dangCan._toi && Math.hypot(vt.x - c.x, vt.y - c.y) < 6) {
+        dangCan._toi = now;
+        dino.classList.remove('nhai'); void dino.offsetWidth; dino.classList.add('nhai');
+        const the = dangCan;
+        setTimeout(() => the.classList.add('bi-can'), 560);
+        setTimeout(() => { dino.classList.remove('nhai'); if (dangCan === the) xongCan(); }, 1150);
+      } else if (!dangCan._toi && now - dangCan._bd > 2500) { dangCan.classList.add('bi-can'); xongCan(); }
+    } else d = viTriMep();
+
+    const truocX = vt.x, truocY = vt.y;
+    if (it()) { vt.x = d.x; vt.y = d.y; }
+    else { const k = cheDo === 'can' ? .16 : .2; vt.x += (d.x - vt.x) * k; vt.y += (d.y - vt.y) * k; }
+    const tocDo = Math.hypot(vt.x - truocX, vt.y - truocY);
+    dino.classList.toggle('dang-di', !it() && (tocDo > .6 || now < hetDi));
+    dino.style.transform = `translate(${vt.x.toFixed(1)}px,${vt.y.toFixed(1)}px)`;
+
+    if (bong.classList.contains('bat')) { if (now > hetBong) { bong.classList.remove('bat'); } viTriBong(); }
+    requestAnimationFrame(vong);
+  };
+  const dau = viTriMep(); vt.x = dau.x; vt.y = dau.y;
+  requestAnimationFrame(vong);
+
+  // chạm vào khủng long (chuột, cảm ứng, bàn phím)
+  const gam = (el) => {
+    gamRamRam(); demGam();
+    el.classList.remove('gam'); void el.offsetWidth; el.classList.add('gam');
+    clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('gam'), 1500);
+  };
+  dino.addEventListener('pointerdown', () => dino.classList.add('ep'));
+  ['pointerup', 'pointerleave', 'pointercancel'].forEach(t => dino.addEventListener(t, () => dino.classList.remove('ep')));
+  dino.addEventListener('click', () => { gam(dino); noiBong(`<b>RẦM RẦM!</b> ${layCau()}`); });
+
+  const dinoTo = $('#dino-to'), loiSan = $('#loi-san');
+  dinoTo.addEventListener('click', () => {
+    gam(dinoTo); loiSan.innerHTML = `<b style="color:var(--do)">RẦM RẦM!</b> ${layCau()}`;
+    loiSan.classList.remove('bat'); void loiSan.offsetWidth; loiSan.classList.add('bat');
+  });
+
+  addEventListener('resize', () => { if (cheDo === 'mep') { const p = viTriMep(); vt.x = p.x; } });
+
+  /* ---------- Chọn gói từ bảng giá ---------- */
+  const chonGoi = $('#goi');
+  $$('[data-chon]').forEach(a => a.addEventListener('click', () => { chonGoi.value = a.dataset.chon; tinhTien(); }));
+
+  /* ---------- Form đặt hàng ---------- */
+  const form = $('#form-don'), tamTinh = $('#tam-tinh'), soLuong = $('#so_luong');
+  const tien = n => n.toLocaleString('vi-VN') + 'đ';
+  const tinhTien = () => {
+    const op = chonGoi.selectedOptions[0], gia = +(op && op.dataset.gia || 0);
+    tamTinh.textContent = tien(gia * Math.max(1, Math.min(50, parseInt(soLuong.value, 10) || 1)));
+  };
+  chonGoi.addEventListener('change', tinhTien); soLuong.addEventListener('input', tinhTien); tinhTien();
+
+  const loi = (id, sai) => { $('#' + id).closest('.o').classList.toggle('loi', sai); return !sai; };
+  $$('input, select, textarea', form).forEach(el => el.addEventListener('input', () => el.closest('.o') && el.closest('.o').classList.remove('loi')));
+
+  // SỬA: sau này gửi dữ liệu lên Google Sheet tại đây (fetch tới Apps Script Web App URL)
+  const guiDon = (du) => Promise.resolve(du);
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const ten = $('#ho_ten').value.trim(), sdt = $('#sdt').value.replace(/[\s.\-]/g, ''), dc = $('#dia_chi').value.trim();
+    const ok = [
+      loi('ho_ten', ten.length < 2 || !/\p{L}/u.test(ten)),
+      loi('sdt', !/^0\d{9}$/.test(sdt)),
+      loi('dia_chi', dc.length < 8),
+      loi('goi', !chonGoi.value)
+    ].every(Boolean);
+    if (!ok) { const dau = $('.o.loi input, .o.loi select', form); dau && dau.focus(); return; }
+    const du = { ten, sdt, dc, goi: chonGoi.selectedOptions[0].textContent, so: soLuong.value, mau: form.mau.value, ghiChu: $('#ghi_chu').value.trim() };
+    guiDon(du).then(() => {
+      form.style.display = 'none';
+      $('#tom-tat').textContent = `${du.ten} ơi, shop đã nhận đơn ${du.so} × ${du.goi} (khủng long màu ${du.mau}). Shop sẽ gọi số ${du.sdt} để xác nhận trước khi gửi.`;
+      const tc = $('#thanh-cong'); tc.classList.add('hien-ra');
+      noiBong('<b>RẦM!</b> Đơn của bạn đã nằm gọn trong bụng tớ rồi!', 3200);
+    });
+  });
+  $('#dat-them').addEventListener('click', () => { form.reset(); tinhTien(); form.style.display = ''; $('#thanh-cong').classList.remove('hien-ra'); $('#ho_ten').focus(); });
+})();
+</script>
+</body>
+</html>

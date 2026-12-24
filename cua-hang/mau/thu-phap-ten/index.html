@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1d1a17">
+<!-- SỬA: tên shop / tiêu đề trang -->
+<title>Thư Pháp Tên Riêng NÉT MỰC NHỎ — tranh giấy dó viết tay</title>
+<meta name="description" content="Thư pháp tên riêng viết tay trên giấy dó A4, quà Tết cho bố mẹ, thầy cô, bạn bè. Gõ tên để xem bút chạy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Charm:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root{
+  --giay:#f3ead7;--giay2:#ebdfc4;--muc:#1d1a17;--muc2:#3a332c;--trien:#b3261e;--kim:#c9a227;--kim2:#e6cf7a;
+  --muted:#6d6151;--line:#dccdae;--white:#fffaf0;
+  --serif:'Playfair Display',Georgia,serif;--brush:'Charm',cursive;--body:'Be Vietnam Pro',system-ui,sans-serif;
+  --r:18px;--r-lg:28px;--shadow:0 18px 48px #3a2a1420;
+  --vandoc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .9' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .34 0 0 0 0 .2 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='9'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .32 0 0 0 0 .2 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--vandoc) var(--giay);color:var(--muc);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0 0 12px;font-weight:700}
+p{margin:0 0 12px}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{touch-action:manipulation}
+svg{display:block}
+.wrap{width:min(1120px,calc(100% - 32px));margin:0 auto}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--trien)}
+.tag:before{content:"";width:9px;height:9px;background:var(--trien);transform:rotate(45deg)}
+.h2{font-size:clamp(1.85rem,6.4vw,3.2rem)}
+.lead{color:var(--muted);font-size:1.02rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 22px;font-weight:800;cursor:pointer;text-decoration:none;background:var(--muc);color:var(--giay);box-shadow:0 10px 22px #1d1a172b;transition:transform .18s,box-shadow .18s,background .18s;min-height:48px}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn-do{background:var(--trien);color:#fff8ec;box-shadow:0 10px 24px #b3261e40}
+.btn-vien{background:transparent;color:var(--muc);box-shadow:inset 0 0 0 2px var(--muc)}
+.btn-kim{background:var(--kim);color:var(--muc)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.nhip{animation:nhip 2.4s ease-in-out infinite}
+@keyframes nhip{0%,100%{box-shadow:0 10px 24px #b3261e40}50%{box-shadow:0 10px 24px #b3261e40,0 0 0 9px #b3261e14}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+section{padding:64px 0;position:relative}
+
+/* 0 HEADER */
+header{position:sticky;top:0;z-index:40;background:#1d1a17f2;color:var(--giay);backdrop-filter:blur(10px)}
+.khuyenmai{background:var(--trien);color:#fff4e2;text-align:center;font-size:.76rem;font-weight:700;padding:7px 10px;letter-spacing:.02em}
+.khuyenmai b{color:#ffe9a6;font-variant-numeric:tabular-nums}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-trien{width:36px;height:36px;border-radius:6px;background:var(--trien);display:grid;place-items:center;font-family:var(--brush);font-weight:700;font-size:1.25rem;color:#fff3dc;box-shadow:inset 0 0 0 2px #ffffff30;transform:rotate(-4deg)}
+.logo b{font-family:var(--serif);font-size:1.05rem;letter-spacing:.04em;display:block;line-height:1.1}
+.logo small{font-size:.6rem;letter-spacing:.18em;color:var(--kim2);text-transform:uppercase}
+.menu{display:none;gap:22px;font-size:.84rem;font-weight:600}
+.menu a{text-decoration:none;opacity:.85}.menu a:hover{opacity:1;color:var(--kim2)}
+.nav .btn{padding:10px 16px;min-height:40px;font-size:.84rem}
+
+/* 1 HERO */
+#hero{padding:34px 0 56px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+#hero h1{font-size:clamp(2.1rem,8.6vw,4.1rem);margin:12px 0 14px}
+#hero h1 em{font-family:var(--brush);font-style:normal;color:var(--trien);font-weight:700}
+.gia{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:16px 0 18px}
+.gia s{color:var(--muted);font-size:1.05rem}
+.gia strong{font-family:var(--serif);font-size:2.3rem;color:var(--trien)}
+.gia span{font-size:.8rem;background:var(--muc);color:var(--kim2);padding:4px 10px;border-radius:99px;font-weight:700}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.huyhieu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.huyhieu div{background:#fffaf0aa;border:1px solid var(--line);border-radius:14px;padding:10px 8px;text-align:center;font-size:.74rem;font-weight:700;line-height:1.3}
+.huyhieu svg{width:26px;height:26px;margin:0 auto 4px}
+.hero-art{position:relative;max-width:520px;margin:0 auto;width:100%}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 22px 30px #3a2a1426)}
+.hero-note{position:absolute;right:4%;bottom:6%;background:var(--muc);color:var(--giay);border-radius:14px;padding:9px 13px;font-size:.74rem;font-weight:600;transform:rotate(2deg);box-shadow:var(--shadow)}
+.hero-note b{color:var(--kim2)}
+
+/* 2 GÕ TÊN — XEM BÚT CHẠY */
+#xem-but-chay{background:var(--muc);color:var(--giay);background-image:radial-gradient(circle at 15% 0,#3d342b 0,transparent 55%),radial-gradient(circle at 100% 100%,#40150f 0,transparent 50%)}
+#xem-but-chay .tag{color:var(--kim2)}#xem-but-chay .tag:before{background:var(--kim2)}
+#xem-but-chay .lead{color:#cfc2a8}
+.viet-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:22px}.viet-grid>*{min-width:0}.nut-viet .btn{white-space:normal;line-height:1.25}
+.ban-viet{background:#2a241e;border:1px solid #4a3f33;border-radius:var(--r-lg);padding:16px}
+.o-nhap label{display:block;font-weight:700;font-size:.86rem;margin-bottom:8px;color:var(--kim2)}
+.o-nhap-row{display:flex;gap:8px}
+.o-nhap input{flex:1;min-width:0;border-radius:14px;border:2px solid #5a4d3e;background:var(--giay);color:var(--muc);padding:12px 14px;font-size:1.15rem;font-family:var(--brush);font-weight:700;outline:none}
+.o-nhap input:focus{border-color:var(--kim)}
+.dem-kytu{font-size:.75rem;color:#bcae94;margin-top:6px;display:flex;justify-content:space-between;gap:8px}
+.goi-y{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.goi-y button{border:1px solid #5a4d3e;background:transparent;color:var(--giay);border-radius:99px;padding:7px 13px;font-family:var(--brush);font-size:1.05rem;cursor:pointer;min-height:38px}
+.goi-y button:hover{border-color:var(--kim);color:var(--kim2)}
+.san-khau{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#2f2820;transition:background .6s ease;touch-action:manipulation;user-select:none}
+.san-khau svg{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.san-khau.tuong{background:#e7d9c0;background-image:linear-gradient(180deg,#00000000 78%,#8a6a4826 78.5%,#8a6a4826 80%,#5d432c 80%,#6d5035 100%),repeating-linear-gradient(90deg,#00000006 0 2px,transparent 2px 46px),radial-gradient(circle at 30% 20%,#fff6e3 0,#e4d3b5 70%)}
+.san-khau.tuong svg{transform:scale(.74) translateY(-9%)}
+.khung{opacity:0;transition:opacity .6s}
+.san-khau.tuong .khung{opacity:1}
+.do-tuong{position:absolute;inset:auto 0 0 0;height:20%;display:none;pointer-events:none}
+.san-khau.tuong .do-tuong{display:block}
+.trang-thai{position:absolute;left:12px;top:12px;background:#1d1a17d9;color:var(--kim2);font-size:.72rem;font-weight:700;border-radius:99px;padding:5px 11px;z-index:2}
+.nut-viet{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.nut-viet .btn{width:100%;padding:12px 10px;font-size:.88rem}
+.nut-viet .full{grid-column:1/-1}
+#tpVietLai,#tpTreo{background:#3a322a;color:var(--giay);box-shadow:inset 0 0 0 1px #6b5c49}
+#tpTreo[aria-pressed="true"]{background:var(--kim);color:var(--muc)}
+.ghichu-nho{font-size:.74rem;color:#a99c84;margin-top:10px}
+#tpChu{font-family:var(--brush);font-weight:700}
+
+/* 3 SÁU CHỮ */
+.sau-chu{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.chu-the{background:var(--vandoc) var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px 12px 14px;text-align:center;position:relative;box-shadow:0 8px 20px #3a2a140f;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.chu-the:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.chu-the .chu{font-family:var(--brush);font-weight:700;font-size:3.4rem;line-height:1.25;color:var(--muc)}
+.chu-the .trien-nho{position:absolute;right:10px;bottom:10px;width:20px;height:20px;background:var(--trien);border-radius:3px;opacity:.85}
+.chu-the h3{font-size:1rem;margin:2px 0 4px}
+.chu-the p{font-size:.8rem;color:var(--muted);margin:0 0 8px;line-height:1.45}
+.chu-the .hop{font-size:.7rem;font-weight:700;color:var(--trien);display:block}
+.chu-the button{margin-top:8px;border:0;background:none;font-weight:800;font-size:.78rem;color:var(--muc);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px}
+
+/* 4 QUỸ DÃ NGOẠI */
+#quy-da-ngoai{background:var(--vandoc) #ece0c6}
+.quy-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center}
+.so-tay{background:#fffaf0;border-radius:var(--r-lg);padding:22px 18px;box-shadow:var(--shadow);position:relative;border:1px solid var(--line);background-image:repeating-linear-gradient(180deg,transparent 0 31px,#c9b99a40 31px 32px)}
+.so-tay:before{content:"";position:absolute;left:30px;top:0;bottom:0;width:1px;background:#b3261e40}
+.so-tay p{padding-left:22px}
+.chuyen-minh-hoa{font-size:.72rem;color:var(--muted);font-style:italic;padding-left:22px}
+.tien-do{background:var(--muc);color:var(--giay);border-radius:var(--r-lg);padding:22px 18px;box-shadow:var(--shadow)}
+.tien-do h3{font-size:1.25rem;color:var(--kim2)}
+.so-lieu{display:inline-block;background:var(--trien);color:#fff;font-size:.68rem;font-weight:800;border-radius:6px;padding:3px 8px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.thanh{height:20px;background:#3a322a;border-radius:99px;overflow:hidden;margin:14px 0 8px;position:relative}
+.thanh i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--kim),#f0d77c);border-radius:99px;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.thanh-so{display:flex;justify-content:space-between;font-size:.82rem;color:#cfc2a8;font-variant-numeric:tabular-nums}
+.moc{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;font-size:.84rem}
+.moc li{display:flex;gap:10px;align-items:center}
+.moc svg{width:22px;height:22px;flex:none}
+
+/* 5 GÓI */
+.goi-grid{display:grid;gap:16px;margin-top:26px}
+.goi{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 18px;position:relative;display:flex;flex-direction:column}
+.goi.noi{background:var(--muc);color:var(--giay);border-color:var(--muc);box-shadow:var(--shadow)}
+.goi .nhan{position:absolute;top:-12px;right:18px;background:var(--trien);color:#fff;font-size:.72rem;font-weight:800;padding:5px 12px;border-radius:99px}
+.goi h3{font-size:1.35rem;margin-bottom:4px}
+.goi .kich{font-size:.8rem;color:var(--muted)}
+.goi.noi .kich{color:#cfc2a8}
+.goi .gia-goi{margin:14px 0 10px;font-family:var(--serif)}
+.goi .gia-goi s{font-family:var(--body);font-size:.88rem;color:var(--muted);margin-right:8px}
+.goi .gia-goi b{font-size:2rem;color:var(--trien)}
+.goi.noi .gia-goi b{color:var(--kim2)}
+.goi ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px;font-size:.88rem;flex:1}
+.goi li{display:flex;gap:9px}
+.goi li:before{content:"";flex:none;width:8px;height:8px;margin-top:8px;background:var(--trien);transform:rotate(45deg)}
+.goi .minh{height:110px;margin:6px 0 4px}
+.goi .minh svg{height:100%;width:auto;margin:0 auto}
+
+/* 6 ĐÁNH GIÁ */
+#danh-gia{background:var(--muc);color:var(--giay)}
+#danh-gia .tag{color:var(--kim2)}#danh-gia .tag:before{background:var(--kim2)}
+.noi-dung-mau{display:inline-block;margin-top:6px;font-size:.74rem;font-weight:800;color:var(--muc);background:var(--kim2);border-radius:6px;padding:3px 9px}
+.dg-grid{display:grid;gap:14px;margin-top:24px}
+.dg{background:#2a241e;border:1px solid #4a3f33;border-radius:var(--r);padding:18px}
+.sao{color:var(--kim);letter-spacing:2px;font-size:1rem}
+.dg p{color:#e8dcc4;font-size:.92rem;margin:8px 0 12px}
+.dg .ai{display:flex;align-items:center;gap:10px;font-size:.82rem}
+.dg .ai i{width:36px;height:36px;border-radius:50%;background:var(--trien);display:grid;place-items:center;font-style:normal;font-family:var(--brush);font-weight:700;font-size:1.1rem}
+.dg .ai small{display:block;color:#a99c84}
+
+/* 7 FAQ */
+.faq{max-width:780px;margin:24px auto 0;display:grid;gap:10px}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:16px 50px 16px 18px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";position:absolute;right:18px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--trien);border-bottom:2.5px solid var(--trien);transform:translateY(-70%) rotate(45deg);transition:transform .25s}
+.faq details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 18px 16px;color:var(--muted);margin:0}
+
+/* 8 FORM */
+#dat-hang{background:var(--vandoc) #ece0c6}
+.form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
+.dong-ho{display:flex;gap:8px;margin:14px 0 6px}
+.dong-ho div{background:var(--muc);color:var(--kim2);border-radius:12px;min-width:62px;padding:8px 6px;text-align:center}
+.dong-ho b{display:block;font-family:var(--serif);font-size:1.6rem;font-variant-numeric:tabular-nums;line-height:1.1}
+.dong-ho small{font-size:.64rem;color:#cfc2a8;letter-spacing:.08em;text-transform:uppercase}
+form.don{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 16px;box-shadow:var(--shadow);display:grid;gap:13px}
+.truong label{display:block;font-weight:700;font-size:.86rem;margin-bottom:5px}
+.truong input,.truong select,.truong textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;background:#fffdf7;font-size:1rem;outline:none}
+.truong input:focus,.truong select:focus,.truong textarea:focus{border-color:var(--muc)}
+.truong.loi input,.truong.loi textarea{border-color:var(--trien);background:#fff3f0}
+.truong .bao-loi{display:none;color:var(--trien);font-size:.78rem;font-weight:600;margin-top:4px}
+.truong.loi .bao-loi{display:block}
+#chuCanViet{font-family:var(--brush);font-weight:700;font-size:1.25rem}
+.tong{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:12px;font-weight:700}
+.tong b{font-family:var(--serif);font-size:1.5rem;color:var(--trien)}
+.thanh-cong{display:none;text-align:center;padding:26px 10px}
+.thanh-cong.hien{display:block}
+.thanh-cong svg{width:84px;height:84px;margin:0 auto 10px}
+.thanh-cong h3{font-size:1.6rem;color:var(--trien)}
+
+/* 9 FOOTER */
+footer{background:#14120f;color:#c9bca3;padding:44px 0 110px;font-size:.86rem}
+.ft-grid{display:grid;gap:22px}
+footer h4{color:var(--giay);font-family:var(--serif);font-size:1.05rem;margin:0 0 10px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--kim2)}
+.ban-quyen{border-top:1px solid #2e2923;margin-top:26px;padding-top:16px;font-size:.76rem;color:#8a7f6c}
+
+/* Thanh CTA đáy + Zalo */
+.cta-day{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#1d1a17f5;backdrop-filter:blur(8px);color:var(--giay);display:flex;align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px #0000002e;transform:translateY(110%);transition:transform .35s}
+.cta-day.hien{transform:none}
+.cta-day div{flex:1;line-height:1.2;font-size:.78rem}
+.cta-day b{font-family:var(--serif);font-size:1.2rem;color:var(--kim2);display:block}
+.cta-day .btn{padding:11px 18px;min-height:44px;font-size:.9rem}
+.zalo{position:fixed;right:14px;bottom:86px;z-index:46;width:54px;height:54px;border-radius:50%;background:#0f6ad8;color:#fff;display:grid;place-items:center;font-weight:800;font-size:.72rem;text-decoration:none;box-shadow:0 10px 22px #0f6ad850;border:3px solid #fff}
+
+@media (min-width:720px){
+  .sau-chu{grid-template-columns:repeat(3,1fr)}
+  .dg-grid{grid-template-columns:repeat(3,1fr)}
+  .goi-grid{grid-template-columns:repeat(3,1fr)}
+  .ft-grid{grid-template-columns:2fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  section{padding:92px 0}
+  .menu{display:flex}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}
+  .viet-grid{grid-template-columns:.8fr 1.2fr;align-items:start}
+  .quy-grid{grid-template-columns:1.1fr .9fr;gap:40px}
+  .form-grid{grid-template-columns:.85fr 1.15fr;gap:44px}
+  .cta-day{display:none}
+  .zalo{bottom:24px}
+  footer{padding-bottom:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 0 · HEADER -->
+<header>
+  <div class="khuyenmai">🧧 Ưu đãi đón Tết: giảm 40.000đ mỗi bức — còn <b id="kmDem">--:--:--</b> <!-- SỬA: nội dung khuyến mãi --></div>
+  <div class="wrap nav">
+    <a href="#hero" class="logo" aria-label="Nét Mực Nhỏ — về đầu trang">
+      <span class="logo-trien">N</span>
+      <span><b>NÉT MỰC NHỎ</b><small>Thư pháp tên riêng</small></span>
+    </a>
+    <nav class="menu" aria-label="Mục chính">
+      <a href="#xem-but-chay">Xem bút chạy</a><a href="#sau-chu">Chữ Tết</a><a href="#quy-da-ngoai">Quỹ lớp 11A</a><a href="#bang-goi">Bảng giá</a><a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+    <a href="#dat-hang" class="btn btn-do">Đặt ngay</a>
+  </div>
+</header>
+
+<!-- 1 · HERO -->
+<section id="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="tag">Quà Tết viết tay · giấy dó</span>
+      <h1>Tên của người thương, viết bằng <em>nét mực</em> thật</h1>
+      <p class="lead">Mỗi bức là một cái tên hoặc một chữ Tết, viết tay bằng bút lông trên giấy dó A4, đóng triện đỏ. Tặng bố mẹ, thầy cô, bạn thân — hay treo tên mình đầu năm cho vui cửa vui nhà.</p>
+      <div class="gia"><s>129.000đ</s><strong>89.000đ</strong><span>/ bức A4</span></div>
+      <div class="hero-cta">
+        <a href="#xem-but-chay" class="btn btn-do nhip">Gõ tên — xem bút chạy</a>
+        <a href="#bang-goi" class="btn btn-vien">Xem 3 gói</a>
+      </div>
+      <div class="huyhieu">
+        <div><svg viewBox="0 0 32 32" fill="none" stroke="#1d1a17" stroke-width="2" stroke-linecap="round"><path d="M22 4l6 6-14 14-8 2 2-8z"/><path d="M18 8l6 6"/></svg>Viết tay 100%</div>
+        <div><svg viewBox="0 0 32 32" fill="none" stroke="#1d1a17" stroke-width="2" stroke-linecap="round"><rect x="6" y="4" width="20" height="24" rx="2"/><path d="M10 11h12M10 16h12M10 21h7"/></svg>Giấy dó thật</div>
+        <div><svg viewBox="0 0 32 32" fill="none" stroke="#b3261e" stroke-width="2"><rect x="7" y="7" width="18" height="18" rx="2"/><path d="M12 12h8v8h-8z"/></svg>Triện đỏ riêng</div>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <!-- Minh hoạ: bức "Phúc" treo trên dây, nghiên mực, bút lông, cành mai -->
+      <svg viewBox="0 0 520 520" role="img" aria-label="Bức thư pháp chữ Phúc trên giấy dó, bên cạnh nghiên mực và bút lông">
+        <defs>
+          <filter id="hGiay" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".015 .7" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .55 0 0 0 0 .45 0 0 0 0 .28 0 0 0 .22 0"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter>
+          <filter id="hMuc"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+          <linearGradient id="hCan" x1="0" x2="1"><stop offset="0" stop-color="#6b4a2b"/><stop offset=".5" stop-color="#a77b4c"/><stop offset="1" stop-color="#5c3e23"/></linearGradient>
+          <radialGradient id="hNghien" cx=".45" cy=".35"><stop offset="0" stop-color="#4a4540"/><stop offset="1" stop-color="#151311"/></radialGradient>
+        </defs>
+        <circle cx="270" cy="230" r="210" fill="#ebdcbb" opacity=".55"/>
+        <!-- cành mai -->
+        <g stroke="#5a3d26" stroke-width="5" stroke-linecap="round" fill="none"><path d="M520 70 C440 80 400 110 360 150"/><path d="M450 86 C440 60 420 50 404 46"/><path d="M410 120 C400 140 404 160 396 176"/></g>
+        <g fill="#c9a227"><circle cx="404" cy="44" r="9"/><circle cx="440" cy="76" r="8"/><circle cx="394" cy="178" r="8"/><circle cx="372" cy="140" r="7"/><circle cx="486" cy="74" r="9"/></g>
+        <g fill="#e6cf7a"><circle cx="404" cy="44" r="3"/><circle cx="440" cy="76" r="3"/><circle cx="394" cy="178" r="3"/><circle cx="486" cy="74" r="3"/></g>
+        <!-- dây treo -->
+        <path d="M150 40 L260 10 L370 40" stroke="#7a5a3a" stroke-width="2" fill="none"/>
+        <circle cx="260" cy="10" r="5" fill="#7a5a3a"/>
+        <!-- trục cuộn -->
+        <rect x="130" y="36" width="260" height="14" rx="7" fill="url(#hCan)"/>
+        <rect x="120" y="38" width="14" height="10" rx="3" fill="#3a2717"/><rect x="386" y="38" width="14" height="10" rx="3" fill="#3a2717"/>
+        <!-- giấy dó -->
+        <path d="M146 50 H374 V380 Q372 386 366 384 H154 Q148 386 146 380 Z" fill="#f6edd8" filter="url(#hGiay)"/>
+        <rect x="160" y="64" width="200" height="300" fill="none" stroke="#c9a22766" stroke-width="1"/>
+        <text x="255" y="250" text-anchor="middle" font-family="Charm, cursive" font-weight="700" font-size="86" fill="#1d1a17" filter="url(#hMuc)">Phúc</text>
+        <g fill="#1d1a17" opacity=".85"><circle cx="178" cy="300" r="3"/><circle cx="188" cy="306" r="1.6"/></g>
+        <text x="346" y="78" font-family="Be Vietnam Pro, sans-serif" font-size="10" fill="#6d6151" writing-mode="tb">Xuân Đinh Mùi</text>
+        <rect x="318" y="320" width="34" height="34" rx="3" fill="#b3261e" transform="rotate(-3 335 337)"/>
+        <text x="335" y="344" text-anchor="middle" font-family="Charm, cursive" font-weight="700" font-size="20" fill="#f6edd8" transform="rotate(-3 335 337)">Nhỏ</text>
+        <!-- trục dưới -->
+        <rect x="138" y="380" width="244" height="12" rx="6" fill="url(#hCan)"/>
+        <!-- mặt bàn -->
+        <path d="M0 440 Q260 418 520 440 V520 H0Z" fill="#5c432c"/>
+        <path d="M0 440 Q260 418 520 440" stroke="#7a5a3a" stroke-width="3" fill="none"/>
+        <!-- nghiên mực -->
+        <ellipse cx="120" cy="458" rx="92" ry="26" fill="#0e0d0c" opacity=".35"/>
+        <ellipse cx="120" cy="448" rx="88" ry="28" fill="url(#hNghien)"/>
+        <ellipse cx="128" cy="444" rx="56" ry="15" fill="#0a0908"/>
+        <ellipse cx="116" cy="440" rx="20" ry="4" fill="#ffffff22"/>
+        <rect x="160" y="408" width="30" height="58" rx="5" fill="#2b2622" transform="rotate(30 175 437)"/>
+        <rect x="160" y="408" width="30" height="12" rx="4" fill="#c9a227" transform="rotate(30 175 437)"/>
+        <!-- bút lông -->
+        <g transform="rotate(-18 380 450)">
+          <rect x="260" y="440" width="210" height="13" rx="6" fill="url(#hCan)"/>
+          <rect x="430" y="440" width="10" height="13" fill="#3a2717"/>
+          <circle cx="474" cy="446" r="6" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+          <rect x="246" y="438" width="20" height="17" rx="3" fill="#2b2622"/>
+          <path d="M248 438 C220 438 196 444 182 447 C196 450 220 455 248 455 Z" fill="#1d1a17"/>
+          <path d="M248 441 C226 442 210 445 198 447" stroke="#e8dcc4" stroke-width="1" opacity=".5" fill="none"/>
+        </g>
+        <!-- giọt mực -->
+        <circle cx="236" cy="488" r="7" fill="#1d1a17"/><circle cx="250" cy="494" r="3" fill="#1d1a17"/>
+      </svg>
+      <div class="hero-note">Viết theo tên bạn gõ · <b>giao toàn quốc</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · GÕ TÊN — XEM BÚT CHẠY (điểm nhấn) -->
+<section id="xem-but-chay">
+  <div class="wrap">
+    <span class="tag">Thử ngay trên landing</span>
+    <h2 class="h2">Gõ tên — xem bút chạy</h2>
+    <p class="lead">Gõ tên người nhận (tối đa 12 ký tự, có dấu thoải mái). Bấm <b>Viết</b> để xem bút lông chạy từng nét trên giấy dó, đóng triện, rồi treo thử lên tường.</p>
+    <div class="viet-grid">
+      <div class="ban-viet">
+        <div class="o-nhap">
+          <label for="tpTen">Tên hoặc chữ muốn viết</label>
+          <div class="o-nhap-row">
+            <input id="tpTen" type="text" maxlength="12" value="Ngọc Hân" autocomplete="off" spellcheck="false" aria-describedby="tpDem">
+            <button type="button" class="btn btn-do" id="tpViet">Viết</button>
+          </div>
+          <div class="dem-kytu"><span id="tpDem">8/12 ký tự</span><span id="tpBao" aria-live="polite"></span></div>
+        </div>
+        <div class="goi-y" aria-label="Gợi ý nhanh">
+          <button type="button" data-chu="Phúc">Phúc</button><button type="button" data-chu="An Khang">An Khang</button><button type="button" data-chu="Bố Mẹ">Bố Mẹ</button><button type="button" data-chu="Thầy Đức">Thầy Đức</button><button type="button" data-chu="Lộc">Lộc</button>
+        </div>
+        <div class="nut-viet">
+          <button type="button" class="btn" id="tpVietLai" disabled>↺ Viết lại</button>
+          <button type="button" class="btn" id="tpTreo" aria-pressed="false" disabled>Treo chữ này lên tường</button>
+          <button type="button" class="btn btn-kim full" id="tpDat" disabled>Đặt bức này →</button>
+        </div>
+        <p class="ghichu-nho">Hình trên màn hình là mô phỏng. Bức thật do người viết tay nên nét sẽ có cá tính riêng, không giống hệt.</p>
+      </div>
+
+      <div class="san-khau" id="tpSanKhau">
+        <span class="trang-thai" id="tpTrangThai">Giấy đã trải, mời gõ tên</span>
+        <svg id="tpSvg" viewBox="0 0 600 440" role="img" aria-label="Tờ giấy dó, bút lông viết tên bạn gõ">
+          <defs>
+            <filter id="tpGiayF" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .55" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .55 0 0 0 0 .45 0 0 0 0 .28 0 0 0 .25 0"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in="SourceGraphic" mode="multiply"/></filter>
+            <filter id="tpMucF" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+            <filter id="tpLoangF" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".18" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="9"/><feGaussianBlur stdDeviation=".7"/></filter>
+            <mask id="tpMask" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="440">
+              <rect id="tpMaskRect" x="0" y="0" width="0" height="440" fill="#fff"/>
+            </mask>
+            <linearGradient id="tpCan" x1="0" x2="1"><stop offset="0" stop-color="#6b4a2b"/><stop offset=".5" stop-color="#a77b4c"/><stop offset="1" stop-color="#5c3e23"/></linearGradient>
+            <linearGradient id="tpKhungG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6236"/><stop offset=".5" stop-color="#c9a227"/><stop offset="1" stop-color="#6b4a2b"/></linearGradient>
+          </defs>
+          <!-- khung tranh (hiện khi treo tường) -->
+          <g class="khung">
+            <path d="M300 -10 L300 6 M300 6 L130 34 M300 6 L470 34" stroke="#5d432c" stroke-width="2" fill="none"/>
+            <circle cx="300" cy="6" r="6" fill="#3a2717"/>
+            <rect x="12" y="26" width="576" height="400" rx="6" fill="url(#tpKhungG)"/>
+            <rect x="26" y="40" width="548" height="372" fill="#3a2717"/>
+          </g>
+          <!-- giấy dó -->
+          <rect x="34" y="48" width="532" height="356" rx="3" fill="#f6edd8" filter="url(#tpGiayF)"/>
+          <rect x="54" y="66" width="492" height="320" fill="none" stroke="#c9a22755" stroke-width="1"/>
+          <path d="M34 120 L566 116" stroke="#e8dcbf" stroke-width="1" opacity=".5"/>
+          <!-- vết loang đầu nét -->
+          <g id="tpLoang" filter="url(#tpLoangF)"></g>
+          <!-- chữ: viền nét chạy + đổ mực -->
+          <g mask="url(#tpMask)">
+            <g filter="url(#tpMucF)">
+              <text id="tpChu" x="276" y="250" text-anchor="middle" font-size="150" fill="#1d1a17" fill-opacity="0" stroke="#1d1a17" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1200" stroke-dashoffset="1200"></text>
+            </g>
+          </g>
+          <!-- lạc khoản -->
+          <text id="tpLacKhoan" x="526" y="110" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#6d6151" writing-mode="tb" opacity="0">Xuân Đinh Mùi · Nét Mực Nhỏ</text>
+          <!-- triện đỏ -->
+          <g id="tpTrien" opacity="0" transform="translate(486 328)">
+            <g id="tpTrienIn">
+              <rect x="-26" y="-26" width="52" height="52" rx="4" fill="#b3261e"/>
+              <rect x="-21" y="-21" width="42" height="42" rx="2" fill="none" stroke="#f6edd8" stroke-width="1.6" opacity=".85"/>
+              <text x="0" y="-2" text-anchor="middle" font-family="Charm, cursive" font-weight="700" font-size="15" fill="#f6edd8">Nét</text>
+              <text x="0" y="15" text-anchor="middle" font-family="Charm, cursive" font-weight="700" font-size="15" fill="#f6edd8">Mực</text>
+            </g>
+          </g>
+          <!-- bút lông di theo nét -->
+          <g id="tpBut" opacity="0" style="pointer-events:none">
+            <g transform="rotate(-38)">
+              <path d="M0 0 C-4 -10 -8 -22 -8 -34 L8 -34 C8 -22 4 -10 0 0Z" fill="#1d1a17"/>
+              <path d="M-2 -8 C-4 -18 -5 -26 -5 -33" stroke="#7b7064" stroke-width="1.2" fill="none" opacity=".6"/>
+              <rect x="-9" y="-48" width="18" height="15" rx="3" fill="#2b2622"/>
+              <rect x="-7" y="-210" width="14" height="164" rx="6" fill="url(#tpCan)"/>
+              <rect x="-7" y="-182" width="14" height="7" fill="#3a2717"/>
+              <circle cx="0" cy="-216" r="6" fill="none" stroke="#b3261e" stroke-width="2.4"/>
+            </g>
+          </g>
+        </svg>
+        <svg class="do-tuong" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true">
+          <rect x="40" y="0" width="520" height="16" fill="#4a3424"/>
+          <g transform="translate(70 -38)"><path d="M10 40 h40 l-6 34 h-28z" fill="#c26a4a"/><circle cx="22" cy="28" r="12" fill="#6a8f5a"/><circle cx="38" cy="24" r="14" fill="#7fa36a"/></g>
+          <g transform="translate(470 -30)"><rect x="0" y="16" width="46" height="30" rx="4" fill="#b3261e"/><rect x="18" y="8" width="10" height="10" fill="#c9a227"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · SÁU CHỮ ĐƯỢC CHỌN NHIỀU DỊP TẾT -->
+<section id="sau-chu">
+  <div class="wrap">
+    <span class="tag">Gợi ý chữ Tết</span>
+    <h2 class="h2">6 chữ được chọn nhiều dịp Tết</h2>
+    <p class="lead">Chưa biết viết gì? Chọn một chữ hợp với người nhận. Bấm vào thẻ để xem bút chạy chữ đó.</p>
+    <div class="sau-chu" id="sauChu">
+      <article class="chu-the reveal" data-chu="An"><span class="trien-nho"></span><div class="chu">An</div><h3>An — bình an</h3><p>Một năm êm ả, nhà cửa yên vui.</p><span class="hop">Hợp tặng: ông bà, bố mẹ</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Phúc"><span class="trien-nho"></span><div class="chu">Phúc</div><h3>Phúc — phúc lành</h3><p>Điều tốt đẹp đến với cả gia đình.</p><span class="hop">Hợp tặng: treo phòng khách</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Lộc"><span class="trien-nho"></span><div class="chu">Lộc</div><h3>Lộc — may mắn</h3><p>Lộc xuân đầu năm, việc gì cũng hanh thông.</p><span class="hop">Hợp tặng: cô chú bán hàng</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Nhẫn"><span class="trien-nho"></span><div class="chu">Nhẫn</div><h3>Nhẫn — kiên nhẫn</h3><p>Bình tĩnh một chút, mọi chuyện sẽ ổn.</p><span class="hop">Hợp tặng: bạn ôn thi</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Tâm"><span class="trien-nho"></span><div class="chu">Tâm</div><h3>Tâm — tấm lòng</h3><p>Sống tử tế, làm việc bằng cả trái tim.</p><span class="hop">Hợp tặng: thầy cô</span><button type="button">Xem bút chạy</button></article>
+      <article class="chu-the reveal" data-chu="Hiếu"><span class="trien-nho"></span><div class="chu">Hiếu</div><h3>Hiếu — hiếu thảo</h3><p>Lời cảm ơn thầm lặng gửi bố mẹ.</p><span class="hop">Hợp tặng: con tặng bố mẹ</span><button type="button">Xem bút chạy</button></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · QUỸ DÃ NGOẠI LỚP 11A -->
+<section id="quy-da-ngoai">
+  <div class="wrap quy-grid">
+    <div class="reveal">
+      <span class="tag">Câu chuyện phía sau</span>
+      <h2 class="h2">Quỹ dã ngoại lớp 11A</h2>
+      <div class="so-tay">
+        <p>Cuối năm, lớp 11A muốn cùng nhau đi dã ngoại một chuyến trước khi lên 12 bận ôn thi. Cả lớp bàn mãi rồi chốt: <b>tự kiếm quỹ</b> bằng thứ mình làm được.</p>
+        <p>Mấy bạn đi câu lạc bộ thư pháp nhận viết chữ, cả lớp chia nhau cắt giấy, gói hàng, chụp ảnh. Mỗi bức bán ra, một phần được bỏ vào hũ quỹ chung, có sổ ghi chép công khai cho cả lớp xem.</p>
+        <p>Không ai hứa là đủ tiền đi đâu xa. Chỉ biết là viết thêm được bức nào, chuyến đi gần thêm một chút.</p>
+        <p class="chuyen-minh-hoa">(Câu chuyện minh hoạ — nhân vật hư cấu)</p>
+      </div>
+    </div>
+    <div class="tien-do reveal">
+      <span class="so-lieu">Số liệu minh hoạ</span>
+      <h3>Hũ quỹ chuyến dã ngoại</h3>
+      <p style="color:#cfc2a8;font-size:.88rem;margin:0">Thanh dưới đây chỉ là ví dụ cách shop có thể khoe tiến độ quỹ.</p>
+      <div class="thanh" role="progressbar" aria-label="Tiến độ quỹ (số liệu minh hoạ)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="64"><i id="quyThanh" data-pt="64"></i></div>
+      <div class="thanh-so"><span><b id="quySo">0</b>đ</span><span>mục tiêu 9.000.000đ</span></div>
+      <ul class="moc">
+        <li><svg viewBox="0 0 24 24" fill="#c9a227"><circle cx="12" cy="12" r="10"/><path d="M7 12l3 3 7-7" stroke="#1d1a17" stroke-width="2.4" fill="none"/></svg>Mốc 1: thuê xe đi về</li>
+        <li><svg viewBox="0 0 24 24" fill="#c9a227"><circle cx="12" cy="12" r="10"/><path d="M7 12l3 3 7-7" stroke="#1d1a17" stroke-width="2.4" fill="none"/></svg>Mốc 2: vé vào khu sinh thái</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#6b5c49" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg>Mốc 3: bữa trưa cả lớp</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · BẢNG 3 GÓI -->
+<section id="bang-goi">
+  <div class="wrap">
+    <span class="tag">Bảng giá</span>
+    <h2 class="h2">Chọn khổ tranh vừa ý</h2>
+    <p class="lead">Giá đã gồm viết tay, đóng triện và ống/hộp đựng chống gập. <!-- SỬA: giá các gói --></p>
+    <div class="goi-grid">
+      <div class="goi reveal">
+        <div class="minh"><svg viewBox="0 0 90 110" aria-hidden="true"><rect x="10" y="6" width="70" height="98" fill="#f6edd8" stroke="#c9b99a"/><text x="45" y="64" text-anchor="middle" font-family="Charm" font-weight="700" font-size="30" fill="#1d1a17">An</text><rect x="62" y="84" width="12" height="12" fill="#b3261e"/></svg></div>
+        <h3>Bức A4</h3><span class="kich">21 × 30 cm · giấy dó cuộn ống</span>
+        <div class="gia-goi"><s>129.000đ</s><b>89.000đ</b></div>
+        <ul><li>1 tên hoặc 1 chữ Tết</li><li>Đóng triện đỏ, ghi lạc khoản</li><li>Ống giấy chống gập</li></ul>
+        <a href="#dat-hang" class="btn btn-vien" data-goi="a4">Chọn bức A4</a>
+      </div>
+      <div class="goi noi reveal">
+        <span class="nhan">Hay được tặng</span>
+        <div class="minh"><svg viewBox="0 0 110 110" aria-hidden="true"><rect x="4" y="4" width="102" height="102" rx="3" fill="#c9a227"/><rect x="10" y="10" width="90" height="90" fill="#3a2717"/><rect x="14" y="14" width="82" height="82" fill="#f6edd8"/><text x="55" y="66" text-anchor="middle" font-family="Charm" font-weight="700" font-size="30" fill="#1d1a17">Phúc</text><rect x="78" y="80" width="11" height="11" fill="#b3261e"/></svg></div>
+        <h3>Bức A3 có khung</h3><span class="kich">30 × 42 cm · khung gỗ, kính mica</span>
+        <div class="gia-goi"><s>249.000đ</s><b>189.000đ</b></div>
+        <ul><li>Tên + câu chúc ngắn</li><li>Khung gỗ có móc treo sẵn</li><li>Hộp quà giấy kraft, thiệp viết tay</li></ul>
+        <a href="#dat-hang" class="btn btn-kim" data-goi="a3">Chọn bức A3</a>
+      </div>
+      <div class="goi reveal">
+        <div class="minh"><svg viewBox="0 0 150 110" aria-hidden="true"><g><rect x="4" y="14" width="44" height="84" fill="#f6edd8" stroke="#c9b99a"/><text x="26" y="64" text-anchor="middle" font-family="Charm" font-weight="700" font-size="20">An</text></g><g><rect x="53" y="6" width="44" height="92" fill="#f6edd8" stroke="#c9b99a"/><text x="75" y="60" text-anchor="middle" font-family="Charm" font-weight="700" font-size="20">Phúc</text></g><g><rect x="102" y="14" width="44" height="84" fill="#f6edd8" stroke="#c9b99a"/><text x="124" y="64" text-anchor="middle" font-family="Charm" font-weight="700" font-size="20">Lộc</text></g></svg></div>
+        <h3>Bộ 3 chữ</h3><span class="kich">3 bức A4 · chọn chữ tuỳ ý</span>
+        <div class="gia-goi"><s>387.000đ</s><b>239.000đ</b></div>
+        <ul><li>3 chữ hoặc 3 tên khác nhau</li><li>Hợp tặng cả nhà, cả nhóm bạn</li><li>Gói chung một ống lớn</li></ul>
+        <a href="#dat-hang" class="btn btn-vien" data-goi="bo3">Chọn bộ 3 chữ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · ĐÁNH GIÁ -->
+<section id="danh-gia">
+  <div class="wrap">
+    <span class="tag">Người nhận nói gì</span>
+    <h2 class="h2">Những bức chữ đã về nhà</h2>
+    <span class="noi-dung-mau">Nội dung mẫu</span>
+    <div class="dg-grid">
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Con đặt chữ Hiếu tặng bố mẹ, mẹ treo ngay cạnh bàn thờ. Nét chữ mềm, giấy dó sờ thích tay.”</p><div class="ai"><i>T</i><div><b>Bạn Thảo</b><small>Học sinh lớp 10 · Nội dung mẫu</small></div></div></div>
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Cả nhóm góp tiền đặt chữ Tâm tặng cô chủ nhiệm. Gõ tên thử trên landing trước nên biết trước bố cục.”</p><div class="ai"><i>Q</i><div><b>Bạn Quân</b><small>Lớp trưởng · Nội dung mẫu</small></div></div></div>
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Đặt tên hai đứa nhỏ treo phòng ngủ, đóng gói kỹ, ống cứng không bị gập.”</p><div class="ai"><i>H</i><div><b>Chị Hằng</b><small>Phụ huynh · Nội dung mẫu</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · CÂU HỎI THƯỜNG GẶP -->
+<section id="hoi-dap">
+  <div class="wrap">
+    <div style="text-align:center"><span class="tag">Hỏi nhanh đáp gọn</span><h2 class="h2">Câu hỏi thường gặp</h2></div>
+    <div class="faq">
+      <details open><summary>Chữ có viết tay thật không?</summary><p>Có. Mỗi bức được viết tay bằng bút lông và mực tàu trên giấy dó, sau đó đóng triện. Vì viết tay nên mỗi bức có nét riêng, không giống hệt hình mô phỏng trên màn hình.</p></details>
+      <details><summary>Đặt hôm nay thì bao lâu nhận được?</summary><p>Thường viết xong trong 1–2 ngày, cộng thời gian giao hàng tuỳ khu vực (khoảng 1–4 ngày). Dịp cận Tết đơn nhiều, shop sẽ báo ngày giao dự kiến khi xác nhận đơn. <!-- SỬA: thời gian giao --></p></details>
+      <details><summary>Tên có dấu, tên dài có viết được không?</summary><p>Được. Tên tiếng Việt có dấu viết đầy đủ dấu. Ô thử trên landing giới hạn 12 ký tự cho đẹp bố cục; tên dài hơn bạn ghi chú trong đơn, shop sẽ tư vấn khổ giấy.</p></details>
+      <details><summary>Giấy dó có dễ rách hay ẩm mốc không?</summary><p>Giấy dó dai, xơ dài nên khó rách. Nên treo nơi khô ráo, tránh nắng chiếu trực tiếp; gói A3 có khung kính mica giúp giữ bức chữ lâu hơn.</p></details>
+      <details><summary>Nhận hàng không ưng thì sao?</summary><p>Bức bị gập, rách hoặc viết sai chữ do shop sẽ được viết lại miễn phí. Chi tiết xem mục chính sách cuối trang.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · FORM ĐẶT HÀNG -->
+<section id="dat-hang">
+  <div class="wrap form-grid">
+    <div class="reveal">
+      <span class="tag">Đặt bức chữ</span>
+      <h2 class="h2">Gửi tên — shop viết tay gửi về</h2>
+      <p class="lead">Điền thông tin, shop gọi xác nhận chữ và ngày giao trước khi viết.</p>
+      <p style="font-weight:700;margin:16px 0 0">Ưu đãi đón Tết kết thúc sau:</p>
+      <div class="dong-ho" aria-live="off"><div><b id="dhGio">00</b><small>giờ</small></div><div><b id="dhPhut">00</b><small>phút</small></div><div><b id="dhGiay">00</b><small>giây</small></div></div>
+    </div>
+    <div class="reveal">
+      <form class="don" id="formDon" novalidate>
+        <div class="truong" id="tHoTen"><label for="hoTen">Họ và tên</label><input id="hoTen" name="hoTen" autocomplete="name" placeholder="Nguyễn Văn An"><span class="bao-loi">Bạn nhập họ tên giúp shop nhé (ít nhất 2 chữ cái).</span></div>
+        <div class="truong" id="tSdt"><label for="sdt">Số điện thoại</label><input id="sdt" name="sdt" type="tel" inputmode="numeric" autocomplete="tel" placeholder="0912345678"><span class="bao-loi">Số điện thoại gồm 10 số, bắt đầu bằng số 0.</span></div>
+        <div class="truong" id="tDiaChi"><label for="diaChi">Địa chỉ nhận hàng</label><textarea id="diaChi" name="diaChi" rows="2" autocomplete="street-address" placeholder="Số nhà, đường, phường/xã, tỉnh/thành"></textarea><span class="bao-loi">Bạn nhập địa chỉ đầy đủ giúp shop nhé.</span></div>
+        <div class="truong"><label for="chuCanViet">Chữ / tên cần viết</label><input id="chuCanViet" name="chuCanViet" maxlength="30" placeholder="Ví dụ: Phúc, Ngọc Hân"></div>
+        <div class="truong"><label for="goi">Gói</label><select id="goi" name="goi"><option value="a4" data-gia="89000">Bức A4 — 89.000đ</option><option value="a3" data-gia="189000">Bức A3 có khung — 189.000đ</option><option value="bo3" data-gia="239000">Bộ 3 chữ — 239.000đ</option></select></div>
+        <div class="truong"><label for="ghiChu">Ghi chú (không bắt buộc)</label><input id="ghiChu" name="ghiChu" placeholder="Ví dụ: viết thêm câu chúc, giao giờ hành chính"></div>
+        <div class="tong"><span>Tạm tính</span><b id="tamTinh">89.000đ</b></div>
+        <button type="submit" class="btn btn-do nhip" style="width:100%">Gửi đơn đặt chữ</button>
+      </form>
+      <div class="thanh-cong" id="thanhCong" role="status">
+        <svg viewBox="0 0 84 84" aria-hidden="true"><rect x="8" y="8" width="68" height="68" rx="6" fill="#b3261e" transform="rotate(-4 42 42)"/><path d="M26 43l11 11 22-24" stroke="#f6edd8" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Đặt hàng thành công</h3>
+        <p id="thanhCongChu">Shop sẽ gọi xác nhận trong ít phút. Cảm ơn bạn!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <h4>NÉT MỰC NHỎ</h4>
+        <p>Thư pháp tên riêng viết tay trên giấy dó. Thương hiệu hư cấu dùng cho landing mẫu. <!-- SỬA: thông tin shop --></p>
+        <p>Hotline/Zalo: 0900 000 000 · Giờ nhận đơn 8h–21h</p>
+      </div>
+      <div><h4>Chính sách</h4><ul><li><a href="#hoi-dap">Viết lại miễn phí khi lỗi do shop</a></li><li><a href="#hoi-dap">Kiểm tra hàng khi nhận</a></li><li><a href="#hoi-dap">Bảo mật thông tin đặt hàng</a></li></ul></div>
+      <div><h4>Mua nhanh</h4><ul><li><a href="#xem-but-chay">Gõ tên thử</a></li><li><a href="#bang-goi">Bảng giá</a></li><li><a href="#dat-hang">Đặt hàng</a></li></ul></div>
+    </div>
+    <div class="ban-quyen">© 2026 Nét Mực Nhỏ · Hình minh hoạ vẽ tay bằng mã, không phải ảnh sản phẩm thật.</div>
+  </div>
+</footer>
+
+<div class="cta-day" id="ctaDay"><div>Thư pháp tên riêng A4<b>89.000đ</b></div><a href="#dat-hang" class="btn btn-do">Đặt ngay</a></div>
+<!-- SỬA: số Zalo -->
+<a class="zalo" href="https://zalo.me/0900000000" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho shop">Zalo</a>
+
+<script>
+(function(){
+  "use strict";
+  var giam = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function(id){ return document.getElementById(id); };
+  var dinhDang = function(n){ return n.toLocaleString("vi-VN"); };
+
+  /* ---------- Đếm ngược tới hết ngày ---------- */
+  function capNhatDem(){
+    var now = new Date(), cuoi = new Date(now); cuoi.setHours(23,59,59,999);
+    var s = Math.max(0, Math.floor((cuoi - now)/1000));
+    var g = String(Math.floor(s/3600)).padStart(2,"0"), p = String(Math.floor(s%3600/60)).padStart(2,"0"), gi = String(s%60).padStart(2,"0");
+    $("kmDem").textContent = g+":"+p+":"+gi; $("dhGio").textContent = g; $("dhPhut").textContent = p; $("dhGiay").textContent = gi;
+  }
+  capNhatDem(); setInterval(capNhatDem, 1000);
+
+  /* ---------- Hiện dần khi cuộn ---------- */
+  var revs = document.querySelectorAll(".reveal");
+  if (giam || !("IntersectionObserver" in window)) revs.forEach(function(e){ e.classList.add("in"); });
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {threshold:.12});
+    revs.forEach(function(e){ io.observe(e); });
+  }
+
+  /* ---------- Thanh quỹ (số liệu minh hoạ) ---------- */
+  var quyDaChay = false;
+  function chayQuy(){
+    if (quyDaChay) return; quyDaChay = true;
+    var pt = +$("quyThanh").dataset.pt, dich = 9000000*pt/100;
+    $("quyThanh").style.width = pt+"%";
+    if (giam){ $("quySo").textContent = dinhDang(dich); return; }
+    var t0 = performance.now();
+    (function b(t){ var k = Math.max(0,Math.min(1,(t-t0)/1600)); $("quySo").textContent = dinhDang(Math.round(dich*(1-Math.pow(1-k,3))/1000)*1000); if (k<1) requestAnimationFrame(b); })(t0);
+  }
+  if ("IntersectionObserver" in window){
+    var ioQ = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ chayQuy(); ioQ.disconnect(); } }, {threshold:.3});
+    ioQ.observe($("quy-da-ngoai"));
+  } else chayQuy();
+
+  /* ---------- Thanh CTA dính đáy ---------- */
+  var cta = $("ctaDay");
+  window.addEventListener("scroll", function(){ cta.classList.toggle("hien", window.scrollY > 520); }, {passive:true});
+
+  /* =========================================================
+     ĐIỂM NHẤN: GÕ TÊN — XEM BÚT CHẠY
+     ========================================================= */
+  var input = $("tpTen"), chu = $("tpChu"), maskRect = $("tpMaskRect"), but = $("tpBut"), loang = $("tpLoang"),
+      trien = $("tpTrien"), trienIn = $("tpTrienIn"), lacKhoan = $("tpLacKhoan"), sanKhau = $("tpSanKhau"), trangThai = $("tpTrangThai"),
+      nutViet = $("tpViet"), nutVietLai = $("tpVietLai"), nutTreo = $("tpTreo"), nutDat = $("tpDat");
+  var SVGNS = "http://www.w3.org/2000/svg";
+  var dangViet = false, raf = 0, daViet = "";
+  var MAX = 12;
+
+  function chuanHoa(s){ return (s || "").normalize("NFC").replace(/\s+/g," ").replace(/^\s+/,""); }
+  function demKyTu(){
+    var v = chuanHoa(input.value);
+    if (Array.from(v).length > MAX) v = Array.from(v).slice(0,MAX).join("");
+    if (v !== input.value) input.value = v;
+    $("tpDem").textContent = Array.from(v.trim()).length + "/" + MAX + " ký tự";
+  }
+  input.addEventListener("input", demKyTu);
+  input.addEventListener("keydown", function(e){ if (e.key === "Enter"){ e.preventDefault(); batDauViet(); } });
+  demKyTu();
+
+  function datTrangThai(t){ trangThai.textContent = t; }
+  function themLoang(x, y, r){
+    var c = document.createElementNS(SVGNS, "circle");
+    c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", r);
+    c.setAttribute("fill", "#1d1a17"); c.setAttribute("opacity", "0");
+    loang.appendChild(c);
+    if (giam){ c.setAttribute("opacity",".22"); return; }
+    var t0 = performance.now();
+    (function b(t){ var k = Math.max(0,Math.min(1,(t-t0)/700)); c.setAttribute("r", (r*(.3+.7*Math.sqrt(k))).toFixed(2)); c.setAttribute("opacity", (.2*k).toFixed(3)); if (k<1) requestAnimationFrame(b); })(t0);
+  }
+  function datBut(x, y, hien){
+    but.setAttribute("transform", "translate(" + x.toFixed(1) + " " + y.toFixed(1) + ")");
+    but.setAttribute("opacity", hien ? "1" : "0");
+  }
+  function dongTrien(){
+    trien.setAttribute("opacity","1");
+    lacKhoan.setAttribute("opacity","1");
+    if (giam){ trienIn.setAttribute("transform",""); return; }
+    var t0 = performance.now();
+    (function b(t){
+      var k = Math.max(0,Math.min(1,(t-t0)/420)), s = k < .7 ? 1.9 - 1.0*(k/.7) : .9 + .1*((k-.7)/.3);
+      trienIn.setAttribute("transform","scale(" + s.toFixed(3) + ") rotate(" + (-8+5*k).toFixed(2) + ")");
+      trien.setAttribute("opacity", Math.min(1,k*2.2).toFixed(2));
+      if (k<1) requestAnimationFrame(b);
+    })(t0);
+  }
+
+  function batDauViet(){
+    var ten = chuanHoa(input.value).trim();
+    if (!ten){ $("tpBao").textContent = "Bạn gõ tên trước nhé!"; input.focus(); return; }
+    $("tpBao").textContent = "";
+    ten = Array.from(ten).slice(0,MAX).join("");
+    cancelAnimationFrame(raf);
+    dangViet = true; daViet = ten;
+    [nutViet, nutVietLai, nutTreo, nutDat].forEach(function(b){ b.disabled = true; });
+    datTrangThai("Bút đang chạy…");
+
+    // đặt chữ, tự co cỡ cho vừa tờ giấy
+    loang.innerHTML = "";
+    trien.setAttribute("opacity","0"); lacKhoan.setAttribute("opacity","0");
+    chu.textContent = ten;
+    chu.setAttribute("font-size","150");
+    chu.setAttribute("fill-opacity","0");
+    var nap = (document.fonts && document.fonts.load) ? document.fonts.load('700 150px "Charm"', ten) : Promise.resolve();
+    nap.catch(function(){}).then(function(){
+      chu.setAttribute("font-size","150");
+      var bb = chu.getBBox(), co = 150;
+      if (bb.width > 380) co = Math.max(50, Math.floor(150*380/bb.width));
+      chu.setAttribute("font-size", co);
+      chu.setAttribute("y", 228 + co*0.3);
+      bb = chu.getBBox();
+      var L = 3000;
+      chu.setAttribute("stroke-dasharray", L);
+      var soChu = Math.max(1, Array.from(ten.replace(/\s/g,"")).length);
+      var thoiGian = giam ? 0 : Math.min(5200, 1300 + 420*soChu);
+      var x0 = bb.x - 6, w = bb.width + 12;
+      var moc = []; for (var i = 0; i < soChu; i++) moc.push(i/soChu);
+      var daLoang = 0;
+
+      if (giam){
+        maskRect.setAttribute("width","600"); chu.setAttribute("stroke-dashoffset","0"); chu.setAttribute("fill-opacity","1");
+        themLoang(x0+8, bb.y+bb.height*.55, 14); ketThuc(); return;
+      }
+      maskRect.setAttribute("x","0"); maskRect.setAttribute("width", String(Math.max(0,x0)));
+      chu.setAttribute("stroke-dashoffset", L);
+      themLoang(x0 + 10, bb.y + bb.height*.5, 16); daLoang = 1;
+      var t0 = performance.now();
+      function buoc(t){
+        var k = Math.max(0,Math.min(1,(t-t0)/thoiGian));
+        var kViet = Math.min(1, k/.82);                   // 0 → 0.82: bút chạy
+        var x = x0 + w*kViet;
+        var y = bb.y + bb.height*(.42 + .28*Math.sin(kViet*Math.PI*soChu*2.2)) ;
+        maskRect.setAttribute("width", (x + 4).toFixed(1));
+        chu.setAttribute("stroke-dashoffset", (L*(1-kViet)).toFixed(1));
+        while (daLoang < soChu && kViet >= moc[daLoang]){ themLoang(x + 4, y, 7 + Math.random()*4); daLoang++; }
+        datBut(x, y, kViet < 1);
+        if (k > .72) chu.setAttribute("fill-opacity", Math.min(1,(k-.72)/.28).toFixed(3));  // đổ mực
+        if (k < 1) raf = requestAnimationFrame(buoc); else ketThuc();
+      }
+      raf = requestAnimationFrame(buoc);
+    });
+  }
+
+  function ketThuc(){
+    maskRect.setAttribute("width","600");
+    chu.setAttribute("fill-opacity","1");
+    datBut(0,0,false);
+    dongTrien();
+    dangViet = false;
+    [nutViet, nutVietLai, nutTreo, nutDat].forEach(function(b){ b.disabled = false; });
+    datTrangThai("Xong! Đã đóng triện “" + daViet + "”");
+    sanKhau.dataset.xong = "1";
+  }
+
+  nutViet.addEventListener("click", batDauViet);
+  nutVietLai.addEventListener("click", function(){ sanKhau.classList.remove("tuong"); nutTreo.setAttribute("aria-pressed","false"); nutTreo.textContent = "Treo chữ này lên tường"; batDauViet(); });
+  nutTreo.addEventListener("click", function(){
+    var treo = !sanKhau.classList.contains("tuong");
+    sanKhau.classList.toggle("tuong", treo);
+    nutTreo.setAttribute("aria-pressed", String(treo));
+    nutTreo.textContent = treo ? "Gỡ xuống bàn viết" : "Treo chữ này lên tường";
+    datTrangThai(treo ? "Đã treo lên tường — đẹp chưa?" : "Đã gỡ xuống bàn viết");
+  });
+  nutDat.addEventListener("click", function(){
+    $("chuCanViet").value = daViet || chuanHoa(input.value).trim();
+    $("goi").value = sanKhau.classList.contains("tuong") ? "a3" : "a4";
+    capNhatTong();
+    document.getElementById("dat-hang").scrollIntoView({behavior: giam ? "auto" : "smooth"});
+    setTimeout(function(){ $("hoTen").focus({preventScroll:true}); }, giam ? 0 : 700);
+  });
+  document.querySelectorAll(".goi-y button").forEach(function(b){
+    b.addEventListener("click", function(){ input.value = b.dataset.chu; demKyTu(); batDauViet(); });
+  });
+  document.querySelectorAll(".chu-the").forEach(function(the){
+    the.addEventListener("click", function(){
+      input.value = the.dataset.chu; demKyTu();
+      document.getElementById("xem-but-chay").scrollIntoView({behavior: giam ? "auto" : "smooth"});
+      setTimeout(batDauViet, giam ? 0 : 650);
+    });
+  });
+  // Lần đầu cuộn tới tờ giấy: bút tự viết tên mẫu
+  if ("IntersectionObserver" in window){
+    var ioV = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ ioV.disconnect(); if (!dangViet && sanKhau.dataset.xong !== "1") batDauViet(); } }, {threshold:.55});
+    ioV.observe(sanKhau);
+  }
+  // Chạm vào tờ giấy (chuột hoặc ngón tay) khi chưa viết → viết luôn
+  sanKhau.addEventListener("pointerup", function(e){
+    if (dangViet || sanKhau.dataset.xong === "1") return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    batDauViet();
+  });
+
+  /* ---------- Form đặt hàng ---------- */
+  function capNhatTong(){
+    var o = $("goi").selectedOptions[0];
+    $("tamTinh").textContent = dinhDang(+o.dataset.gia) + "đ";
+  }
+  $("goi").addEventListener("change", capNhatTong);
+  document.querySelectorAll("[data-goi]").forEach(function(a){
+    a.addEventListener("click", function(){ $("goi").value = a.dataset.goi; capNhatTong(); });
+  });
+  function loi(id, co){ $(id).classList.toggle("loi", co); return !co; }
+  $("formDon").addEventListener("submit", function(e){
+    e.preventDefault();
+    var ten = $("hoTen").value.trim(), sdt = $("sdt").value.replace(/[\s.-]/g,""), dc = $("diaChi").value.trim();
+    var ok = loi("tHoTen", ten.replace(/[^A-Za-zÀ-ỹ]/g,"").length < 2);
+    ok = loi("tSdt", !/^0\d{9}$/.test(sdt)) && ok;
+    ok = loi("tDiaChi", dc.length < 8) && ok;
+    if (!ok){ var dau = document.querySelector(".truong.loi input, .truong.loi textarea"); if (dau) dau.focus(); return; }
+    var don = { hoTen: ten, sdt: sdt, diaChi: dc, chu: $("chuCanViet").value.trim(), goi: $("goi").value, ghiChu: $("ghiChu").value.trim(), luc: new Date().toISOString() };
+    // NỐI GOOGLE SHEET: thay đoạn dưới bằng fetch(URL_APPS_SCRIPT, {method:"POST", mode:"no-cors", body: JSON.stringify(don)})
+    console.log("Đơn mẫu:", don);
+    $("formDon").style.display = "none";
+    $("thanhCongChu").textContent = "Cảm ơn " + ten + "! Shop sẽ gọi số " + sdt + " để xác nhận chữ “" + (don.chu || "bạn chọn") + "”.";
+    $("thanhCong").classList.add("hien");
+  });
+  ["hoTen","sdt","diaChi"].forEach(function(id){ $(id).addEventListener("input", function(){ $(id).parentNode.classList.remove("loi"); }); });
+})();
+</script>
+</body>
+</html>

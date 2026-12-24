@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1f4e3d">
+<!-- SỬA: tên shop, mô tả -->
+<title>Áo Lớp LỚP MÌNH · In tên và số từng bạn</title>
+<meta name="description" content="Áo thun cotton in tên và số áo theo yêu cầu cho cả lớp: dã ngoại, chụp kỷ yếu, hội trại.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Pangolin&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bang:#1f4e3d;--bang-dam:#163a2d;--phan:#f7f7f2;--phuong:#e63946;--ao:#2b6cb0;--vang:#f4c542;--go:#c99a6b;
+  --muc:#1a1f1c;--mo:#5d6660;--trang:#fff;
+  --the-thao:'Anton',Impact,sans-serif;--phan-chu:'Pangolin',cursive;--chu:'Be Vietnam Pro',system-ui,sans-serif;
+  --bo:14px;--bong:0 14px 34px #1f4e3d22;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--chu);color:var(--muc);background:var(--phan);overflow-x:hidden;line-height:1.6}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+h1,h2,h3{font-family:var(--the-thao);font-weight:400;line-height:1.14;margin:0 0 .4em;letter-spacing:.01em}
+p{margin:0 0 1em}
+.khung{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+section{padding:64px 0;position:relative}
+.phan{font-family:var(--phan-chu)}
+.ghi-phan{display:inline-block;margin-bottom:10px;font-family:var(--phan-chu);font-size:1.15rem;color:var(--phuong);transform:rotate(-2deg)}
+.tieu-de{max-width:700px;margin:0 auto 28px;text-align:center}
+.tieu-de h2{font-size:clamp(2.3rem,9vw,4rem);text-transform:uppercase}
+.tieu-de h2 em{font-style:normal;color:var(--phuong)}
+.tieu-de p{color:var(--mo)}
+.nen-bang{background:var(--bang);color:var(--phan);background-image:radial-gradient(circle at 20% 10%,#ffffff0d 0,transparent 40%),radial-gradient(circle at 80% 90%,#ffffff0a 0,transparent 40%)}
+.nen-bang .tieu-de p{color:#d6e4dc}
+.nen-bang .ghi-phan{color:var(--vang)}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border:0;border-radius:12px;background:var(--phuong);color:#fff;font-family:var(--the-thao);font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;box-shadow:0 5px 0 #a3202b;transition:transform .15s,box-shadow .15s}
+.nut:hover{transform:translateY(-2px);box-shadow:0 7px 0 #a3202b}
+.nut:active{transform:translateY(4px);box-shadow:0 1px 0 #a3202b}
+.nut.xanh{background:var(--ao);box-shadow:0 5px 0 #1b4a7c}
+.nut.vien{background:transparent;color:inherit;box-shadow:inset 0 0 0 2.5px currentColor}
+.nut.nho{min-height:42px;padding:8px 14px;font-size:1rem}
+.nut[disabled]{opacity:.5;cursor:not-allowed}
+.nhip{animation:nhip 1.8s ease-in-out infinite}
+@keyframes nhip{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.hien{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.hien.vao{opacity:1;transform:none}
+.the{background:var(--trang);border-radius:var(--bo);box-shadow:var(--bong);border:1px solid #1f4e3d1a}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:40;background:var(--bang);color:var(--phan);border-bottom:3px solid var(--phuong)}
+.thanh-km{background:var(--phuong);color:#fff;text-align:center;font-weight:700;font-size:.8rem;padding:5px 10px}
+.thanh-km b{font-variant-numeric:tabular-nums;background:#0003;border-radius:6px;padding:0 6px}
+.dau{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--the-thao);font-size:1.45rem;letter-spacing:.03em;line-height:1}
+.logo svg{width:40px;height:36px}
+.logo small{display:block;font-family:var(--phan-chu);font-size:.85rem;letter-spacing:0;color:var(--vang)}
+.menu{display:none;gap:22px;font-weight:600;font-size:.95rem}
+.menu a{text-decoration:none}.menu a:hover{color:var(--vang)}
+
+/* ===== 1 HERO ===== */
+#hero{padding:30px 0 56px;overflow:hidden}
+.hero-luoi{display:grid;gap:26px;align-items:center}
+.hero-chu h1{font-size:clamp(3rem,14vw,5.6rem);text-transform:uppercase;margin-bottom:.25em}
+.hero-chu h1 span{color:var(--vang)}
+.hero-chu h1 em{font-style:normal;color:var(--phuong);-webkit-text-stroke:0}
+.hero-chu .mo-ta{font-size:1.05rem;color:#dbe7e0;max-width:520px}
+.gia-hero{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:6px 0 18px}
+.gia-hero s{color:#b8c9bf;text-decoration-color:var(--phuong);text-decoration-thickness:2px}
+.gia-hero strong{font-family:var(--the-thao);font-size:2.8rem;line-height:1;color:var(--vang)}
+.gia-hero span{font-family:var(--phan-chu);font-size:1.1rem}
+.cum-nut{display:flex;flex-wrap:wrap;gap:12px}
+.huy-hieu{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.huy-hieu li{font-size:.84rem;font-weight:600;border:1.5px dashed #f7f7f299;border-radius:999px;padding:4px 11px}
+.hero-hinh{position:relative}
+.hero-hinh svg{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px #0005)}
+.tem{position:absolute;right:4px;bottom:0;width:92px;height:92px;border-radius:50%;background:var(--phuong);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--the-thao);line-height:1;transform:rotate(10deg);box-shadow:0 6px 0 #a3202b}
+.tem b{display:block;font-size:1.6rem}
+.tem small{font-size:.75rem;letter-spacing:.05em}
+
+/* ===== 2 CHỤP ẢNH TẬP THỂ ===== */
+#chup-anh{background:#efe8d8;border-block:3px solid var(--bang)}
+.chup-luoi{display:grid;gap:20px;align-items:start}
+.khung-anh-ngoai{position:relative;background:#fff;padding:10px 10px 44px;border-radius:6px;box-shadow:0 18px 40px #0003;transform:rotate(-.6deg)}
+.khung-anh{position:relative;overflow:hidden;border-radius:3px;background:#f3ead7;touch-action:manipulation}
+.khung-anh svg{display:block;width:100%;height:auto}
+.chu-anh{position:absolute;left:14px;right:14px;bottom:10px;display:flex;justify-content:space-between;align-items:center;font-family:var(--phan-chu);font-size:1.05rem;color:var(--mo)}
+.chu-anh b{font-family:var(--the-thao);font-weight:400;color:var(--bang);font-size:1.2rem;letter-spacing:.03em}
+#dau-ngay{position:absolute;right:10px;top:8px;font-family:'Courier New',monospace;font-weight:700;font-size:.85rem;color:#ff8a1f;text-shadow:0 0 4px #ff6a0099;opacity:0;letter-spacing:.06em}
+.da-chup #dau-ngay{opacity:1}
+#dem-chup{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--the-thao);font-size:clamp(5rem,30vw,9rem);color:#fff;text-shadow:0 6px 0 var(--phuong),0 0 30px #0008;pointer-events:none;opacity:0}
+#dem-chup.bat{animation:so-dem .8s ease-out}
+@keyframes so-dem{0%{opacity:0;transform:scale(2)}25%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.7)}}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#flash.bat{animation:flash .7s ease-out}
+@keyframes flash{0%{opacity:1}100%{opacity:0}}
+#the-ten{position:absolute;left:0;top:0;transform:translate(-50%,-100%);background:var(--bang);color:#fff;border-radius:10px;padding:5px 10px;font-size:.85rem;font-weight:700;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s}
+#the-ten.bat{opacity:1}
+#the-ten b{font-family:var(--the-thao);font-weight:400;color:var(--vang);font-size:1.05rem;margin-right:4px}
+#loi-tre{position:absolute;left:0;top:0;transform:translate(-50%,-100%);background:#fff;border:2px solid var(--muc);border-radius:12px;padding:3px 9px;font-family:var(--phan-chu);font-size:1rem;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s}
+#loi-tre.bat{opacity:1}
+.bang-dieu-khien{padding:18px 16px}
+.bang-dieu-khien h3{font-size:1.6rem;text-transform:uppercase;color:var(--bang);margin-bottom:10px}
+.dong-nhap{display:grid;grid-template-columns:1fr;gap:12px}
+.o-nho label{display:block;font-weight:700;font-size:.9rem;margin-bottom:4px}
+.o-nho input,.o-nho select{width:100%;min-height:48px;padding:10px 12px;border:2px solid #1f4e3d55;border-radius:10px;background:#fbfbf7;font-size:1rem}
+.o-nho input:focus,.o-nho select:focus{outline:3px solid var(--ao);outline-offset:1px;border-color:var(--ao)}
+.chon-so{display:grid;grid-template-columns:48px 1fr 48px;gap:6px}
+.chon-so button{border:2px solid var(--bang);background:#fff;border-radius:10px;font-size:1.4rem;font-weight:800;color:var(--bang)}
+.chon-so input{text-align:center;font-family:var(--the-thao);font-size:1.5rem;padding:4px}
+.hang-nut{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.hang-nut .nut{flex:1 1 auto}
+#loi-chup{min-height:1.4em;margin:10px 0 0;font-weight:600;font-size:.92rem;color:var(--phuong)}
+#loi-chup.tot{color:var(--bang)}
+.si-so{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;padding:10px 12px;border-radius:10px;background:var(--bang);color:#fff}
+.si-so b{font-family:var(--the-thao);font-weight:400;font-size:1.6rem;color:var(--vang);letter-spacing:.03em}
+.thanh-si-so{height:8px;border-radius:99px;background:#ffffff33;flex:1;overflow:hidden;max-width:140px}
+.thanh-si-so i{display:block;height:100%;width:0;background:var(--vang);transition:width .4s}
+.danh-sach-chip{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;max-height:132px;overflow:auto;padding:0;list-style:none}
+.danh-sach-chip li{font-size:.8rem;font-weight:600;background:#eef3f0;border-radius:99px;padding:2px 9px}
+.danh-sach-chip li b{font-family:var(--the-thao);font-weight:400;color:var(--ao);margin-right:3px}
+#dat-ca-lop{display:none;width:100%;margin-top:12px}
+.da-chup-xong #dat-ca-lop{display:flex}
+.rung{animation:rung .35s}
+@keyframes rung{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+/* nhân vật */
+.ban{transition:transform 1s linear}
+.ban .chan-t,.ban .chan-p{transform-box:fill-box;transform-origin:50% 0}
+.ban.chay .chan-t{animation:buoc .22s ease-in-out infinite alternate}
+.ban.chay .chan-p{animation:buoc .22s ease-in-out infinite alternate-reverse}
+.ban.chay .nguoi{animation:nhun .11s ease-in-out infinite alternate}
+@keyframes buoc{from{transform:rotate(28deg)}to{transform:rotate(-28deg)}}
+@keyframes nhun{from{transform:translateY(0)}to{transform:translateY(-2px)}}
+.ban .tay-v{display:none}
+.v .ban .tay-v{display:inline}
+.v .ban .tay-xuoi-p{display:none}
+.v .ban .nguoi{animation:nhay .5s ease-out}
+@keyframes nhay{40%{transform:translateY(-5px)}}
+.ban .mo-hoi{opacity:0}
+.ban.tre .mo-hoi{opacity:1;animation:giot .4s ease-in-out infinite alternate}
+@keyframes giot{to{transform:translateY(-2px)}}
+.ban.vap .nguoi{animation:vap .6s ease-out}
+@keyframes vap{30%{transform:rotate(-14deg) translateY(2px)}60%{transform:rotate(6deg)}}
+.ban .nguoi{transform-box:fill-box;transform-origin:50% 100%}
+.ban{cursor:pointer}
+
+/* ===== 3 MẪU ÁO ===== */
+.mau-luoi{display:grid;gap:22px;align-items:start}
+.xem-ao{padding:16px;text-align:center;position:relative;background:linear-gradient(#fff,#f1f4f2)}
+.xem-ao svg{width:min(340px,100%);height:auto;display:block;margin:0 auto}
+.xem-ao svg .ao-than{transition:fill .35s}
+.lat-mat{position:absolute;top:12px;right:12px}
+.nhan-mat{position:absolute;top:14px;left:14px;font-family:var(--the-thao);color:var(--mo);letter-spacing:.05em}
+.chon-mau{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chon-mau button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px;padding:12px;border:2px solid #1f4e3d33;border-radius:12px;background:#fff;min-height:86px}
+.chon-mau button b{font-family:var(--the-thao);font-weight:400;font-size:1.2rem;letter-spacing:.03em;color:var(--bang)}
+.chon-mau button span{font-size:.8rem;color:var(--mo);line-height:1.35}
+.chon-mau button[aria-pressed="true"]{border-color:var(--phuong);box-shadow:0 0 0 3px #e6394633;background:#fff6f6}
+.mau-vai{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.mau-vai button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #1f4e3d44}
+.mau-vai button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--phuong)}
+.mau-vai-ten{font-weight:700;margin:0 0 4px}
+.hai-o{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ghi-chu-mau{font-size:.85rem;color:var(--mo);margin-top:10px}
+
+/* ===== 4 BẢNG SIZE ===== */
+.size-luoi{display:grid;gap:22px;align-items:start}
+.bang-size{width:100%;border-collapse:collapse;font-size:.88rem;background:#ffffff0d;border-radius:12px;overflow:hidden}
+.bang-size th,.bang-size td{padding:10px 4px;text-align:center;border-bottom:1px dashed #f7f7f240}
+.bang-size th{font-family:var(--the-thao);font-weight:400;font-size:1rem;letter-spacing:.04em;color:var(--vang)}
+.bang-size td:first-child{font-family:var(--the-thao);font-size:1.25rem;color:#fff}
+.bang-size tr.goi-y td{background:#e6394640}
+.cach-do{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;margin-top:16px}
+.cach-do svg{width:120px;height:auto}
+.cach-do ol{margin:0;padding-left:18px;font-size:.9rem;color:#dbe7e0}
+.goi-y-size{padding:18px;background:#ffffff10;border:1.5px dashed #f7f7f266;border-radius:14px}
+.goi-y-size h3{font-size:1.5rem;color:var(--vang)}
+.goi-y-size .o-nho label{color:#fff}
+.goi-y-size .o-nho input{background:#fff;color:var(--muc)}
+#ket-qua-size{margin:12px 0 0;font-family:var(--phan-chu);font-size:1.25rem}
+#ket-qua-size b{font-family:var(--the-thao);font-weight:400;font-size:2rem;color:var(--vang);margin:0 4px}
+
+/* ===== 5 BẢNG GIÁ ===== */
+.goi-luoi{display:grid;gap:20px}
+.goi{padding:24px 20px;position:relative;display:flex;flex-direction:column}
+.goi.noi{background:var(--bang);color:var(--phan);border:0}
+.goi .ruy-bang{position:absolute;top:-13px;left:20px;background:var(--phuong);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+.goi h3{font-size:1.9rem;text-transform:uppercase}
+.goi .so-ao{font-family:var(--phan-chu);font-size:1.1rem;color:var(--ao)}
+.goi.noi .so-ao{color:var(--vang)}
+.goi .gia{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.goi .gia strong{font-family:var(--the-thao);font-weight:400;font-size:2.6rem;line-height:1;color:var(--phuong)}
+.goi.noi .gia strong{color:var(--vang)}
+.goi .gia s{color:var(--mo)}.goi.noi .gia s{color:#b8c9bf}
+.goi .gia small{font-weight:600}
+.goi .tag-mau{font-size:.72rem;font-weight:700;background:var(--vang);color:var(--muc);padding:1px 7px;border-radius:6px}
+.goi ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:7px;font-size:.93rem}
+.goi li::before{content:"✓";color:var(--phuong);font-weight:800;margin-right:8px}
+.goi .nut{margin-top:auto}
+.chu-y{font-size:.86rem;color:var(--mo);text-align:center;margin-top:18px}
+
+/* ===== 6 ĐÁNH GIÁ ===== */
+#danh-gia{background:#efe8d8}
+.nhan-mau{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--bang);color:#fff;padding:3px 10px;border-radius:99px}
+.dg-luoi{display:grid;gap:18px}
+.dg{padding:20px;position:relative}
+.dg .nhan-mau{position:absolute;top:-11px;right:14px}
+.dg .sao{color:var(--vang);letter-spacing:2px;font-size:1.05rem;text-shadow:0 1px 0 #b58a10}
+.dg .ai{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.9rem}
+.dg .ai small{display:block;font-weight:400;color:var(--mo)}
+.dg .ai svg{width:44px;height:44px;flex:none}
+
+/* ===== 7 HỎI ĐÁP ===== */
+.hoi-dap{max-width:780px;margin:0 auto;display:grid;gap:10px}
+.hoi-dap details{background:#fff;border-radius:12px;border-left:6px solid var(--phuong);box-shadow:var(--bong)}
+.hoi-dap summary{list-style:none;cursor:pointer;padding:16px 48px 16px 16px;font-weight:700;font-size:1.02rem;position:relative}
+.hoi-dap summary::-webkit-details-marker{display:none}
+.hoi-dap summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--the-thao);font-size:1.6rem;color:var(--phuong);transition:transform .25s}
+.hoi-dap details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.hoi-dap .tra-loi{padding:0 16px 16px;color:var(--mo)}
+
+/* ===== 8 ĐẶT HÀNG ===== */
+.dh-luoi{display:grid;gap:24px;align-items:start}
+.dh-chu h2{font-size:clamp(2.4rem,9vw,4rem);text-transform:uppercase}
+.dong-ho{display:flex;gap:10px;margin:14px 0}
+.dong-ho div{min-width:70px;text-align:center;padding:8px 4px;border-radius:12px;background:#ffffff14;border:1.5px dashed #f7f7f266}
+.dong-ho b{display:block;font-family:var(--the-thao);font-weight:400;font-size:2.1rem;line-height:1;color:var(--vang);font-variant-numeric:tabular-nums}
+.dong-ho small{font-size:.75rem}
+form.don{padding:20px 16px;color:var(--muc)}
+.o{margin-bottom:13px}
+.o label{display:block;font-weight:700;font-size:.92rem;margin-bottom:4px}
+.o input,.o select,.o textarea{width:100%;padding:12px;border:2px solid #1f4e3d40;border-radius:10px;background:#fbfbf7;font-size:1rem}
+.o textarea{min-height:92px;resize:vertical}
+.o input:focus,.o select:focus,.o textarea:focus{outline:3px solid var(--ao);outline-offset:1px;border-color:var(--ao)}
+.o.loi input,.o.loi select,.o.loi textarea{border-color:var(--phuong);background:#fff2f3}
+.bao-loi{display:none;font-size:.84rem;font-weight:600;color:var(--phuong);margin-top:3px}
+.o.loi .bao-loi{display:block}
+.o .goi-y{font-size:.8rem;color:var(--mo);margin-top:3px}
+.ba-o{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#danh_sach.vua-dien{animation:sang 1.4s}
+@keyframes sang{0%,60%{background:#fff3c4;border-color:var(--vang)}}
+.tong{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 12px;margin-bottom:14px;border-radius:10px;background:#eef3f0}
+.tong b{font-family:var(--the-thao);font-weight:400;font-size:1.5rem;color:var(--phuong);letter-spacing:.02em}
+form.don .nut{width:100%}
+.nho-xiu{font-size:.8rem;color:var(--mo);text-align:center;margin:10px 0 0}
+.thanh-cong{display:none;padding:28px 18px;text-align:center;color:var(--muc)}
+.thanh-cong.hien-ra{display:block;animation:bat .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes bat{from{transform:scale(.6);opacity:0}}
+.thanh-cong h3{font-size:2.2rem;color:var(--bang);text-transform:uppercase}
+.thanh-cong svg{width:110px;height:auto}
+
+/* ===== FOOTER ===== */
+footer{background:var(--bang-dam);color:#dbe7e0;padding:44px 0 120px;font-size:.92rem}
+.chan-luoi{display:grid;gap:22px}
+footer h3{font-size:1.4rem;color:var(--vang);letter-spacing:.03em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--vang)}
+.ban-quyen{margin-top:24px;padding-top:14px;border-top:1px dashed #ffffff33;font-size:.8rem;color:#a9bdb2}
+
+/* ===== NỔI ===== */
+.thanh-dat{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--phan);border-top:3px solid var(--bang)}
+.thanh-dat small{display:block;font-size:.74rem;color:var(--mo)}
+.thanh-dat strong{font-family:var(--the-thao);font-weight:400;font-size:1.5rem;color:var(--phuong);line-height:1}
+.zalo-noi{position:fixed;right:12px;bottom:86px;z-index:51;width:56px;height:56px;border-radius:50%;background:var(--ao);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem;text-decoration:none;box-shadow:0 6px 16px #0004;border:3px solid #fff}
+
+@media (min-width:700px){
+  .dg-luoi{grid-template-columns:repeat(3,1fr)}
+  .chon-mau{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .chan-luoi{grid-template-columns:2fr 1fr 1fr}
+  .dong-nhap{grid-template-columns:1.3fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .menu{display:flex}
+  section{padding:90px 0}
+  .hero-luoi{grid-template-columns:1fr 1fr;gap:44px}
+  .chup-luoi{grid-template-columns:1.35fr 1fr;gap:34px}
+  .dong-nhap{grid-template-columns:1fr}
+  .mau-luoi{grid-template-columns:1fr 1fr;gap:40px}
+  .chon-mau{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .size-luoi{grid-template-columns:1.3fr 1fr;gap:40px}
+  .goi-luoi{grid-template-columns:repeat(3,1fr)}
+  .dh-luoi{grid-template-columns:1fr 1.1fr;gap:44px}
+  .thanh-dat{display:none}
+  .zalo-noi{bottom:22px}
+  footer{padding-bottom:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hien{opacity:1;transform:none}
+  #dem-chup.bat{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- SỬA: thanh khuyến mãi -->
+  <div class="thanh-km">In tên + số từng bạn · Ưu đãi mẫu còn <b id="km-dem">--:--:--</b></div>
+  <div class="khung dau">
+    <a class="logo" href="#hero" aria-label="LỚP MÌNH — về đầu trang">
+      <svg viewBox="0 0 40 36" aria-hidden="true"><path d="M13 3 L5 7 L1 15 L8 18 L10 15 L10 34 L30 34 L30 15 L32 18 L39 15 L35 7 L27 3 C25 8 15 8 13 3 Z" fill="#2b6cb0" stroke="#f7f7f2" stroke-width="2" stroke-linejoin="round"/><text x="20" y="29" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="13" fill="#f4c542">12</text></svg>
+      <span>LỚP MÌNH<small>áo lớp · kỷ yếu</small></span>
+    </a>
+    <nav class="menu" aria-label="Mục chính"><a href="#chup-anh">Chụp ảnh tập thể</a><a href="#mau-ao">Mẫu áo</a><a href="#bang-size">Bảng size</a><a href="#bang-gia">Bảng giá</a></nav>
+    <a class="nut nho" href="#dat-hang">Đặt ngay</a>
+  </div>
+</header>
+
+<section id="hero" class="nen-bang">
+  <div class="khung hero-luoi">
+    <div class="hero-chu hien">
+      <span class="ghi-phan">Dã ngoại · chụp kỷ yếu · hội trại</span>
+      <!-- SỬA: tiêu đề chính -->
+      <h1>Áo lớp <span>in tên</span> từng bạn, <em>số áo</em> của riêng mình</h1>
+      <p class="mo-ta">Áo thun cotton in tên và số sau lưng cho cả lớp. Lớp trưởng gửi một danh sách, shop in đúng từng bạn — ai mặc cũng biết áo này là của mình.</p>
+      <div class="gia-hero"><s>150.000đ</s><strong>120.000đ</strong><span>/ áo, đã gồm in tên + số</span></div>
+      <div class="cum-nut">
+        <a class="nut nhip" href="#dat-hang">Đặt áo cho lớp</a>
+        <a class="nut vien" href="#chup-anh">Thử chụp ảnh lớp</a>
+      </div>
+      <!-- SỬA: chính sách thật của shop -->
+      <ul class="huy-hieu"><li>👕 Cotton 2 chiều</li><li>🔢 In tên + số từng bạn</li><li>📐 Size S–XXL</li><li>🚩 Trên 40 áo tặng cờ lớp</li></ul>
+    </div>
+    <div class="hero-hinh hien">
+      <svg viewBox="0 0 400 340" role="img" aria-label="Hai chiếc áo thun lớp nhìn từ sau lưng: áo xanh in tên MINH ANH số 17, áo đỏ in số 12, trên nền bảng đen có hoa phượng">
+        <g filter="url(#phan-nhoe)" fill="none" stroke="#f7f7f2" stroke-linecap="round" opacity=".55">
+          <path d="M20 52 q30 -12 60 0 t60 0" stroke-width="2"/>
+          <text x="20" y="34" font-family="Pangolin,cursive" font-size="22" fill="#f7f7f2" stroke="none">Kỷ niệm 12A1</text>
+          <path d="M300 34 l14 14 m0 -14 l-14 14" stroke-width="2.5"/>
+          <circle cx="352" cy="300" r="18" stroke-width="2"/>
+          <path d="M26 300 h70 M26 312 h44" stroke-width="2"/>
+        </g>
+        <g transform="translate(190 30) rotate(8 100 140)">
+          <path d="M70 12 L34 28 L4 70 L32 92 L52 78 L52 250 L188 250 L188 78 L208 92 L236 70 L206 28 L170 12 C160 24 80 24 70 12 Z" fill="#e63946" stroke="#1a1f1c" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M70 12 C90 22 150 22 170 12" fill="none" stroke="#1a1f1c" stroke-width="3"/>
+          <text x="120" y="80" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="22" fill="#f7f7f2" letter-spacing="1">BẢO NGỌC</text>
+          <text x="120" y="186" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="96" fill="#f7f7f2">12</text>
+        </g>
+        <g transform="translate(36 60) rotate(-5 110 140)">
+          <path d="M78 12 L38 30 L4 76 L36 100 L58 84 L58 266 L206 266 L206 84 L228 100 L260 76 L226 30 L186 12 C176 26 88 26 78 12 Z" fill="#2b6cb0" stroke="#1a1f1c" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M78 12 C98 24 166 24 186 12" fill="none" stroke="#1a1f1c" stroke-width="3.5"/>
+          <path d="M70 120 C90 130 92 200 76 250 M190 120 C176 150 178 210 194 250" fill="none" stroke="#1a1f1c" stroke-opacity=".18" stroke-width="3"/>
+          <text x="132" y="86" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="26" fill="#f7f7f2" letter-spacing="1.5">MINH ANH</text>
+          <text x="132" y="200" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="110" fill="#f4c542" stroke="#1a1f1c" stroke-width="2">17</text>
+          <text x="132" y="240" text-anchor="middle" font-family="Pangolin,cursive" font-size="16" fill="#f7f7f2">12A1 · 2024–2027</text>
+        </g>
+        <g id="hoa-phuong-hero">
+          <g transform="translate(40 290)"><use href="#hoa-phuong"/></g>
+          <g transform="translate(70 312) scale(.7)"><use href="#hoa-phuong"/></g>
+          <g transform="translate(360 70) scale(.8)"><use href="#hoa-phuong"/></g>
+          <g transform="translate(334 50) scale(.55)"><use href="#hoa-phuong"/></g>
+        </g>
+      </svg>
+      <div class="tem"><span><small>CHỈ TỪ</small><b>99K</b><small>/ ÁO · MẪU</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="chup-anh">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="ghi-phan">Cả lớp vào hàng nào!</span>
+      <h2>Chụp ảnh <em>tập thể</em></h2>
+      <p>Gõ tên một bạn, chọn số áo — bạn ấy sẽ chạy vào đứng đúng hàng, mặc áo in tên và số. Đủ người thì bấm “CHỤP!”.</p>
+    </div>
+    <div class="chup-luoi">
+      <div class="khung-anh-ngoai hien" id="khung-anh-ngoai">
+        <div class="khung-anh" id="khung-anh">
+          <svg id="anh-lop" viewBox="0 0 360 270" role="img" aria-label="Khung ảnh lớp có ba hàng bậc đứng, các bạn mặc áo lớp in tên và số">
+            <rect width="360" height="270" fill="#f3ead7"/>
+            <rect x="0" y="0" width="360" height="12" fill="#e2d3b4"/>
+            <g>
+              <rect x="40" y="18" width="280" height="96" rx="4" fill="#1f4e3d" stroke="#8a5a32" stroke-width="6"/>
+              <text id="chu-bang" x="180" y="56" text-anchor="middle" font-family="Pangolin,cursive" font-size="20" fill="#f7f7f2">Kỷ yếu lớp 12A1</text>
+              <text x="180" y="82" text-anchor="middle" font-family="Pangolin,cursive" font-size="13" fill="#f7f7f2" opacity=".8">“Ngồi gần nhau thêm một chút nữa nhé”</text>
+              <path d="M66 100 q20 -6 40 0" stroke="#f7f7f2" stroke-width="1.5" fill="none" opacity=".5"/>
+            </g>
+            <g transform="translate(16 40) scale(.6)"><use href="#hoa-phuong"/></g>
+            <g transform="translate(342 30) scale(.5)"><use href="#hoa-phuong"/></g>
+            <rect x="0" y="176" width="360" height="94" fill="#c99a6b"/>
+            <rect x="0" y="176" width="360" height="5" fill="#a87a4e"/>
+            <rect x="0" y="206" width="360" height="64" fill="#d9ae80"/>
+            <rect x="0" y="206" width="360" height="5" fill="#b98a5c"/>
+            <rect x="0" y="236" width="360" height="34" fill="#e8c296"/>
+            <rect x="0" y="236" width="360" height="5" fill="#c99a6b"/>
+            <g id="hang-2"></g><g id="hang-1"></g><g id="hang-0"></g>
+          </svg>
+          <div id="dem-chup" aria-live="assertive"></div>
+          <div id="flash"></div>
+          <div id="the-ten"></div>
+          <div id="loi-tre">Đợi tớ với!!!</div>
+          <span id="dau-ngay"></span>
+        </div>
+        <div class="chu-anh"><b id="ten-lop-anh">12A1</b><span>Chạm vào từng bạn để xem tên</span></div>
+      </div>
+
+      <div class="bang-dieu-khien the hien">
+        <h3>Gọi bạn vào hàng</h3>
+        <div class="dong-nhap">
+          <div class="o-nho"><label for="ten-ban">Tên bạn</label><input id="ten-ban" maxlength="14" autocomplete="off" placeholder="Ví dụ: Minh Anh"></div>
+          <div class="o-nho"><label for="so-ao">Số áo</label>
+            <div class="chon-so"><button type="button" id="so-tru" aria-label="Giảm số áo">−</button><input id="so-ao" type="number" min="0" max="99" value="17" inputmode="numeric"><button type="button" id="so-cong" aria-label="Tăng số áo">+</button></div></div>
+          <div class="o-nho"><label for="chon-hang">Đứng hàng</label><select id="chon-hang"><option value="tu-dong">Tự xếp chỗ trống</option><option value="0">Hàng đầu</option><option value="1">Hàng giữa</option><option value="2">Hàng sau</option></select></div>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut xanh" id="vao-hang">Vào hàng</button>
+          <button type="button" class="nut vien" id="nhac-vang" style="color:var(--bang)">Nhắc bạn vắng</button>
+        </div>
+        <div class="hang-nut" style="margin-top:10px">
+          <button type="button" class="nut" id="nut-chup">📸 CHỤP!</button>
+          <button type="button" class="nut vien nho" id="goi-nhanh" style="color:var(--mo)">Gọi nhanh 10 bạn</button>
+        </div>
+        <p id="loi-chup" role="status" aria-live="polite"></p>
+        <div class="si-so"><span>Có mặt: <b id="co-mat">0/40</b></span><span class="thanh-si-so"><i id="thanh-si-so"></i></span></div>
+        <ul class="danh-sach-chip" id="danh-sach-chip" aria-label="Danh sách các bạn đã vào hàng"></ul>
+        <button type="button" class="nut xanh" id="dat-ca-lop">Đặt áo cho cả lớp này →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mau-ao">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="ghi-phan">4 mẫu · 6 màu vải</span>
+      <h2>Chọn <em>mẫu áo</em> của lớp</h2>
+      <p>Bấm chọn mẫu, đổi màu vải, gõ tên lớp để xem trước. Lật ra sau lưng để xem tên và số.</p>
+    </div>
+    <div class="mau-luoi">
+      <div class="xem-ao the hien">
+        <span class="nhan-mat" id="nhan-mat">MẶT TRƯỚC</span>
+        <button type="button" class="nut vien nho lat-mat" id="lat-mat" style="color:var(--bang)">Xem mặt sau ↻</button>
+        <svg id="ao-xem" viewBox="0 0 300 300" role="img" aria-label="Xem trước áo lớp">
+          <path class="ao-than" id="ao-than" d="M98 34 L58 50 L18 98 L50 126 L74 108 L74 276 L226 276 L226 108 L250 126 L282 98 L242 50 L202 34 C192 58 108 58 98 34 Z" fill="#2b6cb0" stroke="#1a1f1c" stroke-width="3.5" stroke-linejoin="round"/>
+          <path id="co-ao" d="M98 34 C112 66 188 66 202 34" fill="none" stroke="#1a1f1c" stroke-width="3.5"/>
+          <path d="M84 150 C96 170 96 230 86 268 M216 150 C204 180 206 236 214 268" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="4"/>
+          <g id="mat-truoc">
+            <g data-mau="co-dien"><text class="chu-in" x="150" y="126" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" letter-spacing="2">LỚP MÌNH</text><text class="chu-in ten-lop-in" x="150" y="200" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="52">12A1</text><path class="net-in" d="M104 138 h92" stroke-width="3"/></g>
+            <g data-mau="phuong" style="display:none"><g transform="translate(118 118)"><use href="#hoa-phuong"/></g><g transform="translate(150 104) scale(1.3)"><use href="#hoa-phuong"/></g><g transform="translate(182 122) scale(.9)"><use href="#hoa-phuong"/></g><text class="chu-in ten-lop-in" x="150" y="190" text-anchor="middle" font-family="Pangolin,cursive" font-size="34">12A1</text><text class="chu-in" x="150" y="214" text-anchor="middle" font-family="Pangolin,cursive" font-size="14">mùa phượng cuối cùng</text></g>
+            <g data-mau="bang-den" style="display:none"><rect x="96" y="100" width="108" height="78" rx="6" fill="#1f4e3d" stroke="#8a5a32" stroke-width="5"/><text class="ten-lop-in" x="150" y="134" text-anchor="middle" font-family="Pangolin,cursive" font-size="26" fill="#f7f7f2">12A1</text><text x="150" y="160" text-anchor="middle" font-family="Pangolin,cursive" font-size="15" fill="#f4c542">FOREVER</text><path d="M108 170 h20" stroke="#f7f7f2" stroke-width="3" stroke-linecap="round"/></g>
+            <g data-mau="the-thao" style="display:none"><path d="M40 82 L62 64 M30 92 L54 72" stroke="#f7f7f2" stroke-width="6"/><path d="M260 82 L238 64 M270 92 L246 72" stroke="#f7f7f2" stroke-width="6"/><text class="chu-in ten-lop-in" x="150" y="112" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="22" letter-spacing="3">12A1</text><text class="chu-in so-in" x="150" y="206" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="88">17</text></g>
+          </g>
+          <g id="mat-sau" style="display:none">
+            <text class="chu-in" id="ten-sau" x="150" y="112" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" letter-spacing="2">MINH ANH</text>
+            <text class="chu-in so-in" x="150" y="226" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="110">17</text>
+            <text class="chu-in ten-lop-in" x="150" y="258" text-anchor="middle" font-family="Pangolin,cursive" font-size="16">12A1</text>
+          </g>
+        </svg>
+      </div>
+      <div class="hien">
+        <div class="chon-mau" id="chon-mau">
+          <button type="button" data-mau="co-dien" aria-pressed="true"><b>CỔ ĐIỂN</b><span>Chữ LỚP MÌNH + tên lớp to giữa ngực</span></button>
+          <button type="button" data-mau="phuong" aria-pressed="false"><b>PHƯỢNG ĐỎ</b><span>Ba bông phượng, chữ viết tay</span></button>
+          <button type="button" data-mau="bang-den" aria-pressed="false"><b>BẢNG ĐEN</b><span>Khung bảng phấn nhỏ trước ngực</span></button>
+          <button type="button" data-mau="the-thao" aria-pressed="false"><b>THỂ THAO</b><span>Sọc tay áo, số to cả mặt trước</span></button>
+        </div>
+        <p class="mau-vai-ten" style="margin-top:16px">Màu vải: <span id="ten-mau-vai">Xanh đồng phục</span></p>
+        <div class="mau-vai" id="mau-vai">
+          <button type="button" style="background:#2b6cb0" data-mau="#2b6cb0" data-ten="Xanh đồng phục" aria-label="Xanh đồng phục" aria-pressed="true"></button>
+          <button type="button" style="background:#f7f7f2" data-mau="#f7f7f2" data-ten="Trắng phấn" aria-label="Trắng phấn" aria-pressed="false"></button>
+          <button type="button" style="background:#e63946" data-mau="#e63946" data-ten="Đỏ phượng" aria-label="Đỏ phượng" aria-pressed="false"></button>
+          <button type="button" style="background:#1f4e3d" data-mau="#1f4e3d" data-ten="Xanh bảng" aria-label="Xanh bảng" aria-pressed="false"></button>
+          <button type="button" style="background:#f4c542" data-mau="#f4c542" data-ten="Vàng nắng" aria-label="Vàng nắng" aria-pressed="false"></button>
+          <button type="button" style="background:#23272a" data-mau="#23272a" data-ten="Đen than" aria-label="Đen than" aria-pressed="false"></button>
+        </div>
+        <div class="hai-o">
+          <div class="o-nho"><label for="xem-lop">Tên lớp</label><input id="xem-lop" maxlength="8" value="12A1" autocomplete="off"></div>
+          <div class="o-nho"><label for="xem-ten">Tên sau lưng</label><input id="xem-ten" maxlength="12" value="Minh Anh" autocomplete="off"></div>
+        </div>
+        <p class="ghi-chu-mau">Màu vải bạn chọn cũng là màu áo của các bạn trong khung “Chụp ảnh tập thể” ở trên. Hình là bản xem trước minh hoạ, màu in thật có thể chênh nhẹ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bang-size" class="nen-bang">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="ghi-phan">Đo một lần, mặc vừa cả lớp</span>
+      <h2>Bảng size <em>S–XXL</em></h2>
+      <p>Số đo áo trải phẳng (cm). Lớp trưởng gửi bảng này cho cả lớp tự chọn trước khi chốt danh sách.</p>
+    </div>
+    <!-- SỬA: số đo thật của xưởng -->
+    <div class="size-luoi">
+      <div class="hien">
+        <table class="bang-size" id="bang-size-tb">
+          <thead><tr><th>Size</th><th>Ngang ngực</th><th>Dài áo</th><th>Chiều cao</th><th>Cân nặng</th></tr></thead>
+          <tbody>
+            <tr data-size="S"><td>S</td><td>46</td><td>66</td><td>150–158</td><td>40–48 kg</td></tr>
+            <tr data-size="M"><td>M</td><td>49</td><td>69</td><td>158–165</td><td>48–55 kg</td></tr>
+            <tr data-size="L"><td>L</td><td>52</td><td>71</td><td>165–172</td><td>55–63 kg</td></tr>
+            <tr data-size="XL"><td>XL</td><td>55</td><td>73</td><td>172–178</td><td>63–70 kg</td></tr>
+            <tr data-size="XXL"><td>XXL</td><td>58</td><td>75</td><td>178+</td><td>70–80 kg</td></tr>
+          </tbody>
+        </table>
+        <div class="cach-do">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M40 10 L22 18 L4 40 L18 52 L28 44 L28 112 L92 112 L92 44 L102 52 L116 40 L98 18 L80 10 C74 20 46 20 40 10 Z" fill="none" stroke="#f7f7f2" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 56 H90" stroke="#f4c542" stroke-width="2.5"/><path d="M30 56 l6 -4 m-6 4 l6 4 M90 56 l-6 -4 m6 4 l-6 4" stroke="#f4c542" stroke-width="2.5" fill="none"/><path d="M60 16 V110" stroke="#e63946" stroke-width="2.5" stroke-dasharray="4 3"/><text x="60" y="50" text-anchor="middle" font-family="Pangolin" font-size="10" fill="#f4c542">1</text><text x="66" y="88" font-family="Pangolin" font-size="10" fill="#ff8a8f">2</text></svg>
+          <ol><li><b>Ngang ngực:</b> trải áo phẳng, đo từ nách trái sang nách phải.</li><li><b>Dài áo:</b> đo từ chân cổ sau xuống gấu áo.</li><li>Thích mặc rộng thì lên 1 size.</li></ol>
+        </div>
+      </div>
+      <div class="goi-y-size hien">
+        <h3>GỢI Ý SIZE NHANH</h3>
+        <div class="hai-o">
+          <div class="o-nho"><label for="chieu-cao">Chiều cao (cm)</label><input id="chieu-cao" type="number" min="120" max="210" value="160" inputmode="numeric"></div>
+          <div class="o-nho"><label for="can-nang">Cân nặng (kg)</label><input id="can-nang" type="number" min="25" max="130" value="50" inputmode="numeric"></div>
+        </div>
+        <p id="ket-qua-size" aria-live="polite">Bạn mặc size <b>M</b> là vừa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bang-gia">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="ghi-phan">Lớp càng đông, giá càng mềm</span>
+      <h2>Bảng giá <em>theo sĩ số</em></h2>
+      <p>Giá mỗi áo đã gồm in tên + số từng bạn và in mẫu lớp mặt trước.</p>
+    </div>
+    <!-- SỬA: giá thật -->
+    <div class="goi-luoi">
+      <article class="goi the hien">
+        <h3>Dưới 20 áo</h3><p class="so-ao">nhóm bạn, câu lạc bộ</p>
+        <div class="gia"><strong>120.000đ</strong><small>/ áo</small></div>
+        <ul><li>In tên + số từng bạn</li><li>Chọn 1 trong 4 mẫu, 6 màu vải</li><li>Gửi bản xem trước trước khi in</li></ul>
+        <a class="nut xanh" href="#dat-hang" data-goi="duoi-20">Chọn gói này</a>
+      </article>
+      <article class="goi noi the hien">
+        <span class="ruy-bang">Lớp hay chọn</span>
+        <h3>20–40 áo</h3><p class="so-ao">trọn một lớp học</p>
+        <div class="gia"><s>120.000đ</s><strong>110.000đ</strong><small>/ áo</small><span class="tag-mau">Ưu đãi mẫu</span></div>
+        <ul><li>Tất cả quyền lợi gói dưới 20 áo</li><li>Sửa tên miễn phí trước khi in</li><li>Đóng gói riêng từng áo, ghi tên</li></ul>
+        <a class="nut" href="#dat-hang" data-goi="20-40">Chọn gói này</a>
+      </article>
+      <article class="goi the hien">
+        <h3>Trên 40 áo</h3><p class="so-ao">lớp đông, cả khối</p>
+        <div class="gia"><s>120.000đ</s><strong>99.000đ</strong><small>/ áo</small><span class="tag-mau">Ưu đãi mẫu</span></div>
+        <ul><li>Tất cả quyền lợi gói 20–40 áo</li><li><b>Tặng 1 cờ lớp</b> in tên lớp</li><li>Giao một lần tới trường</li></ul>
+        <a class="nut xanh" href="#dat-hang" data-goi="tren-40">Chọn gói này</a>
+      </article>
+    </div>
+    <p class="chu-y">Giá trên landing là giá mẫu để minh hoạ. Shop báo giá chính xác sau khi xem danh sách và mẫu in.</p>
+  </div>
+</section>
+
+<section id="danh-gia">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="nhan-mau">Nội dung mẫu</span>
+      <h2 style="margin-top:12px">Lớp mình <em>nói gì</em></h2>
+      <p>Các nhận xét dưới đây là nội dung mẫu, shop thay bằng phản hồi thật của khách.</p>
+    </div>
+    <div class="dg-luoi">
+      <article class="dg the hien"><span class="nhan-mau">Nội dung mẫu</span><div class="sao">★★★★★</div><p>“Mình gửi danh sách 38 bạn qua Zalo, shop gửi lại bản xem trước từng áo để cả lớp soát tên. Đỡ hẳn vụ in sai dấu.”</p><div class="ai"><svg viewBox="0 0 44 44" aria-hidden="true"><use href="#mat-hs-1"/></svg><span>Lớp trưởng 12A1<small>minh hoạ</small></span></div></article>
+      <article class="dg the hien"><span class="nhan-mau">Nội dung mẫu</span><div class="sao">★★★★★</div><p>“Lớp chọn mẫu Phượng Đỏ màu trắng phấn để chụp kỷ yếu. Đứng cạnh bảng đen lên ảnh rất hợp.”</p><div class="ai"><svg viewBox="0 0 44 44" aria-hidden="true"><use href="#mat-hs-2"/></svg><span>Bí thư lớp 11B3<small>minh hoạ</small></span></div></article>
+      <article class="dg the hien"><span class="nhan-mau">Nội dung mẫu</span><div class="sao">★★★★★</div><p>“Đi dã ngoại cả lớp mặc áo có tên, cô đếm người nhanh hơn, gọi tên cũng dễ.”</p><div class="ai"><svg viewBox="0 0 44 44" aria-hidden="true"><use href="#mat-gv"/></svg><span>Cô chủ nhiệm<small>minh hoạ</small></span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="hoi-dap">
+  <div class="khung">
+    <div class="tieu-de hien">
+      <span class="ghi-phan">Lớp trưởng hay hỏi</span>
+      <h2>Câu hỏi <em>thường gặp</em></h2>
+    </div>
+    <!-- SỬA: câu trả lời theo quy trình thật của shop -->
+    <div class="hoi-dap">
+      <details class="hien" open><summary>Bao lâu thì xong áo?</summary><div class="tra-loi">Sau khi lớp duyệt bản xem trước, xưởng bắt đầu in. Thời gian in và giao tuỳ số lượng và lịch xưởng — shop báo ngày dự kiến cụ thể khi nhận danh sách. Lớp có ngày chụp kỷ yếu thì ghi rõ trong form để shop sắp lịch.</div></details>
+      <details class="hien"><summary>In tên từng bạn được không?</summary><div class="tra-loi">Được. Mỗi áo in tên và số riêng theo danh sách lớp gửi. Bạn có thể dùng nút “Đặt áo cho cả lớp này” ở khung chụp ảnh để điền sẵn danh sách tên + số vào form.</div></details>
+      <details class="hien"><summary>Hai bạn trùng số áo có được không?</summary><div class="tra-loi">In được, nhưng shop sẽ hỏi lại để chắc lớp không nhầm. Khung chụp ảnh trên landing thì “khó tính” hơn: trùng số là bắt đổi số khác cho vui.</div></details>
+      <details class="hien"><summary>Có bản xem trước trước khi in không?</summary><div class="tra-loi">Có. Shop gửi hình xem trước mặt trước, mặt sau và danh sách tên để lớp kiểm tra chính tả, dấu tiếng Việt và size từng bạn.</div></details>
+      <details class="hien"><summary>Thanh toán thế nào?</summary><div class="tra-loi">Lớp đặt cọc theo thoả thuận sau khi duyệt mẫu, phần còn lại thanh toán khi nhận áo. Chi tiết shop trao đổi khi gọi xác nhận.</div></details>
+    </div>
+  </div>
+</section>
+
+<section id="dat-hang" class="nen-bang">
+  <div class="khung dh-luoi">
+    <div class="dh-chu hien">
+      <span class="ghi-phan">Chốt danh sách thôi lớp ơi</span>
+      <h2>Đặt áo cho <span style="color:var(--vang)">cả lớp</span></h2>
+      <p>Điền thông tin lớp và danh sách tên + số. Shop gửi bản xem trước để lớp duyệt rồi mới in.</p>
+      <p style="font-weight:700;margin-bottom:4px">Ưu đãi mẫu kết thúc sau:</p>
+      <div class="dong-ho" aria-label="Đếm ngược ưu đãi mẫu"><div><b id="dh-gio">--</b><small>giờ</small></div><div><b id="dh-phut">--</b><small>phút</small></div><div><b id="dh-giay">--</b><small>giây</small></div></div>
+      <p class="phan" style="font-size:1.2rem;color:var(--vang)">Mẹo: chụp ảnh lớp ở trên xong bấm “Đặt áo cho cả lớp này” là danh sách tự điền vào đây.</p>
+    </div>
+    <div class="the hien">
+      <!-- SỬA: sau này nối Google Sheet ở hàm guiDon() trong script cuối trang -->
+      <form class="don" id="form-don" novalidate>
+        <div class="o"><label for="ho_ten">Họ tên người đặt</label><input id="ho_ten" name="ho_ten" autocomplete="name" placeholder="Nguyễn Minh Anh"><span class="bao-loi">Bạn nhập họ tên giúp shop nhé.</span></div>
+        <div class="o"><label for="sdt">Số điện thoại</label><input id="sdt" name="sdt" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"><span class="bao-loi">Số điện thoại cần 10 số, bắt đầu bằng 0.</span></div>
+        <div class="o"><label for="dia_chi">Địa chỉ nhận áo</label><input id="dia_chi" name="dia_chi" autocomplete="street-address" placeholder="Số nhà, đường, phường/xã, tỉnh"><span class="bao-loi">Địa chỉ hơi ngắn, bạn ghi rõ thêm nhé.</span></div>
+        <div class="ba-o">
+          <div class="o"><label for="ten_lop">Tên lớp</label><input id="ten_lop" name="ten_lop" maxlength="12" placeholder="Ví dụ: 12A1"><span class="bao-loi">Nhập tên lớp.</span></div>
+          <div class="o"><label for="si_so">Sĩ số</label><input id="si_so" name="si_so" type="number" min="1" max="200" value="40" inputmode="numeric"><span class="bao-loi">Sĩ số từ 1 đến 200.</span></div>
+        </div>
+        <div class="o"><label for="truong">Trường</label><input id="truong" name="truong" placeholder="Ví dụ: THPT Hoa Phượng"></div>
+        <div class="ba-o">
+          <div class="o"><label for="goi">Gói</label><select id="goi" name="goi"><option value="duoi-20" data-gia="120000">Dưới 20 áo</option><option value="20-40" data-gia="110000" selected>20–40 áo</option><option value="tren-40" data-gia="99000">Trên 40 áo</option></select></div>
+          <div class="o"><label for="mau_ao">Mẫu áo</label><select id="mau_ao" name="mau_ao"><option value="Cổ điển">Cổ điển</option><option value="Phượng đỏ">Phượng đỏ</option><option value="Bảng đen">Bảng đen</option><option value="Thể thao">Thể thao</option></select></div>
+        </div>
+        <div class="o"><label for="danh_sach">Danh sách tên + số áo (mỗi dòng một bạn)</label><textarea id="danh_sach" name="danh_sach" placeholder="17 - Minh Anh - M&#10;12 - Bảo Ngọc - S"></textarea><p class="goi-y">Có thể gửi sau qua Zalo nếu lớp chưa chốt.</p></div>
+        <div class="tong"><span>Tạm tính (<span id="tt-so">40</span> áo)</span><b id="tam-tinh">0đ</b></div>
+        <button class="nut" type="submit">Gửi đơn cho shop</button>
+        <p class="nho-xiu">Thông tin chỉ dùng để shop liên hệ xác nhận mẫu và danh sách.</p>
+      </form>
+      <div class="thanh-cong" id="thanh-cong" role="status" aria-live="polite">
+        <svg viewBox="0 0 120 110" aria-hidden="true"><path d="M38 8 L18 16 L2 38 L16 50 L26 42 L26 104 L94 104 L94 42 L104 50 L118 38 L102 16 L82 8 C76 18 44 18 38 8 Z" fill="#2b6cb0" stroke="#1a1f1c" stroke-width="3" stroke-linejoin="round"/><path d="M40 62 l14 14 l28 -30" fill="none" stroke="#f4c542" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Đặt hàng thành công!</h3>
+        <p id="tom-tat">Shop sẽ liên hệ để gửi bản xem trước.</p>
+        <button type="button" class="nut vien nho" id="dat-them" style="color:var(--bang)">Đặt thêm đơn khác</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="khung">
+    <div class="chan-luoi">
+      <div>
+        <h3>LỚP MÌNH · ÁO LỚP – KỶ YẾU</h3>
+        <!-- SỬA: thông tin shop thật -->
+        <p>In áo lớp, áo nhóm, áo kỷ yếu theo yêu cầu.<br>Hotline: 0900 000 000 · 8:00–21:00 mỗi ngày</p>
+      </div>
+      <div><h3>Chính sách</h3><ul><li><a href="#hoi-dap">Duyệt mẫu trước khi in</a></li><li><a href="#hoi-dap">Thanh toán &amp; đặt cọc</a></li><li><a href="#dat-hang">Bảo mật thông tin lớp</a></li></ul></div>
+      <div><h3>Xem nhanh</h3><ul><li><a href="#mau-ao">Mẫu áo</a></li><li><a href="#bang-size">Bảng size</a></li><li><a href="#bang-gia">Bảng giá</a></li></ul></div>
+    </div>
+    <p class="ban-quyen">© LỚP MÌNH — landing mẫu. Thương hiệu, trường lớp, nhân vật và nhận xét trên trang là hư cấu để minh hoạ.</p>
+  </div>
+</footer>
+
+<aside class="thanh-dat" aria-label="Đặt hàng nhanh"><span><small>Áo in tên + số · giá mẫu</small><strong>120.000đ</strong></span><a class="nut nho nhip" href="#dat-hang">Đặt cho lớp</a></aside>
+<!-- SỬA: số Zalo thật -->
+<a class="zalo-noi" href="https://zalo.me/0900000000" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho shop">Zalo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="phan-nhoe" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="1" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.5" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+    <g id="hoa-phuong">
+      <g fill="#e63946" stroke="#9e1b26" stroke-width="1">
+        <ellipse cx="0" cy="-9" rx="5" ry="8"/><ellipse cx="0" cy="-9" rx="5" ry="8" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="8" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="8" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="8" transform="rotate(288)" fill="#f7f2e0"/>
+      </g>
+      <circle r="3" fill="#f4c542"/>
+      <path d="M0 0 l-3 -6 M0 0 l3 -6 M0 0 l6 -2" stroke="#7a1d12" stroke-width="1"/>
+    </g>
+    <g id="mat-hs-1"><circle cx="22" cy="22" r="20" fill="#f1c27d"/><path d="M4 20 C4 4 40 4 40 20 C34 12 10 12 4 20Z" fill="#1b1b1b"/><circle cx="16" cy="23" r="2" fill="#1a1f1c"/><circle cx="28" cy="23" r="2" fill="#1a1f1c"/><path d="M16 30 q6 5 12 0" fill="none" stroke="#1a1f1c" stroke-width="2"/></g>
+    <g id="mat-hs-2"><circle cx="22" cy="22" r="20" fill="#f9d7b5"/><path d="M3 26 C0 4 44 4 41 26 L41 36 C36 30 37 20 34 16 C26 12 16 12 10 16 C7 20 8 30 3 36Z" fill="#3b2417"/><circle cx="16" cy="24" r="2" fill="#1a1f1c"/><circle cx="28" cy="24" r="2" fill="#1a1f1c"/><path d="M16 31 q6 5 12 0" fill="none" stroke="#1a1f1c" stroke-width="2"/></g>
+    <g id="mat-gv"><circle cx="22" cy="22" r="20" fill="#e0ac69"/><path d="M4 22 C2 4 42 4 40 22 C36 12 8 12 4 22Z" fill="#2a1a10"/><circle cx="15" cy="24" r="4.5" fill="none" stroke="#1a1f1c" stroke-width="1.8"/><circle cx="29" cy="24" r="4.5" fill="none" stroke="#1a1f1c" stroke-width="1.8"/><path d="M19.5 24h5" stroke="#1a1f1c" stroke-width="1.8"/><path d="M16 32 q6 4 12 0" fill="none" stroke="#1a1f1c" stroke-width="2"/></g>
+  </defs>
+</svg>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const giamDong = matchMedia('(prefers-reduced-motion: reduce)');
+  const it = () => giamDong.matches;
+  const NS = 'http://www.w3.org/2000/svg';
+  const hai = n => String(n).padStart(2, '0');
+  const tien = n => n.toLocaleString('vi-VN') + 'đ';
+  const thoat = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  /* ---------- Hiện dần ---------- */
+  const ioHien = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vao'); ioHien.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('.hien').forEach(el => ioHien.observe(el));
+
+  /* ---------- Đếm ngược tới nửa đêm ---------- */
+  const demNguoc = () => {
+    const now = new Date(), het = new Date(now); het.setHours(24, 0, 0, 0);
+    const s = Math.max(0, Math.floor((het - now) / 1000)), g = Math.floor(s / 3600), p = Math.floor(s % 3600 / 60), gi = s % 60;
+    $('#km-dem').textContent = `${hai(g)}:${hai(p)}:${hai(gi)}`;
+    $('#dh-gio').textContent = hai(g); $('#dh-phut').textContent = hai(p); $('#dh-giay').textContent = hai(gi);
+  };
+  demNguoc(); setInterval(demNguoc, 1000);
+
+  /* ---------- Âm thanh WebAudio (chỉ khi khách bấm) ---------- */
+  let am = null;
+  const amThanh = () => { try { am = am || new (window.AudioContext || window.webkitAudioContext)(); if (am.state === 'suspended') am.resume(); return am; } catch (e) { return null; } };
+  const bip = (f = 880, d = .12, kieu = 'square', to = .12) => {
+    const c = amThanh(); if (!c) return; const t = c.currentTime, o = c.createOscillator(), g = c.createGain();
+    o.type = kieu; o.frequency.value = f; g.gain.setValueAtTime(to, t); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+    o.connect(g).connect(c.destination); o.start(t); o.stop(t + d + .02);
+  };
+  const tachMay = () => {
+    const c = amThanh(); if (!c) return; const t = c.currentTime;
+    [0, .07].forEach(d => {
+      const buf = c.createBuffer(1, Math.floor(c.sampleRate * .06), c.sampleRate), ch = buf.getChannelData(0);
+      for (let i = 0; i < ch.length; i++) ch[i] = (Math.random() * 2 - 1) * (1 - i / ch.length);
+      const n = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+      n.buffer = buf; f.type = 'highpass'; f.frequency.value = 1800; g.gain.value = .5;
+      n.connect(f).connect(g).connect(c.destination); n.start(t + d);
+    });
+  };
+  const huytSao = () => {
+    const c = amThanh(); if (!c) return; const t = c.currentTime, o = c.createOscillator(), g = c.createGain();
+    o.type = 'sine'; o.frequency.setValueAtTime(1500, t); o.frequency.linearRampToValueAtTime(2300, t + .12); o.frequency.linearRampToValueAtTime(1500, t + .3);
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.15, t + .03); g.gain.exponentialRampToValueAtTime(.0001, t + .35);
+    o.connect(g).connect(c.destination); o.start(t); o.stop(t + .4);
+  };
+
+  /* ================= CHỤP ẢNH TẬP THỂ ================= */
+  const anh = $('#anh-lop'), khung = $('#khung-anh'), ngoai = $('#khung-anh-ngoai');
+  const TOI_DA = 40;
+  // 3 hàng: 0 = đầu, 1 = giữa, 2 = sau
+  const HANG = [
+    { y: 254, sc: 1.14, cho: 13, x0: 26, x1: 334 },
+    { y: 222, sc: 1.06, cho: 13, x0: 26, x1: 334 },
+    { y: 190, sc: .98, cho: 14, x0: 18, x1: 342 }
+  ];
+  // thứ tự chỗ: từ giữa ra hai bên
+  HANG.forEach(h => {
+    const xs = Array.from({ length: h.cho }, (_, i) => h.x0 + i * (h.x1 - h.x0) / (h.cho - 1));
+    const giua = (h.x0 + h.x1) / 2;
+    h.thuTu = xs.map((x, i) => ({ x, i })).sort((a, b) => Math.abs(a.x - giua) - Math.abs(b.x - giua));
+    h.dung = new Array(h.cho).fill(null);
+  });
+  const DA = ['#f9d7b5', '#f1c27d', '#e0ac69', '#c68642', '#ffdbac'];
+  const TOC = ['#1b1b1b', '#2b1a10', '#3b2417', '#4a2f1c'];
+  const KIEU_TOC = [
+    'M-8 -41 C-9 -53 9 -53 8 -41 C4 -46 -4 -46 -8 -41 Z',
+    'M-9 -40 C-10 -54 10 -54 9 -40 L9 -29 C6 -31 6.5 -38 6 -42 C2 -46 -4 -46 -6 -42 C-6.5 -38 -6 -31 -9 -29 Z',
+    'M-8 -41 C-9 -53 9 -53 8 -41 C4 -46 -4 -46 -8 -41 Z M7 -49 a3.5 3.5 0 1 0 .1 0 Z',
+    'M-8 -42 l1.5 -8 l3 4.5 l3.5 -7 l3 7 l3 -4.5 l1.5 8 C4 -46 -4 -46 -8 -42 Z'
+  ];
+  let mauAo = '#2b6cb0';
+  const chuTren = (hex) => ['#f7f7f2', '#f4c542'].includes(hex) ? '#1f4e3d' : '#f7f7f2';
+  const ngauNhien = a => a[Math.floor(Math.random() * a.length)];
+  const cacBan = [];
+  let daChup = false;
+
+  const taoBan = (ten, so, tre) => {
+    const da = ngauNhien(DA), toc = ngauNhien(TOC), kieu = ngauNhien(KIEU_TOC), quan = ngauNhien(['#2d3748', '#1f2a44', '#3b3b3b']);
+    const g = document.createElementNS(NS, 'g');
+    g.setAttribute('class', 'ban' + (tre ? ' tre' : ''));
+    g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
+    g.setAttribute('aria-label', tre ? 'Bạn đến muộn' : `Số ${so}, ${ten}`);
+    const tenNgan = ten.length > 9 ? ten.slice(0, 8) + '…' : ten;
+    g.innerHTML = `<g class="nguoi">
+      <rect class="chan-t" x="-6" y="-14" width="5" height="14" rx="1.5" fill="${quan}"/>
+      <rect class="chan-p" x="1" y="-14" width="5" height="14" rx="1.5" fill="${quan}"/>
+      <path d="M-7.5 -1 h7 v2 h-8 z M0.5 -1 h7 l1 2 h-8 z" fill="#1a1f1c"/>
+      <path class="tay-xuoi-t" d="M-10 -30 L-13 -17" stroke="${da}" stroke-width="3.4" stroke-linecap="round"/>
+      <path class="tay-xuoi-p" d="M10 -30 L13 -17" stroke="${da}" stroke-width="3.4" stroke-linecap="round"/>
+      <g class="tay-v"><path d="M10 -30 L17 -45" stroke="${da}" stroke-width="3.4" stroke-linecap="round"/><path d="M17 -45 l-2.4 -5.5 M17 -45 l2.6 -5.2" stroke="${da}" stroke-width="1.8" stroke-linecap="round"/></g>
+      <path class="ao-ban" d="M-5 -33 L-11 -31 L-14 -24 L-10 -22.5 L-9 -25 L-9 -13 L9 -13 L9 -25 L10 -22.5 L14 -24 L11 -31 L5 -33 C3 -30.5 -3 -30.5 -5 -33 Z" fill="${mauAo}" stroke="#1a1f1c" stroke-width=".9" stroke-linejoin="round"/>
+      ${tre ? `<text class="chu-ao" x="0" y="-17" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="9" fill="${chuTren(mauAo)}">?</text>`
+            : `<text class="chu-ao" x="0" y="-26.2" text-anchor="middle" font-family="Be Vietnam Pro,sans-serif" font-weight="700" font-size="3.1" fill="${chuTren(mauAo)}">${thoat(tenNgan.toUpperCase())}</text>
+               <text class="chu-ao" x="0" y="-15.2" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="9.5" fill="${chuTren(mauAo)}">${so}</text>`}
+      <rect x="-2.2" y="-35.5" width="4.4" height="3.5" fill="${da}"/>
+      <circle cx="0" cy="-41" r="7.6" fill="${da}" stroke="#1a1f1c" stroke-width=".6"/>
+      <path d="${kieu}" fill="${toc}"/>
+      <circle cx="-2.8" cy="-40.5" r=".95" fill="#1a1f1c"/><circle cx="2.8" cy="-40.5" r=".95" fill="#1a1f1c"/>
+      <path d="M-2.6 -37 q2.6 2.2 5.2 0" fill="none" stroke="#1a1f1c" stroke-width=".8" stroke-linecap="round"/>
+      <ellipse cx="-4.6" cy="-38.3" rx="1.4" ry=".8" fill="#ff8fab" opacity=".6"/><ellipse cx="4.6" cy="-38.3" rx="1.4" ry=".8" fill="#ff8fab" opacity=".6"/>
+      <g class="mo-hoi"><path d="M10 -48 q1.5 2.5 0 3.5 q-1.5 -1 0 -3.5 Z M-11 -45 q1.5 2.5 0 3.5 q-1.5 -1 0 -3.5 Z" fill="#7cc6ff"/></g>
+    </g>`;
+    return g;
+  };
+
+  const loiChup = $('#loi-chup');
+  const bao = (txt, tot) => { loiChup.textContent = txt; loiChup.classList.toggle('tot', !!tot); };
+  const capNhatSiSo = () => {
+    $('#co-mat').textContent = `${cacBan.length}/${TOI_DA}`;
+    $('#thanh-si-so').style.width = (cacBan.length / TOI_DA * 100) + '%';
+    $('#danh-sach-chip').innerHTML = cacBan.map(b => b.tre ? '<li><b>?</b>Bạn đến muộn</li>' : `<li><b>${b.so}</b>${thoat(b.ten)}</li>`).join('');
+  };
+  const timCho = (muon) => {
+    const daDung = h => HANG[h].dung.filter(Boolean).length / HANG[h].cho;
+    const thu = muon === 'tu-dong' ? [0, 1, 2].sort((a, b) => daDung(a) - daDung(b) || a - b) : [+muon, 0, 1, 2];
+    for (const h of thu) { const c = HANG[h].thuTu.find(c => !HANG[h].dung[c.i]); if (c) return { h, c, dungY: muon === 'tu-dong' || h === +muon }; }
+    return null;
+  };
+  const datTransform = (g, x, y, s) => { g.style.transform = `translate(${x}px,${y}px) scale(${s})`; };
+
+  const chayVao = (ten, so, tre = false, muon = 'tu-dong') => {
+    if (cacBan.length >= TOI_DA) { bao(`Lớp đủ ${TOI_DA} bạn rồi, bấm CHỤP! thôi!`); return false; }
+    const cho = timCho(tre ? '2' : muon);
+    if (!cho) return false;
+    const h = HANG[cho.h]; h.dung[cho.c.i] = true;
+    const g = taoBan(ten, so, tre);
+    const tuPhai = tre || Math.random() < .5;
+    const xDau = tuPhai ? 390 : -30;
+    $('#hang-' + cho.h).appendChild(g);
+    const ban = { ten, so, tre, g, h: cho.h, i: cho.c.i, x: cho.c.x };
+    cacBan.push(ban);
+    // vẽ theo thứ tự x để người bên trong không đè lung tung
+    [...$('#hang-' + cho.h).children].sort((a, b) => (a._x || 0) - (b._x || 0)).forEach(n => n.parentNode.appendChild(n));
+    g._x = cho.c.x;
+    if (it()) { datTransform(g, cho.c.x, h.y, h.sc); }
+    else {
+      const quangDuong = Math.abs(cho.c.x - xDau), thoiGian = (tre ? .0028 : .0045) * quangDuong + .2;
+      g.style.transition = 'none'; datTransform(g, xDau, h.y, h.sc); g.getBoundingClientRect();
+      g.style.transition = `transform ${thoiGian}s linear`; g.classList.add('chay');
+      requestAnimationFrame(() => datTransform(g, cho.c.x, h.y, h.sc));
+      setTimeout(() => {
+        g.classList.remove('chay');
+        if (tre) { g.classList.add('vap'); setTimeout(() => g.classList.remove('vap', 'tre'), 1600); }
+      }, thoiGian * 1000 + 30);
+      if (tre) theoLoiTre(g, thoiGian * 1000 + 1200);
+    }
+    if (daChup) { daChup = false; ngoai.classList.remove('da-chup'); anh.classList.remove('v'); }
+    capNhatSiSo();
+    return true;
+  };
+
+  // bong bóng "Đợi tớ với" đi theo bạn đến muộn
+  const loiTre = $('#loi-tre');
+  const theoLoiTre = (g, ms) => {
+    const het = performance.now() + ms; loiTre.classList.add('bat');
+    const chay = (t) => {
+      const r = g.getBoundingClientRect(), k = khung.getBoundingClientRect();
+      const x = Math.max(60, Math.min(k.width - 60, r.left - k.left + r.width / 2));
+      loiTre.style.left = x + 'px'; loiTre.style.top = (r.top - k.top - 4) + 'px';
+      if (t < het) requestAnimationFrame(chay); else loiTre.classList.remove('bat');
+    };
+    requestAnimationFrame(chay);
+  };
+
+  const oTen = $('#ten-ban'), oSo = $('#so-ao'), oHang = $('#chon-hang');
+  const soHopLe = () => Math.max(0, Math.min(99, parseInt(oSo.value, 10) || 0));
+  $('#so-tru').addEventListener('click', () => { oSo.value = (soHopLe() + 99) % 100; });
+  $('#so-cong').addEventListener('click', () => { oSo.value = (soHopLe() + 1) % 100; });
+  const rung = el => { el.classList.remove('rung'); void el.offsetWidth; el.classList.add('rung'); };
+
+  const vaoHang = () => {
+    const ten = oTen.value.trim().replace(/\s+/g, ' '), so = soHopLe();
+    if (!ten) { bao('Gõ tên bạn ấy trước đã nhé!'); rung(oTen); oTen.focus(); return; }
+    const trung = cacBan.find(b => !b.tre && b.so === so);
+    if (trung) { bao(`Số ${so} là của bạn ${trung.ten} rồi, chọn số khác nhé!`); rung(oSo); return; }
+    const h = oHang.value;
+    if (chayVao(ten, so, false, h)) {
+      bao(`${ten} (số ${so}) đang chạy vào hàng…`, true);
+      oTen.value = ''; oSo.value = (so + 1) % 100; oTen.focus();
+    }
+  };
+  $('#vao-hang').addEventListener('click', vaoHang);
+  oTen.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); vaoHang(); } });
+
+  $('#nhac-vang').addEventListener('click', () => {
+    huytSao();
+    if (chayVao('Bạn đến muộn', '?', true)) bao('“Ê, sắp chụp rồi!” — có bạn vừa chạy hộc tốc vào…', true);
+  });
+
+  const TEN_MAU = ['Minh Anh', 'Bảo Ngọc', 'Gia Huy', 'Thu Trang', 'Quốc Bảo', 'Khánh Linh', 'Đức Nam', 'Phương Vy', 'Hoàng Long', 'Mai Chi', 'Tuấn Kiệt', 'Ngọc Hân', 'Thành Đạt', 'Hà My', 'Nhật Minh', 'Diệu Linh', 'Văn Khoa', 'Thảo Nhi', 'Trọng Nhân', 'Yến Nhi'];
+  $('#goi-nhanh').addEventListener('click', () => {
+    let them = 0;
+    const lan = () => {
+      if (them >= 10 || cacBan.length >= TOI_DA) { bao(`Đã gọi thêm ${them} bạn. Có mặt ${cacBan.length}/${TOI_DA}.`, true); return; }
+      const ten = TEN_MAU.find(t => !cacBan.some(b => b.ten === t)) || ('Bạn ' + (cacBan.length + 1));
+      let so = 1 + Math.floor(Math.random() * 99); while (cacBan.some(b => b.so === so)) so = (so % 99) + 1;
+      chayVao(ten, so); them++;
+      setTimeout(lan, it() ? 0 : 160);
+    };
+    lan();
+  });
+
+  // chạm vào một bạn để xem tên (chuột + cảm ứng)
+  const theTen = $('#the-ten');
+  let hetThe = 0;
+  anh.addEventListener('pointerdown', e => {
+    const g = e.target.closest && e.target.closest('.ban'); if (!g) return;
+    const b = cacBan.find(x => x.g === g); if (!b) return;
+    const r = g.getBoundingClientRect(), k = khung.getBoundingClientRect();
+    theTen.innerHTML = b.tre ? '<b>?</b>Bạn đến muộn' : `<b>${b.so}</b>${thoat(b.ten)}`;
+    theTen.style.left = Math.max(60, Math.min(k.width - 60, r.left - k.left + r.width / 2)) + 'px';
+    theTen.style.top = Math.max(26, r.top - k.top - 2) + 'px';
+    theTen.classList.add('bat'); hetThe = Date.now() + 1800;
+    setTimeout(() => { if (Date.now() >= hetThe) theTen.classList.remove('bat'); }, 1850);
+  });
+
+  // CHỤP!
+  const demChup = $('#dem-chup'), flash = $('#flash'), nutChup = $('#nut-chup');
+  let dangChup = false;
+  nutChup.addEventListener('click', () => {
+    if (dangChup) return;
+    if (!cacBan.length) { bao('Chưa có ai trong ảnh mà chụp gì nè!'); rung(nutChup); return; }
+    dangChup = true; nutChup.disabled = true;
+    anh.classList.remove('v'); ngoai.classList.remove('da-chup');
+    khung.scrollIntoView({ behavior: it() ? 'auto' : 'smooth', block: 'center' });
+    let n = 3;
+    const dem = () => {
+      if (n > 0) {
+        demChup.textContent = n; demChup.classList.remove('bat'); void demChup.offsetWidth; demChup.classList.add('bat');
+        bip(n === 1 ? 990 : 660); n--; setTimeout(dem, 800); return;
+      }
+      demChup.classList.remove('bat'); demChup.textContent = '';
+      tachMay();
+      anh.classList.add('v');
+      flash.classList.remove('bat'); void flash.offsetWidth; flash.classList.add('bat');
+      const d = new Date();
+      $('#dau-ngay').textContent = `${hai(d.getDate())}/${hai(d.getMonth() + 1)}/${d.getFullYear()} ${hai(d.getHours())}:${hai(d.getMinutes())}`;
+      ngoai.classList.add('da-chup'); $('.bang-dieu-khien').classList.add('da-chup-xong');
+      daChup = true; dangChup = false; nutChup.disabled = false;
+      bao(`Tách! Ảnh lớp ${cacBan.length} bạn đã xong. Giờ đặt áo thật thôi!`, true);
+    };
+    dem();
+  });
+
+  // Đặt áo cho cả lớp này → điền form
+  $('#dat-ca-lop').addEventListener('click', () => {
+    const dong = cacBan.slice().sort((a, b) => (a.tre ? 999 : a.so) - (b.tre ? 999 : b.so))
+      .map(b => b.tre ? '(chưa có số) - Bạn đến muộn - điền tên sau' : `${b.so} - ${b.ten}`);
+    const ds = $('#danh_sach'); ds.value = dong.join('\n');
+    $('#si_so').value = cacBan.length;
+    $('#goi').value = cacBan.length < 20 ? 'duoi-20' : cacBan.length <= 40 ? '20-40' : 'tren-40';
+    $('#ten_lop').value = $('#xem-lop').value.trim();
+    const mauDangChon = $('#chon-mau [aria-pressed="true"] b').textContent.trim().toLowerCase();
+    $$('#mau_ao option').forEach(o => { if (o.value.toLowerCase() === mauDangChon) o.selected = true; });
+    tinhTien();
+    $('#dat-hang').scrollIntoView({ behavior: it() ? 'auto' : 'smooth' });
+    ds.classList.remove('vua-dien'); void ds.offsetWidth; ds.classList.add('vua-dien');
+  });
+
+  /* ================= MẪU ÁO ================= */
+  const aoXem = $('#ao-xem'), aoThan = $('#ao-than');
+  let matSau = false, mauDangChon = 'co-dien';
+  const veAo = () => {
+    aoThan.setAttribute('fill', mauAo);
+    const chu = chuTren(mauAo);
+    $$('.chu-in', aoXem).forEach(t => t.setAttribute('fill', chu));
+    $$('.net-in', aoXem).forEach(t => t.setAttribute('stroke', chu));
+    $$('#mat-truoc > g').forEach(g => { g.style.display = g.dataset.mau === mauDangChon ? '' : 'none'; });
+    $('#mat-truoc').style.display = matSau ? 'none' : ''; $('#mat-sau').style.display = matSau ? '' : 'none';
+    $('#co-ao').setAttribute('d', matSau ? 'M98 34 C120 46 180 46 202 34' : 'M98 34 C112 66 188 66 202 34');
+    $('#nhan-mat').textContent = matSau ? 'MẶT SAU' : 'MẶT TRƯỚC';
+    $('#lat-mat').textContent = matSau ? 'Xem mặt trước ↻' : 'Xem mặt sau ↻';
+    const lop = $('#xem-lop').value.trim().toUpperCase() || '12A1';
+    $$('.ten-lop-in', aoXem).forEach(t => t.textContent = lop);
+    $('#ten-lop-anh').textContent = lop; $('#chu-bang').textContent = 'Kỷ yếu lớp ' + lop;
+    $('#ten-sau').textContent = ($('#xem-ten').value.trim() || 'Tên bạn').toUpperCase();
+    // áo của các bạn trong ảnh cùng màu
+    $$('#anh-lop .ao-ban').forEach(p => p.setAttribute('fill', mauAo));
+    $$('#anh-lop .chu-ao').forEach(t => t.setAttribute('fill', chu));
+  };
+  $$('#chon-mau button').forEach(b => b.addEventListener('click', () => {
+    $$('#chon-mau button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    mauDangChon = b.dataset.mau; matSau = false; veAo();
+  }));
+  $$('#mau-vai button').forEach(b => b.addEventListener('click', () => {
+    $$('#mau-vai button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    mauAo = b.dataset.mau; $('#ten-mau-vai').textContent = b.dataset.ten; veAo();
+  }));
+  $('#lat-mat').addEventListener('click', () => { matSau = !matSau; veAo(); });
+  $('#xem-lop').addEventListener('input', veAo); $('#xem-ten').addEventListener('input', () => { matSau = true; veAo(); });
+  veAo();
+
+  /* ================= GỢI Ý SIZE ================= */
+  const goiYSize = () => {
+    const c = +$('#chieu-cao').value || 0, n = +$('#can-nang').value || 0;
+    const theoCao = c < 158 ? 0 : c < 165 ? 1 : c < 172 ? 2 : c < 178 ? 3 : 4;
+    const theoNang = n < 48 ? 0 : n < 55 ? 1 : n < 63 ? 2 : n < 70 ? 3 : 4;
+    const ten = ['S', 'M', 'L', 'XL', 'XXL'][Math.max(theoCao, theoNang)];
+    $('#ket-qua-size').innerHTML = `Bạn mặc size <b>${ten}</b> là vừa.`;
+    $$('#bang-size-tb tbody tr').forEach(tr => tr.classList.toggle('goi-y', tr.dataset.size === ten));
+  };
+  $('#chieu-cao').addEventListener('input', goiYSize); $('#can-nang').addEventListener('input', goiYSize); goiYSize();
+
+  /* ================= FORM ================= */
+  const form = $('#form-don'), oGoi = $('#goi'), oSiSo = $('#si_so');
+  const tinhTien = () => {
+    const so = Math.max(1, Math.min(200, parseInt(oSiSo.value, 10) || 1));
+    const gia = +oGoi.selectedOptions[0].dataset.gia;
+    $('#tt-so').textContent = so; $('#tam-tinh').textContent = tien(so * gia);
+  };
+  oGoi.addEventListener('change', tinhTien); oSiSo.addEventListener('input', tinhTien); tinhTien();
+  $$('[data-goi]').forEach(a => a.addEventListener('click', () => { oGoi.value = a.dataset.goi; tinhTien(); }));
+  const loi = (id, sai) => { $('#' + id).closest('.o').classList.toggle('loi', sai); return !sai; };
+  $$('input, select, textarea', form).forEach(el => el.addEventListener('input', () => el.closest('.o') && el.closest('.o').classList.remove('loi')));
+
+  // SỬA: sau này gửi dữ liệu lên Google Sheet tại đây (fetch tới Apps Script Web App URL)
+  const guiDon = du => Promise.resolve(du);
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const ten = $('#ho_ten').value.trim(), sdt = $('#sdt').value.replace(/[\s.\-]/g, ''), dc = $('#dia_chi').value.trim(), lop = $('#ten_lop').value.trim(), siSo = parseInt(oSiSo.value, 10);
+    const ok = [
+      loi('ho_ten', ten.length < 2 || !/\p{L}/u.test(ten)),
+      loi('sdt', !/^0\d{9}$/.test(sdt)),
+      loi('dia_chi', dc.length < 8),
+      loi('ten_lop', !lop),
+      loi('si_so', !(siSo >= 1 && siSo <= 200))
+    ].every(Boolean);
+    if (!ok) { const dau = $('.o.loi input', form); dau && dau.focus(); return; }
+    const du = { ten, sdt, dc, lop, truong: $('#truong').value.trim(), siSo, goi: oGoi.selectedOptions[0].textContent, mau: $('#mau_ao').value, mauVai: $('#ten-mau-vai').textContent, danhSach: $('#danh_sach').value.trim() };
+    guiDon(du).then(() => {
+      form.style.display = 'none';
+      const soDong = du.danhSach ? du.danhSach.split('\n').filter(Boolean).length : 0;
+      $('#tom-tat').textContent = `Đã nhận đơn áo lớp ${du.lop}${du.truong ? ' – ' + du.truong : ''}: ${du.siSo} áo mẫu ${du.mau}, màu ${du.mauVai}${soDong ? `, danh sách ${soDong} bạn` : ''}. Shop sẽ gọi ${du.sdt} để gửi bản xem trước.`;
+      $('#thanh-cong').classList.add('hien-ra');
+    });
+  });
+  $('#dat-them').addEventListener('click', () => { form.reset(); tinhTien(); form.style.display = ''; $('#thanh-cong').classList.remove('hien-ra'); $('#ho_ten').focus(); });
+})();
+</script>
+</body>
+</html>
