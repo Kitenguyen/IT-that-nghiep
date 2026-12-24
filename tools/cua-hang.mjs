@@ -57,7 +57,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 const nganh = [...new Set(mau.map(m => m.nganh || 'Khác'))];
 const DATA = {
   goi, suaFree, giaoTrong,
-  tt: { nh: tt.ngan_hang, bin: tt.ma_bin, stk: tt.so_tai_khoan, ten: tt.chu_tai_khoan, zalo: tt.zalo, mess: tt.messenger, fp: tt.fanpage },
+  tt: { nh: tt.ngan_hang, bin: tt.ma_bin, stk: tt.so_tai_khoan, ten: tt.chu_tai_khoan, zalo: tt.zalo, mess: tt.messenger, fp: tt.fanpage, sheet: tt.sheet_web_app || '' },
   mau: mau.map(m => ({ slug: m.slug, ten: m.ten || m.slug, nganh: m.nganh || 'Khác', mo_ta: m.mo_ta || '', mau: m.mau_chu_dao || '#e11d2e' })),
 };
 
@@ -195,12 +195,35 @@ function mo(slug) {
     const g = D.goi.find(x => x.id === box.querySelector('input[name=goi]:checked').value);
     const don = { ma: maDon(), slug, mau: m.ten, goi: g.ten, gia: g.gia, ten, sdt, shop: $('#shop').value.trim(), ghi: $('#ghi').value.trim(), luc: new Date().toLocaleString('vi-VN') };
     localStorage.setItem('don200ca', JSON.stringify(don));
+    guiSheet(don);
     traTien(don);
   };
 }
 
+function ndCk(d) { return d.ma + ' ' + d.sdt.replace(/\\D/g, '').slice(-4); }
+// gửi đơn về Google Sheet của chủ (Apps Script)
+function guiSheet(d) {
+  if (!D.tt.sheet) return;
+  fetch(D.tt.sheet, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(Object.assign({ loai: 'don', nd: ndCk(d) }, d)) }).catch(() => {});
+}
+// hỏi sheet xem tiền đã về chưa (SePay báo về sheet)
+let hoi = null;
+function choTien(d) {
+  clearInterval(hoi); if (!D.tt.sheet) return;
+  const bd = Date.now();
+  hoi = setInterval(() => {
+    if (!dlg.classList.contains('on') || Date.now() - bd > 20 * 60e3) return clearInterval(hoi);
+    fetch(D.tt.sheet + '?ma=' + d.ma).then(r => r.json()).then(r => { if (r.da_tra) { clearInterval(hoi); daNhan(d); } }).catch(() => {});
+  }, 6000);
+}
+function daNhan(d) {
+  box.innerHTML = '<button class="x" onclick="dong()">×</button><div class="done"><div class="ic">✅</div><h3>Đã nhận ' + vnd(d.gia) + '!</h3>' +
+    '<p class="sub">Đơn <b>' + esc(d.ma) + '</b> · ' + esc(d.mau) + ' · Gói ' + esc(d.goi) + '.<br>Ông IT sẽ nhắn Zalo <b>' + esc(d.sdt) + '</b> để lấy chữ, ảnh, giá của shop bạn. Muốn gửi luôn thì bấm dưới.</p></div>' +
+    '<a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://zalo.me/' + esc(D.tt.zalo) + '" target="_blank" rel="noopener">Gửi tư liệu qua Zalo ' + esc(D.tt.zalo) + '</a>';
+}
 function traTien(d) {
-  const nd = d.ma + ' ' + d.sdt.replace(/\\D/g, '').slice(-4);
+  const nd = ndCk(d);
+  choTien(d);
   const qr = 'https://img.vietqr.io/image/' + D.tt.bin + '-' + D.tt.stk + '-qr_only.png?amount=' + d.gia + '&addInfo=' + encodeURIComponent(nd) + '&accountName=' + encodeURIComponent(D.tt.ten);
   box.innerHTML = '<button class="x" onclick="dong()">×</button><h3>Chuyển khoản ' + vnd(d.gia) + '</h3><p class="sub">Bước 2/2 · Mở app ngân hàng, quét mã — số tiền và nội dung đã điền sẵn</p>' +
     '<img class="qr" src="' + qr + '" alt="Mã QR chuyển khoản" onerror="this.onerror=null;this.src=\\'qr.png\\';document.getElementById(\\'qrw\\').style.display=\\'block\\'">' +
@@ -214,7 +237,8 @@ function traTien(d) {
     '<button class="btn" id="xong">Mình đã chuyển khoản</button><button class="btn ghost" id="lai">← Đổi gói / thông tin</button>';
   box.querySelectorAll('.cp').forEach(b => b.onclick = () => { navigator.clipboard?.writeText(b.dataset.c); b.textContent = 'Đã chép'; setTimeout(() => b.textContent = 'Chép', 1500); });
   $('#lai').onclick = () => mo(d.slug);
-  $('#xong').onclick = () => xong(d, nd);
+  $('#xong').onclick = () => { clearInterval(hoi); xong(d, nd); };
+  if (D.tt.sheet) box.querySelector('.warn:last-of-type').insertAdjacentHTML('afterend', '<p class="sub" style="text-align:center;margin-top:10px">⏳ Đang chờ tiền về… chuyển xong trang sẽ tự báo.</p>');
 }
 
 function xong(d, nd) {

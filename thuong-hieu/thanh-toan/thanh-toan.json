@@ -7,5 +7,7 @@
   "anh_qr": "qr-goc.png",
   "zalo": "0969217114",
   "messenger": "https://m.me/it.that.nghiep.2026",
-  "fanpage": "https://www.facebook.com/it.that.nghiep.2026"
+  "fanpage": "https://www.facebook.com/it.that.nghiep.2026",
+  "sheet_web_app": "",
+  "_ghi_chu_sheet": "Link Web app của Apps Script (…/exec). Để trống = không gửi đơn về Google Sheet."
 }
