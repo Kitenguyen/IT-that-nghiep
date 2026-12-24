@@ -57,7 +57,7 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 2027-01-29 goi-tu-dinh-may — 6-cho-dang/2027-01-29-tiktok-goi-tu-dinh-may/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-01-31 bo-nhan-mot-chu — 6-cho-dang/2027-01-31-tiktok-bo-nhan-mot-chu/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-02-02 ai-de-flan-o-bot — 6-cho-dang/2027-02-02-tiktok-ai-de-flan-o-bot/ (giao bởi @video, 2026-12-23)
-- [x] @web Làm 6 mẫu học sinh: sticker-tu-ve, moc-khoa-len, do-dung-hoc-tap, ao-lop-ky-yeu, thu-phap-ten, sen-da-mini (giao bởi @content, 2026-12-24) → 3-web/mau/, cua-hang/ (28 mẫu; hình minh hoạ SVG, chưa có ảnh chụp)
+- [x] @web Làm 6 mẫu học sinh: sticker-tu-ve, moc-khoa-len, do-dung-hoc-tap, ao-lop-ky-yeu, thu-phap-ten, sen-da-mini (giao bởi @content, 2026-12-24) → 3-web/mau/, cua-hang/ (28 mẫu; đã thay ảnh thật do Codex tạo)
 - [x] @video Dựng 6 TikTok 2027-W04 (22–27, series học sinh, xưng chú) — 2-content/tiktok/2027-W04/ (giao bởi @chu, 2026-12-24) → 6-cho-dang/*-tiktok-*
 - [ ] @chu Duyệt & đăng TikTok 2027-02-04 tra-cong-bang-chu — 6-cho-dang/2027-02-04-tiktok-tra-cong-bang-chu/ (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng TikTok 2027-02-06 chu-bi-kiem-tra-mieng — 6-cho-dang/2027-02-06-tiktok-chu-bi-kiem-tra-mieng/ (giao bởi @video, 2026-12-24)
@@ -68,6 +68,15 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @web Sửa lỗi mã hoá "N?i dung m?u" (dòng 297) và lệch icon nút gọi trên 3-web/mau/my-pham-glow/index.html (kèm chỉnh lệch icon nút gọi ở 3-web/mau/thoi-trang-linen/index.html) — 3-web/mau/my-pham-glow/index.html (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng 2026-12-30-reels-thoi-trang-linen — 6-cho-dang/2026-12-30-reels-thoi-trang-linen/ (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng 2027-01-01-reels-nuoc-hoa-noir — 6-cho-dang/2027-01-01-reels-nuoc-hoa-noir/ (giao bởi @video, 2026-12-24)
+- [x] @content Kịch bản 2027-W05 (28–33, series "em ghẹ rủ đi ăn") + 6 brief quán ăn (giao bởi @chu, 2026-12-24)
+- [x] @web Làm 6 mẫu quán ăn: bun-cha-quat-than, oc-dem-khe, lau-nam-soi, che-tang-tu-chon, pho-ganh-gio-mo, nuong-ngoi-chia-bill — ảnh món ăn thật (giao bởi @content, 2026-12-24) → 3-web/mau/, cua-hang/ (34 mẫu)
+- [x] @video Dựng 6 TikTok 2027-W05 — 2-content/tiktok/2027-W05/ (giao bởi @chu, 2026-12-24) → 6-cho-dang/*-tiktok-*
+- [ ] @chu Duyệt & đăng TikTok 2027-02-16 bun-cha-quat-than — 6-cho-dang/2027-02-16-tiktok-bun-cha-quat-than/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-02-18 oc-dem-khe — 6-cho-dang/2027-02-18-tiktok-oc-dem-khe/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-02-20 lau-nam-soi — 6-cho-dang/2027-02-20-tiktok-lau-nam-soi/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-02-22 che-tang-tu-chon — 6-cho-dang/2027-02-22-tiktok-che-tang-tu-chon/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-02-24 pho-ganh-gio-mo — 6-cho-dang/2027-02-24-tiktok-pho-ganh-gio-mo/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-02-26 nuong-ngoi-chia-bill — 6-cho-dang/2027-02-26-tiktok-nuong-ngoi-chia-bill/ (giao bởi @video, 2026-12-24)
 
 ## Lưu trữ
 
