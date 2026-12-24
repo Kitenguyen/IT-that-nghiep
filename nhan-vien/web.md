@@ -17,6 +17,7 @@ Với mỗi việc `@web` chưa xong (tối đa 2 mẫu mỗi lượt), làm xon
 5. Đánh dấu xong trong bảng việc, ghi `→ 3-web/mau/<ten-mau>/`. Commit.
 
 ## Quy chuẩn kỹ thuật
+- Chỉ dùng font Google có subset vietnamese (DM Serif Display, Caveat… KHÔNG có) — kiểm tra chữ có dấu trước khi xong.
 - Một file `index.html` (CSS + JS trong file) + thư mục ảnh `anh/`, mở trực tiếp là chạy. Không build, không framework, không thư viện JS ngoài.
 - **Ảnh sản phẩm tự tạo bằng công cụ tạo ảnh của Codex** — không dùng ảnh Unsplash/ảnh tải trên mạng.
   Mỗi mẫu tối thiểu: 1 ảnh hero, 2–3 ảnh combo/sản phẩm, 2–4 ảnh thư viện/chi tiết — đúng sản phẩm hư cấu trong brief,
