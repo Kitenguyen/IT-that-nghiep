@@ -1,0 +1,41 @@
+{
+  "id": "tt-2027-W04-24-ban-ve-but-sap",
+  "mau": "do-dung-hoc-tap",
+  "kieu": "bang-trang",
+  "khach": { "ten": "Tũn · lớp 2" },
+  "canh": [
+    { "loai": "hook", "chu": "Bản thiết kế|khó nhất đời chú",
+      "loi": "Đây là bản thiết kế khó nhất đời chú. Vẽ bằng bút sáp." },
+    { "loai": "ke", "chu": "Khách hàng: Tũn, 7 tuổi", "ten": "Mẹ Tũn",
+      "mo_ta": "Mẹ Tũn bán hộp bút khủng long. Tũn đòi tự thiết kế landing. Gửi kèm một tờ giấy A4 vẽ bút sáp.",
+      "loi": "Mẹ Tũn bán hộp bút khủng long. Tũn bảy tuổi, đòi tự thiết kế landing. Và gửi cho chú một tờ giấy, vẽ bằng bút sáp." },
+    { "loai": "tin-nhan", "khach": { "ten": "Mẹ Tũn" }, "tin": [
+        { "ai": "khach", "chu": "Tũn dặn: con khủng long phải đi theo người ta" },
+        { "ai": "khach", "chu": "Tới chỗ giá tiền thì nó cắn" },
+        { "ai": "khach", "chu": "Cắn xong giá rẻ hơn" },
+        { "ai": "khach", "chu": "Bấm vào nó thì nó kêu RẦM RẦM" },
+        { "ai": "minh", "chu": "Dạ… chú xin bản vẽ rõ hơn được không?" } ],
+      "loi": "Mẹ Tũn phiên âm giùm. Con khủng long phải đi theo người ta. Tới chỗ giá tiền thì nó cắn. Cắn xong giá rẻ hơn. Bấm vào nó thì nó kêu rầm rầm. Chú xin bản vẽ rõ hơn. Tũn vẽ thêm một con khủng long nữa." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Khủng long|cắn giá tiền?", "y": [
+        { "chu": "Dán tranh của Tũn lên là xong", "bo": true },
+        { "chu": "Khủng long đứng yên một chỗ", "bo": true },
+        { "chu": "Thuê người mặc đồ khủng long", "bo": true },
+        { "chu": "Khủng long đi theo khi cuộn, tới giá thì nhai", "chon": true } ],
+      "loi": "Dán tranh của Tũn lên là xong? Tũn bảo nó không đi. Khủng long đứng yên? Tũn bảo nó buồn. Thuê người mặc đồ khủng long? Chú không vừa. Vậy thì khủng long đi theo khi cuộn trang, tới chỗ giá thì nhai một miếng." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 4, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Hộp bút khủng long trên bàn học" },
+        { "khoi": 2, "chu": "Bản vẽ gốc của Tũn — treo trang trọng" },
+        { "khoi": 4, "chu": "Khủng long đi bộ, bấm là RẦM RẦM" },
+        { "khoi": 5, "chu": "Tới đây: nó cắn giá!" },
+        { "khoi": 8, "chu": "Đơn hàng cho bố mẹ điền" } ],
+      "loi": "Phác ra giấy. Hộp bút khủng long trên bàn học. Bản vẽ gốc của Tũn, treo trang trọng như tranh triển lãm. Khủng long đi bộ, bấm vào là gầm. Tới bảng giá, nó cắn. Đơn hàng thì để bố mẹ điền." },
+    { "loai": "dung", "chu": "Ráp landing, nuôi khủng long", "loi": "Ráp landing. Nuôi một con khủng long." },
+    { "loai": "goi-dien", "ten": "Tũn · lớp 2", "tin": [
+        { "chu": "RẦM RẦM!!!" },
+        { "chu": "Chú ơi nó cắn được rồi!" },
+        { "chu": "Con cho chú mười điểm" },
+        { "chu": "Mai con vẽ cho chú con khủng long khác" } ],
+      "loi": "Tối đó Tũn gọi, mở đầu bằng một tiếng rầm rầm. Nó cắn được rồi. Con cho chú mười điểm. Mai con vẽ cho chú con khác. Chú nghe xong, hơi sợ." }
+  ]
+}

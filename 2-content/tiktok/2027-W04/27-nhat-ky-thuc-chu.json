@@ -1,0 +1,41 @@
+{
+  "id": "tt-2027-W04-27-nhat-ky-thuc-chu",
+  "mau": "sen-da-mini",
+  "kieu": "so-tay",
+  "khach": { "ten": "Đậu · lớp 9C" },
+  "canh": [
+    { "loai": "hook", "chu": "Chú bị chăm sóc|như một cái cây",
+      "loi": "Tuần đó, chú bị một đứa lớp chín chăm sóc, như một cái cây." },
+    { "loai": "ke", "chu": "Nhật ký trồng cây — ngày 1", "ten": "Đậu · lớp 9C",
+      "mo_ta": "Ngày 1: Đậu trồng sen đá bán cho bạn. Sợ người ta mua về bỏ khô. Muốn landing bắt khách tưới rồi mới được mua.",
+      "loi": "Nhật ký ngày một. Đậu trồng sen đá trong chậu gốm, bán cho bạn cùng trường. Đậu sợ người ta mua về rồi bỏ khô. Nên đặt chú làm landing: khách phải tưới cây trên đó, cây lớn rồi mới được mua." },
+    { "loai": "tin-nhan", "trang_thai": "nhắn mỗi sáng 6 giờ", "tin": [
+        { "ai": "khach", "chu": "Ngày 2: chú ơi chú uống nước chưa ạ" },
+        { "ai": "khach", "chu": "Ngày 3: landing được mấy lá rồi chú" },
+        { "ai": "khach", "chu": "Ngày 4: chú đừng thức khuya, cây ghét thức khuya" },
+        { "ai": "khach", "chu": "Ngày 5: chú phơi nắng chút đi chú" },
+        { "ai": "minh", "chu": "Chú là cây hả cháu?" } ],
+      "loi": "Rồi sáng nào đúng sáu giờ, Đậu cũng nhắn. Chú uống nước chưa. Landing được mấy lá rồi. Đừng thức khuya, cây ghét thức khuya. Phơi nắng chút đi chú. Chú bắt đầu nghi, mình là cây." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Tưới cây|rồi mới được mua?", "y": [
+        { "chu": "Bắt khách làm bài kiểm tra chăm cây", "bo": true },
+        { "chu": "Cho xem video hướng dẫn 10 phút", "bo": true },
+        { "chu": "Khoá nút mua vĩnh viễn", "bo": true },
+        { "chu": "Bấm tưới, cây lớn dần, nở hoa thì mở khoá", "chon": true } ],
+      "loi": "Bắt khách làm bài kiểm tra chăm cây? Ai mua nổi. Video hướng dẫn mười phút? Ai coi. Khoá nút mua luôn? Đậu nhịn ăn. Vậy thì bấm tưới, cây lớn dần, nở hoa thì mở khoá. Tưới nhiều quá thì cây sặc." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Chậu sen đá trên bậu cửa lớp" },
+        { "khoi": 2, "chu": "Bình tưới → cây lớn 5 nấc → mở khoá" },
+        { "khoi": 3, "chu": "Nhật ký: ngày 1, 3, 7, 30" },
+        { "khoi": 5, "chu": "1 chậu, bộ 3, góc bàn học 6 chậu" },
+        { "khoi": 8, "chu": "Rước bé về" } ],
+      "loi": "Phác ra giấy. Chậu sen đá trên bậu cửa lớp. Bình tưới, cây lớn năm nấc, nở hoa thì nút mua mở khoá. Nhật ký trồng cây của Đậu. Ba gói. Cuối cùng là nút: rước bé về." },
+    { "loai": "dung", "chu": "Ráp landing, tưới cho nó lớn", "loi": "Ráp landing. Tưới cho nó lớn." },
+    { "loai": "ket", "nhan": "Nhật ký — ngày 7", "tin": [
+        { "ai": "khach", "chu": "Ngày 7: landing nở hoa rồi!!" },
+        { "ai": "khach", "chu": "Con tưới thử mười lần, nó sặc thật 😂" },
+        { "ai": "khach", "chu": "Con để dành cho chú một chậu nha" },
+        { "ai": "khach", "chu": "Nhớ tưới, đừng tưới nhiều, như chú á" } ],
+      "loi": "Ngày bảy. Landing nở hoa. Đậu tưới thử mười lần, nó sặc thật. Cháu để dành cho chú một chậu, dặn kỹ: nhớ tưới, đừng tưới nhiều. Như chú á." }
+  ]
+}

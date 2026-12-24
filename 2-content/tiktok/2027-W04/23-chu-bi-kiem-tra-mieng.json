@@ -1,0 +1,40 @@
+{
+  "id": "tt-2027-W04-23-chu-bi-kiem-tra-mieng",
+  "mau": "moc-khoa-len",
+  "kieu": "so-tay",
+  "khach": { "ten": "Na · lớp 8B" },
+  "canh": [
+    { "loai": "hook", "chu": "Bốn mươi tuổi|chú bị kiểm tra miệng",
+      "loi": "Bốn mươi tuổi đầu, chú bị kiểm tra miệng." },
+    { "loai": "goi-dien", "ten": "Na · lớp 8B", "nhan": "Gọi video", "tin": [
+        { "chu": "Con chào chú, con hỏi chú ba câu" },
+        { "chu": "Câu một: chú biết móc len không?" },
+        { "chu": "Câu hai: chú có học bạ không?" },
+        { "chu": "Câu ba: chú lên lớp được không?" } ],
+      "loi": "Cháu Na lớp tám gọi video, cầm cây thước như cô giáo. Con hỏi chú ba câu. Chú biết móc len không. Chú có học bạ không. Chú có lên lớp được không." },
+    { "loai": "ke", "chu": "Chú trả lời: không, mất rồi, hồi đó suýt", "ten": "Na · lớp 8B",
+      "mo_ta": "Na móc thú len bán cho bạn. Muốn giỏ hàng là học bạ: mua càng nhiều con, điểm càng cao, đủ 10 thì lên lớp.",
+      "loi": "Chú trả lời: không biết. Học bạ mất rồi. Còn lên lớp, hồi đó suýt. Na thở dài, rồi giao bài: con móc thú len bán cho bạn. Chú làm landing, giỏ hàng phải là học bạ. Mua càng nhiều con thì điểm càng cao. Đủ mười điểm thì lên lớp." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Giỏ hàng|chấm điểm?", "y": [
+        { "chu": "Giỏ hàng bình thường cho lành", "bo": true },
+        { "chu": "Cho khách tự chấm điểm", "bo": true },
+        { "chu": "Mua ít bị ghi tên vào sổ đầu bài", "bo": true },
+        { "chu": "Học bạ tự chấm, có lời phê, đủ 10 đóng dấu LÊN LỚP", "chon": true } ],
+      "loi": "Giỏ hàng bình thường? Na cho chú hai điểm. Cho khách tự chấm? Ai cũng tự cho mười. Mua ít ghi tên vào sổ đầu bài? Ác quá. Vậy thì học bạ tự chấm, có lời phê viết tay, đủ mười thì đóng dấu: lên lớp." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Thú len treo trên cặp" },
+        { "khoi": 2, "chu": "Lớp học thú len: 6 bạn, 6 thẻ học sinh" },
+        { "khoi": 3, "chu": "Học bạ: điểm, hạnh kiểm, lời phê, dấu đỏ" },
+        { "khoi": 5, "chu": "1 con, bộ 3, cả nhóm 10" },
+        { "khoi": 8, "chu": "Nộp học bạ = đặt hàng" } ],
+      "loi": "Chú phác ra giấy, như làm bài thi. Thú len treo trên cặp. Lớp học thú len, sáu bạn, mỗi bạn một thẻ học sinh. Học bạ có điểm, có hạnh kiểm, có lời phê. Ba gói. Nộp học bạ, là đặt hàng." },
+    { "loai": "dung", "chu": "Ráp landing, nộp bài cho cháu", "loi": "Ráp landing. Nộp bài cho cháu." },
+    { "loai": "ket", "nhan": "Trả bài…", "tin": [
+        { "ai": "khach", "chu": "Con chấm chú 9 điểm" },
+        { "ai": "minh", "chu": "Sao mất 1 điểm hả cháu?" },
+        { "ai": "khach", "chu": "Tại chú nộp trễ 2 tiếng" },
+        { "ai": "khach", "chu": "Nhưng con cho chú lên lớp 🐣" } ],
+      "loi": "Hôm sau Na trả bài. Chú được chín điểm, mất một điểm vì nộp trễ hai tiếng. Nhưng cháu cho chú lên lớp. Ba mươi năm sau, chú mới được lên lớp lại." }
+  ]
+}

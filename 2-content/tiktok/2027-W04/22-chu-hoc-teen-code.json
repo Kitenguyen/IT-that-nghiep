@@ -1,0 +1,41 @@
+{
+  "id": "tt-2027-W04-22-chu-hoc-teen-code",
+  "mau": "sticker-tu-ve",
+  "kieu": "dem",
+  "khach": { "ten": "Bơ · lớp 6A" },
+  "canh": [
+    { "loai": "hook", "chu": "Mười lăm năm code|thua một đứa lớp 6",
+      "loi": "Mười lăm năm đọc code, chú thua một đứa lớp sáu." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "chú ơi chú lm landing hk ạ" },
+        { "ai": "khach", "chu": "con bán sticker tự vẽ á, cute xỉu" },
+        { "ai": "khach", "chu": "mà phải dán đc lên landing lun nha, ko là flop" },
+        { "ai": "khach", "chu": "j cũng đc trừ nhạt 🥲" },
+        { "ai": "minh", "chu": "Flop là gì hả cháu?" } ],
+      "loi": "Cháu Bơ lớp sáu nhắn chú. Chú lờ mờ hiểu được: làm landing bán sticker tự vẽ. Còn flop là gì, chú phải hỏi lại." },
+    { "loai": "ke", "chu": "Chú tra từ điển", "ten": "Bơ · lớp 6A",
+      "mo_ta": "Flop: ế, không ai xem. Cute xỉu: dễ thương muốn ngất. Lun: luôn. Nhạt: chú.",
+      "loi": "Chú tra từ điển. Flop là ế. Cute xỉu là dễ thương muốn ngất. Lun là luôn. Còn nhạt, theo cháu giải thích, là chú." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Dán sticker|lên landing?", "y": [
+        { "chu": "Chụp hình sticker dán sẵn", "bo": true },
+        { "chu": "In mã giảm giá hình sticker", "bo": true },
+        { "chu": "Bắt khách in trang ra rồi dán", "bo": true },
+        { "chu": "Kéo sticker, thả đâu dính đó, nghe bộp", "chon": true } ],
+      "loi": "Chụp hình dán sẵn? Cháu bảo nhạt. In mã giảm giá? Nhạt. Bắt khách in trang ra giấy rồi dán? Cháu gửi một cái mặt khóc. Vậy thì kéo sticker, thả đâu dính đó, nghe cái bộp." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Tấm sticker trên vở kẻ ô" },
+        { "khoi": 2, "chu": "Khay sticker: kéo ra, dán đâu cũng được" },
+        { "khoi": 3, "chu": "6 bộ: mèo, bánh bao, cục tẩy…" },
+        { "khoi": 5, "chu": "1 tấm, combo 5, cả lớp" },
+        { "khoi": 8, "chu": "Dán hình nào, mua hình đó" } ],
+      "loi": "Phác ra giấy. Tấm sticker nằm trên trang vở kẻ ô. Khay sticker, kéo ra dán đâu cũng được, dán lên mặt chú cũng được. Sáu bộ. Ba gói. Dán hình nào, mua đúng hình đó." },
+    { "loai": "dung", "chu": "Ráp landing, cho nó dính", "loi": "Ráp landing. Cho nó biết dính." },
+    { "loai": "ket", "nhan": "Gửi bản xem thử…", "tin": [
+        { "ai": "khach", "chu": "UẦY chú đỉnh nóc kịch trần 😭" },
+        { "ai": "khach", "chu": "con dán full màn hình lun rồi" },
+        { "ai": "minh", "chu": "Đỉnh nóc là khen hay chê cháu?" },
+        { "ai": "khach", "chu": "là chú hết nhạt á 🫶" } ],
+      "loi": "Chú gửi bản xem thử. Cháu nhắn: đỉnh nóc kịch trần. Chú không biết khen hay chê. Cháu bảo: là chú hết nhạt rồi á. Mười lăm năm đi làm, lần đầu được một đứa lớp sáu công nhận." }
+  ]
+}

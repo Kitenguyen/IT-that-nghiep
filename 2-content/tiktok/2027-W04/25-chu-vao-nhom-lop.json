@@ -1,0 +1,42 @@
+{
+  "id": "tt-2027-W04-25-chu-vao-nhom-lop",
+  "mau": "ao-lop-ky-yeu",
+  "kieu": "dem",
+  "khach": { "ten": "12A3 Mãi Đỉnh · 41 thành viên" },
+  "canh": [
+    { "loai": "hook", "chu": "Chú bị thêm vào|nhóm chat lớp 12",
+      "loi": "Một buổi tối, chú bị thêm vào nhóm chat của một lớp mười hai." },
+    { "loai": "tin-nhan", "trang_thai": "40 người đang gõ…", "tin": [
+        { "ai": "khach", "chu": "Khoa lớp trưởng: đây là chú làm landing nha cả lớp" },
+        { "ai": "khach", "chu": "Vy: chú ơi áo màu xanh ạ" },
+        { "ai": "khach", "chu": "Tuấn: ĐỎ!!!" },
+        { "ai": "khach", "chu": "Hân: cho con số 7 nha chú" },
+        { "ai": "khach", "chu": "Bảo: số 7 của con mà 😤" },
+        { "ai": "minh", "chu": "Chú xin phép rời nhóm được không ạ" } ],
+      "loi": "Lớp trưởng Khoa giới thiệu: đây là chú làm landing. Rồi bốn mươi đứa cùng gõ. Áo xanh. Đỏ. Con số bảy. Số bảy của con mà. Chú xin rời nhóm. Không ai đọc." },
+    { "loai": "ke", "chu": "Biên bản họp lớp", "ten": "Khoa · lớp trưởng 12A3",
+      "mo_ta": "Cả lớp muốn đặt áo lớp. Mà phải chụp được ảnh tập thể ngay trên landing, đủ 40 người, đứng đúng hàng, có tên có số.",
+      "loi": "Mười một giờ đêm, Khoa gửi biên bản họp lớp. Cả lớp muốn đặt áo. Nhưng landing phải chụp được ảnh tập thể. Đủ bốn mươi người. Ai đứng hàng nào, mặc số mấy, phải thấy hết. Vì tháng sau, tụi con ra trường rồi." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Chụp ảnh lớp|trên landing?", "y": [
+        { "chu": "Mỗi đứa tự gửi một tấm selfie", "bo": true },
+        { "chu": "Bảng tính 40 dòng", "bo": true },
+        { "chu": "Hẹn cả lớp ra sân chụp thật", "bo": true },
+        { "chu": "Gõ tên, chọn số, nhân vật chạy vào đứng, bấm CHỤP", "chon": true } ],
+      "loi": "Mỗi đứa gửi một tấm selfie? Bốn mươi cái góc mặt. Bảng tính bốn mươi dòng? Khoa bảo nhìn như sổ điểm danh. Hẹn ra sân chụp? Chưa ai chịu dậy sớm. Vậy thì gõ tên, chọn số, nhân vật chạy vào đứng đúng hàng, bấm chụp." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Áo lớp, tên và số sau lưng" },
+        { "khoi": 2, "chu": "3 hàng bậc, sĩ số X/40, nút CHỤP" },
+        { "khoi": 3, "chu": "4 mẫu áo, đổi màu xem trước" },
+        { "khoi": 5, "chu": "Dưới 20, 20–40, trên 40 tặng cờ" },
+        { "khoi": 8, "chu": "Danh sách tên + số tự vào đơn" } ],
+      "loi": "Phác ra giấy. Áo lớp, tên và số sau lưng. Ba hàng bậc đứng, sĩ số chạy từ không tới bốn mươi, có nút chụp. Bốn mẫu áo, đổi màu thoải mái, khỏi cãi. Ba gói. Danh sách tên và số tự nhảy vào đơn." },
+    { "loai": "dung", "chu": "Ráp landing, xếp hàng cho cả lớp", "loi": "Ráp landing. Xếp hàng cho cả lớp." },
+    { "loai": "ket", "nhan": "Mười hai giờ đêm…", "tin": [
+        { "ai": "khach", "chu": "Khoa: lớp đủ 40/40 rồi chú ơi" },
+        { "ai": "khach", "chu": "Vy: bấm CHỤP mà con muốn khóc 😭" },
+        { "ai": "khach", "chu": "Tuấn: thôi áo xanh cũng được" },
+        { "ai": "khach", "chu": "Cả lớp: CẢM ƠN CHÚ 🫡" } ],
+      "loi": "Mười hai giờ đêm, lớp đủ bốn mươi trên bốn mươi. Vy bảo bấm chụp mà muốn khóc. Tuấn chịu áo xanh luôn. Rồi bốn mươi tin nhắn giống nhau: cảm ơn chú. Chú không rời nhóm nữa." }
+  ]
+}

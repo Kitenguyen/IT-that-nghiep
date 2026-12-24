@@ -1,0 +1,41 @@
+{
+  "id": "tt-2027-W04-26-tra-cong-bang-chu",
+  "mau": "thu-phap-ten",
+  "kieu": "dien-anh",
+  "khach": { "ten": "Thư · lớp 11A" },
+  "canh": [
+    { "loai": "hook", "chu": "Lần đầu tiên|chú được trả công bằng một chữ",
+      "loi": "Lần đầu tiên trong đời, chú được trả công bằng một chữ." },
+    { "loai": "ke", "chu": "Quỹ dã ngoại lớp 11A", "ten": "Thư · lớp 11A",
+      "mo_ta": "Thư viết thư pháp từ năm lớp sáu. Tết này viết chữ tên riêng, góp quỹ cho cả lớp đi dã ngoại cuối năm.",
+      "loi": "Thư lớp mười một, viết thư pháp từ năm lớp sáu. Tết này cháu viết chữ tên riêng, góp quỹ cho cả lớp đi dã ngoại. Người ta cứ hỏi: viết tên em ra sao. Cháu chụp hình gửi từng người, chụp tới mỏi tay." },
+    { "loai": "tin-nhan", "tin": [
+        { "ai": "khach", "chu": "Chú làm cho con cái landing được không ạ" },
+        { "ai": "khach", "chu": "Khách gõ tên là thấy bút lông viết ra liền" },
+        { "ai": "khach", "chu": "Viết từng nét á chú, có mực loang" },
+        { "ai": "khach", "chu": "Con trả chú bằng một bức chữ, chú chọn chữ gì ạ?" },
+        { "ai": "minh", "chu": "Chữ Nhẫn. Cho đợt sửa landing." } ],
+      "loi": "Cháu nhắn: khách gõ tên là thấy bút lông viết ra liền, từng nét, có mực loang. Con trả chú bằng một bức chữ, chú chọn chữ gì. Chú chọn chữ nhẫn. Để dành cho đợt sửa landing." },
+    { "loai": "cau-tu", "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới." },
+    { "loai": "vo-dau", "chu": "Bút lông|chạy trên điện thoại?", "y": [
+        { "chu": "Hiện chữ in đậm cho nhanh", "bo": true },
+        { "chu": "Quay video Thư viết từng tên", "bo": true },
+        { "chu": "Bắt khách đợi Thư chụp hình", "bo": true },
+        { "chu": "Vẽ từng nét, mực loang, cây bút chạy theo", "chon": true } ],
+      "loi": "Hiện chữ in cho nhanh? Thư bảo không có hồn. Quay video từng tên? Cả nước bao nhiêu cái tên. Bắt khách đợi chụp hình? Mỏi tay lại. Vậy thì vẽ từng nét, đầu nét có giọt mực loang, cây bút lông chạy theo." },
+    { "loai": "phac-thao", "chu": "Phác ra giấy", "khoi": [1, 2, 3, 5, 8], "ghi_chu": [
+        { "khoi": 1, "chu": "Giấy dó, bút lông, mực" },
+        { "khoi": 2, "chu": "Gõ tên → bút chạy từng nét → triện đỏ" },
+        { "khoi": 3, "chu": "An, Phúc, Lộc, Nhẫn, Tâm, Hiếu" },
+        { "khoi": 5, "chu": "A4, A3 có khung, bộ 3 chữ" },
+        { "khoi": 8, "chu": "Tên vừa viết tự vào đơn" } ],
+      "loi": "Phác ra giấy. Giấy dó, bút lông, nghiên mực. Gõ tên, bút chạy từng nét, viết xong đóng triện đỏ. Sáu chữ hay xin dịp Tết. Ba gói. Tên vừa viết tự vào đơn." },
+    { "loai": "dung", "chu": "Ráp landing, dạy nó cầm bút", "loi": "Ráp landing. Dạy nó cầm bút lông." },
+    { "loai": "ket", "nhan": "Hai tuần sau…", "tin": [
+        { "ai": "khach", "chu": "Chú ơi quỹ lớp đủ đi Đà Lạt rồi" },
+        { "ai": "khach", "chu": "Con gửi chú bức chữ Nhẫn nha" },
+        { "ai": "khach", "chu": "Con tặng thêm chữ Phúc, vì chú dễ thương" },
+        { "ai": "minh", "chu": "Chú treo cạnh màn hình rồi" } ],
+      "loi": "Hai tuần sau, Thư nhắn: quỹ lớp đủ đi Đà Lạt rồi. Cháu gửi chú chữ nhẫn, tặng thêm chữ phúc. Chú treo cả hai cạnh màn hình. Chữ nhẫn để nhìn mỗi lần khách đòi sửa. Chữ phúc, để nhớ đứa học trò này." }
+  ]
+}

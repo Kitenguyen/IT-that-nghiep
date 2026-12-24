@@ -22,3 +22,9 @@
 | 2026-12-23 | tra-shan-tuyet | cuộc gọi đứt sóng 7 lần, ghép mẩu | landing mây phủ, vuốt/thổi để tan | bang-trang |
 | 2026-12-23 | tuong-ot-bo | khách kiệm lời nhắn đúng 10 chữ, con gái phiên dịch | cào công thức, cào hết vẫn bí mật | dem |
 | 2026-12-23 | banh-flan-chung-cu | điều tra vụ án hũ flan ở bốt bảo vệ | landing rung rinh như flan | so-tay |
+| 2026-12-24 | sticker-tu-ve | (series học sinh, ông IT xưng chú) cháu lớp 6 nhắn teen code, chú tra từ điển | dán sticker lên landing | dem |
+| 2026-12-24 | moc-khoa-len | cháu lớp 8 kiểm tra miệng chú | giỏ hàng là học bạ, đủ 10 điểm lên lớp | so-tay |
+| 2026-12-24 | do-dung-hoc-tap | bé lớp 2 gửi bản thiết kế bằng bút sáp | khủng long đi theo, cắn giá tiền | bang-trang |
+| 2026-12-24 | ao-lop-ky-yeu | chú bị thêm vào nhóm chat lớp 12, 40 đứa cùng gõ | chụp ảnh tập thể trên landing | dem |
+| 2026-12-24 | thu-phap-ten | trả công bằng một bức chữ (đổi chác) | gõ tên, bút lông viết từng nét | dien-anh |
+| 2026-12-24 | sen-da-mini | nhật ký trồng cây — cháu chăm chú như chăm cây | tưới cây rồi mới được mua | so-tay |
