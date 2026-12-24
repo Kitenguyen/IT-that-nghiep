@@ -71,7 +71,7 @@ header{position:sticky;top:0;z-index:40;background:var(--giay);border-bottom:3px
 .huy-hieu li{font-size:.86rem;font-weight:600;padding:5px 11px;border:2px solid var(--muc);border-radius:999px;background:var(--trang)}
 .hero-hinh{position:relative;padding:14px}
 .hero-hinh .net{padding:6px;background:#fff7e3;transform:rotate(1.5deg)}
-.hero-hinh svg{display:block;width:100%;height:auto}
+.hero-hinh img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
 .tem-tron{position:absolute;top:-6px;left:-2px;width:96px;height:96px;border-radius:50%;background:var(--vang);border:3px solid var(--muc);display:grid;place-items:center;text-align:center;font-family:var(--tron);font-weight:800;font-size:.85rem;line-height:1.05;transform:rotate(-12deg);box-shadow:3px 3px 0 var(--muc)}
 .tem-tron b{display:block;font-size:1.35rem;color:var(--do)}
 .ghi-chu-hero{position:absolute;right:6px;bottom:-14px;font-family:var(--sap);font-size:1.1rem;background:var(--trang);border:2px dashed var(--muc);padding:2px 10px;border-radius:10px;transform:rotate(-3deg)}
@@ -96,7 +96,7 @@ header{position:sticky;top:0;z-index:40;background:var(--giay);border-bottom:3px
 .luoi-mon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .mon{padding:16px 12px 14px;text-align:center;position:relative}
 .mon:nth-child(odd){transform:rotate(-1deg)}.mon:nth-child(even){transform:rotate(1.2deg)}
-.mon svg{width:72px;height:72px;display:block;margin:0 auto 6px}
+.mon img{width:100%;height:116px;display:block;margin:0 auto 10px;object-fit:cover;border:2px solid var(--muc);border-radius:12px}
 .mon h3{font-size:1.1rem;margin-bottom:4px}
 .mon p{font-size:.86rem;color:var(--mo);margin:0}
 .mon .stt{position:absolute;top:-12px;left:-8px;background:var(--do);color:#fff;font-family:var(--tron);font-weight:800;border:2px solid var(--muc);border-radius:50%;width:32px;height:32px;display:grid;place-items:center}
@@ -129,6 +129,7 @@ header{position:sticky;top:0;z-index:40;background:var(--giay);border-bottom:3px
 .goi.noi{--nen-the:#fff3d1;transform:rotate(-.8deg)}
 .goi .ruy-bang{position:absolute;top:-16px;right:14px;background:var(--do);color:#fff;font-family:var(--tron);font-weight:800;font-size:.85rem;padding:4px 12px;border:2px solid var(--muc);border-radius:10px;transform:rotate(3deg)}
 .goi h3{font-size:1.5rem;margin-bottom:2px}
+.goi .anh-goi{width:100%;height:112px;object-fit:cover;border:2px solid var(--muc);border-radius:12px;margin:0 0 12px}
 .goi .ai-mua{font-family:var(--sap);font-size:1.1rem;color:var(--xanh-dam);margin-bottom:10px}
 .goi ul{padding:0;margin:0 0 16px;list-style:none;display:grid;gap:6px;font-size:.93rem}
 .goi li::before{content:"✓";font-weight:800;color:var(--xanh-dam);margin-right:7px}
@@ -320,42 +321,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
     </div>
     <div class="hero-hinh hien">
       <div class="net">
-        <svg viewBox="0 0 360 270" role="img" aria-label="Hộp bút hình khủng long màu xanh trên bàn học, bên cạnh 6 bút màu sáp và cục gọt chì hình quả trứng">
-          <g filter="url(#sap)">
-            <path d="M0 214 C90 204 270 206 360 216 L360 270 L0 270 Z" fill="#ffd8a8" stroke="#1d1b1a" stroke-width="3"/>
-            <path d="M20 236 h40 M110 244 h60 M220 238 h30 M290 250 h50" stroke="#e8b47a" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="314" cy="44" r="21" fill="#ffd166" stroke="#1d1b1a" stroke-width="3"/>
-            <path d="M314 12 v-8 M337 21 l6-6 M346 44 h8 M291 21 l-6-6 M282 44 h-8 M337 67 l6 6" stroke="#ff9f1c" stroke-width="4" stroke-linecap="round"/>
-            <path d="M34 62 c-2-13 16-19 24-10 c5-13 29-11 30 4 c12-1 15 17 1 18 h-50 c-13 0-15-15-5-12z" fill="#fff" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M66 152 C42 150 22 138 8 116 C14 150 36 178 72 182 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5" stroke-linejoin="round"/>
-            <path d="M82 114 L94 88 L106 112 Z M116 110 L130 80 L144 110 Z M154 110 L168 80 L182 110 Z M192 110 L206 82 L220 110 Z M228 114 L240 90 L252 116 Z" fill="#ff9f1c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M88 194 v18 c0 6 22 6 22 0 v-18 Z M210 194 v18 c0 6 22 6 22 0 v-18 Z" fill="#2f8f4c" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"/>
-            <rect x="58" y="106" width="212" height="96" rx="42" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="4"/>
-            <path d="M80 178 C122 196 204 196 248 178 C232 192 202 199 162 199 C122 199 94 192 80 178 Z" fill="#c9f0b9"/>
-            <circle cx="112" cy="150" r="7" fill="#3fa25d"/><circle cx="150" cy="162" r="5" fill="#3fa25d"/><circle cx="196" cy="148" r="8" fill="#3fa25d"/><circle cx="230" cy="166" r="5" fill="#3fa25d"/>
-            <path d="M72 128 C132 119 204 119 264 128" fill="none" stroke="#1d1b1a" stroke-width="3" stroke-dasharray="6 4"/>
-            <path d="M190 124 l7 20 h-12 z" fill="#ef476f" stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round"/>
-            <path d="M246 122 C244 88 274 70 304 72 C332 75 348 94 344 116 C342 130 330 138 314 138 L262 142 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="4" stroke-linejoin="round"/>
-            <path d="M262 141 L316 138 C332 138 338 147 332 155 C324 163 296 163 270 159 Z" fill="#4cbb6c" stroke="#1d1b1a" stroke-width="3.5" stroke-linejoin="round"/>
-            <path d="M282 140 l4 9 l4-9 M298 139 l4 9 l4-9 M314 138 l3 8 l3-8" fill="#fff" stroke="#1d1b1a" stroke-width="2" stroke-linejoin="round"/>
-            <circle cx="304" cy="100" r="12" fill="#fff" stroke="#1d1b1a" stroke-width="3"/><circle cx="307" cy="101" r="5.5" fill="#1d1b1a"/><circle cx="309" cy="98" r="1.8" fill="#fff"/>
-            <path d="M292 84 q10-6 20 0" fill="none" stroke="#1d1b1a" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="336" cy="108" r="2.4" fill="#1d1b1a"/>
-            <ellipse cx="322" cy="126" rx="7" ry="4" fill="#ff8fab"/>
-            <g stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round">
-              <g transform="translate(26 260) rotate(-8)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#ef476f"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#ef476f"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
-              <g transform="translate(46 262) rotate(4)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#ff9f1c"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#ff9f1c"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
-              <g transform="translate(66 260) rotate(-5)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#ffd166"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#ffd166"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
-              <g transform="translate(86 262) rotate(6)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#4cbb6c"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#4cbb6c"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
-              <g transform="translate(106 260) rotate(-3)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#3a86ff"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#3a86ff"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
-              <g transform="translate(126 262) rotate(8)"><rect x="-7" y="-50" width="14" height="50" rx="3" fill="#9b5de5"/><path d="M-7 -50 L0 -64 L7 -50 Z" fill="#9b5de5"/><rect x="-7" y="-36" width="14" height="10" fill="#fff" opacity=".55" stroke="none"/></g>
-            </g>
-            <path d="M300 186 C316 186 326 206 326 222 C326 240 314 250 300 250 C286 250 274 240 274 222 C274 206 284 186 300 186 Z" fill="#fff4d6" stroke="#1d1b1a" stroke-width="3"/>
-            <path d="M276 218 l6-6 l6 6 l6-6 l6 6 l6-6 l6 6 l6-6 l6 6" fill="none" stroke="#1d1b1a" stroke-width="2.5" stroke-linejoin="round"/>
-            <circle cx="290" cy="202" r="3.5" fill="#4cbb6c"/><circle cx="310" cy="236" r="4" fill="#4cbb6c"/><circle cx="288" cy="238" r="2.5" fill="#4cbb6c"/>
-            <ellipse cx="303" cy="230" rx="6" ry="4" fill="#1d1b1a"/>
-          </g>
-        </svg>
+        <img src="anh/dino-hero.jpg" alt="Hộp bút khủng long xanh cùng sáu bút màu và gọt chì hình trứng trên bàn học">
+        <!-- Hình vẽ sản phẩm cũ đã được thay bằng ảnh chụp thật -->
+        
       </div>
       <div class="tem-tron"><span>CHỈ<b>79K</b>/BỘ</span></div>
       <span class="ghi-chu-hero">← bụng đựng vừa 6 bút màu</span>
@@ -427,22 +395,22 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
     </div>
     <div class="luoi-mon">
       <article class="mon net hien"><span class="stt">1</span>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M12 30 l4-9 l4 8 M22 28 l4-10 l4 10 M32 28 l4-9 l4 9" fill="#ff9f1c"/><rect x="6" y="28" width="46" height="28" rx="13" fill="#4cbb6c"/><path d="M44 32 C42 18 60 14 64 28 C66 36 58 40 48 40 Z" fill="#4cbb6c"/><circle cx="55" cy="27" r="2.8" fill="#1d1b1a" stroke="none"/><path d="M12 36 h30" stroke-dasharray="3 3" fill="none"/></g></svg>
+        <img src="anh/dino-detail.jpg" alt="Cận cảnh chất vải và khoá kéo của hộp bút khủng long" loading="lazy">
         <h3>Hộp bút khủng long</h3><p>Vải canvas dày, khoá kéo trơn, dài khoảng 22 cm.</p></article>
       <article class="mon net hien"><span class="stt">2</span>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="2.6" stroke-linejoin="round"><g transform="translate(24 64) rotate(-18)"><rect x="-6" y="-40" width="12" height="40" rx="2" fill="#ef476f"/><path d="M-6 -40 L0 -52 L6 -40Z" fill="#ef476f"/></g><g transform="translate(36 64)"><rect x="-6" y="-40" width="12" height="40" rx="2" fill="#ffd166"/><path d="M-6 -40 L0 -52 L6 -40Z" fill="#ffd166"/></g><g transform="translate(48 64) rotate(18)"><rect x="-6" y="-40" width="12" height="40" rx="2" fill="#3a86ff"/><path d="M-6 -40 L0 -52 L6 -40Z" fill="#3a86ff"/></g></g></svg>
+        <img src="anh/dino-combo.jpg" alt="Sáu bút màu sáp đi kèm hộp bút khủng long" loading="lazy">
         <h3>6 bút màu sáp</h3><p>Đỏ, cam, vàng, xanh lá, xanh trời, tím. Thân to vừa tay bé.</p></article>
       <article class="mon net hien"><span class="stt">3</span>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M36 8 C50 8 60 28 60 42 C60 58 50 66 36 66 C22 66 12 58 12 42 C12 28 22 8 36 8Z" fill="#fff4d6"/><path d="M14 40 l6-6 l6 6 l6-6 l6 6 l6-6 l6 6 l6-6 l4 4" fill="none"/><circle cx="28" cy="24" r="3" fill="#4cbb6c" stroke="none"/><circle cx="46" cy="56" r="3.5" fill="#4cbb6c" stroke="none"/><ellipse cx="38" cy="50" rx="5" ry="3.5" fill="#1d1b1a"/></g></svg>
+        <img src="anh/dino-detail.jpg" alt="Gọt chì nhỏ hình trứng đặt cạnh hộp bút khủng long" loading="lazy">
         <h3>Gọt chì quả trứng</h3><p>Nắp đậy giữ vụn chì lại, không rơi lung tung trong cặp.</p></article>
       <article class="mon net hien"><span class="stt">4</span>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M10 20 h40 l12 16 l-12 16 h-40 z" fill="#ffd166"/><circle cx="18" cy="36" r="4" fill="#fff"/><path d="M28 31 h18 M28 41 h12" stroke="#3a86ff" stroke-linecap="round"/></g></svg>
+        <img src="anh/dino-use.jpg" alt="Bộ bút màu dùng trên bàn học sáng màu" loading="lazy">
         <h3>12 nhãn tên dán</h3><p>Bé viết tên lên bút, lên thước. Đỡ lẫn đồ với bạn cùng bàn.</p></article>
       <article class="mon net hien"><span class="stt">5</span>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="3" stroke-linejoin="round"><path d="M62 30 C46 28 24 30 6 14 C12 40 34 58 62 54 Z" fill="#4cbb6c"/><path d="M20 30 C32 40 46 42 58 42" fill="none" stroke-dasharray="3 3"/><rect x="34" y="44" width="16" height="9" rx="2" fill="#ef476f" transform="rotate(-8 42 48)"/><text x="16" y="62" font-family="Baloo 2" font-weight="800" font-size="16" fill="#1d1b1a" stroke="none">?</text></g></svg>
+        <img src="anh/dino-hero.jpg" alt="Hộp bút khủng long với ngăn khoá kéo ở đuôi" loading="lazy">
         <h3>Ngăn bí mật ở đuôi</h3><p>Chỗ giấu cục tẩy, kẹp tóc hay “kho báu” nho nhỏ của bé.</p></article>
       <article class="mon net hien"><span class="stt">6</span>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#sap)" stroke="#1d1b1a" stroke-width="2.6" stroke-linejoin="round"><rect x="6" y="8" width="60" height="56" rx="8" fill="#fff" stroke-dasharray="5 3"/><g fill="#4cbb6c"><ellipse cx="24" cy="44" rx="8" ry="9"/><ellipse cx="16" cy="28" rx="3.5" ry="5"/><ellipse cx="25" cy="24" rx="3.5" ry="5"/><ellipse cx="34" cy="28" rx="3.5" ry="5"/></g><g fill="#ff9f1c" transform="translate(22 -6)"><ellipse cx="24" cy="44" rx="7" ry="8"/><ellipse cx="17" cy="30" rx="3" ry="4.5"/><ellipse cx="25" cy="27" rx="3" ry="4.5"/><ellipse cx="33" cy="30" rx="3" ry="4.5"/></g></g></svg>
+        <img src="anh/dino-combo.jpg" alt="Bộ đồ dùng học tập khủng long kèm phụ kiện" loading="lazy">
         <h3>Sticker dấu chân</h3><p>Một tấm sticker dấu chân khủng long để bé trang trí vở.</p></article>
     </div>
     <!-- SỬA: kích thước, chất liệu thật -->
@@ -483,12 +451,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
     <!-- SỬA: giá thật. data-moi = giá sau khi khủng long cắn (Ưu đãi mẫu) -->
     <div class="luoi-goi">
       <article class="goi net hien" data-goi="Bộ lẻ">
+        <img class="anh-goi" src="anh/dino-hero.jpg" alt="Một bộ hộp bút khủng long màu xanh" loading="lazy">
         <h3>Bộ lẻ</h3><p class="ai-mua">cho một bé đi học</p>
         <div class="gia"><span class="gia-goc">99.000đ<i class="vet-can"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i></span><span class="gia-moi"><strong>79.000đ</strong><em>Ưu đãi mẫu</em></span><span class="goi-chua">khủng long đang tới…</span></div>
         <ul><li>1 hộp bút khủng long</li><li>6 bút màu + gọt chì trứng</li><li>12 nhãn tên + sticker</li></ul>
         <a class="nut trang" href="#dat-hang" data-chon="le">Chọn bộ lẻ</a>
       </article>
       <article class="goi noi net hien" data-goi="Bộ 2 anh em">
+        <img class="anh-goi" src="anh/dino-combo.jpg" alt="Bộ hộp bút khủng long và sáu bút màu" loading="lazy">
         <span class="ruy-bang">Nhà 2 bé chọn nhiều</span>
         <h3>Bộ 2 anh em</h3><p class="ai-mua">hết cảnh tranh hộp bút</p>
         <div class="gia"><span class="gia-goc">198.000đ<i class="vet-can"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i></span><span class="gia-moi"><strong>149.000đ</strong><em>Ưu đãi mẫu</em></span><span class="goi-chua">khủng long đang tới…</span></div>
@@ -496,6 +466,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--vang)}
         <a class="nut" href="#dat-hang" data-chon="doi">Chọn bộ 2 anh em</a>
       </article>
       <article class="goi net hien" data-goi="Cả lớp 20 bộ">
+        <img class="anh-goi" src="anh/dino-use.jpg" alt="Bộ đồ dùng học tập được bày sẵn trên bàn" loading="lazy">
         <h3>Cả lớp 20 bộ</h3><p class="ai-mua">quà khai giảng, quà cuối năm</p>
         <div class="gia"><span class="gia-goc">1.980.000đ<i class="vet-can"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i><i class="vun"></i></span><span class="gia-moi"><strong>1.390.000đ</strong><em>Ưu đãi mẫu</em></span><span class="goi-chua">khủng long đang tới…</span></div>
         <ul><li>20 bộ đầy đủ, trộn màu tuỳ ý</li><li>In sẵn tên từng bé lên nhãn</li><li>Giao một lần tới trường</li></ul>
