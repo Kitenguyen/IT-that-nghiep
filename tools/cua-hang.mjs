@@ -42,6 +42,16 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, 'mau'), { recursive: true });
 for (const m of mau) cpSync(join(mauDir, m.slug), join(out, 'mau', m.slug), { recursive: true, filter: s => !/\.(mp4|mov|psd)$/i.test(s) });
 cpSync(join(root, 'thuong-hieu', 'thanh-toan', tt.anh_qr), join(out, 'qr.png'));
+// Mẫu trưng bày trên cửa hàng: số điện thoại/Zalo giả trong mẫu đổi thành Zalo của chủ (khách bấm là hỏi được ngay). Ô placeholder giữ nguyên.
+const SO = String(tt.zalo).replace(/\D/g, ''), SO_DEP = SO.replace(/^(\d{4})(\d{3})(\d{3})$/, '$1 $2 $3');
+const DT = /(^|[^0-9])(0[35789]\d{1,2}[ .]?\d{3}[ .]?\d{3,4})(?![0-9])/g;
+for (const m of mau) { const f = join(out, 'mau', m.slug, 'index.html'); if (!existsSync(f)) continue;
+  let h = readFileSync(f, 'utf8');
+  h = h.replace(/(zalo\.me\/)\d+/g, '$1' + SO).replace(/(tel:)\+?\d+/g, '$1' + SO);
+  const giu = []; h = h.replace(/placeholder="[^"]*"/g, x => (giu.push(x), '\u0000' + (giu.length - 1) + '\u0000'));
+  h = h.replace(DT, (x, p, so) => p + (/[ .]/.test(so) ? SO_DEP : SO));
+  h = h.replace(/\u0000(\d+)\u0000/g, (x, i) => giu[i]);
+  writeFileSync(f, h, 'utf8'); }
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const nganh = [...new Set(mau.map(m => m.nganh || 'Khác'))];
