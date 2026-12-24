@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7fb69e">
+<!-- SỬA: tên shop / tiêu đề trang -->
+<title>Sen Đá Chậu Gốm Mini MẦM XINH — cây xinh cho bàn học</title>
+<meta name="description" content="Sen đá chậu gốm mini 7cm có sỏi trang trí, dễ chăm, hợp bàn học và bàn làm việc. Tưới thử cho bé lớn rồi rước bé về.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Patrick+Hand&family=Quicksand:wght@500;600;700&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root{
+  --xanh:#7fb69e;--xanh-dam:#4f8f74;--xanh-nhat:#dcefe5;--hong:#f2a7a0;--hong-dam:#e07f76;--gom:#e9d8c4;--gom-dam:#d6bfa3;--dat:#7a5a43;--nen:#fbfaf3;
+  --chu:#2f3a33;--muted:#68756c;--line:#e6dfcf;--trang:#fffef9;
+  --tron:'Quicksand',system-ui,sans-serif;--tay:'Patrick Hand',cursive;--body:'Be Vietnam Pro',system-ui,sans-serif;
+  --r:20px;--r-lg:30px;--shadow:0 16px 40px #4f8f7422;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--nen);color:var(--chu);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--tron);font-weight:700;line-height:1.15;margin:0 0 12px}
+p{margin:0 0 12px}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{touch-action:manipulation}
+svg{display:block}
+.wrap{width:min(1120px,calc(100% - 32px));margin:0 auto}
+.nhan{display:inline-flex;align-items:center;gap:7px;background:var(--xanh-nhat);color:var(--xanh-dam);font-weight:700;font-size:.76rem;padding:5px 12px;border-radius:99px}
+.h2{font-size:clamp(1.8rem,6.6vw,3rem)}
+.lead{color:var(--muted);font-size:1.02rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;min-height:48px;font-weight:800;cursor:pointer;text-decoration:none;background:var(--xanh-dam);color:#fff;box-shadow:0 10px 22px #4f8f7433;transition:transform .18s,box-shadow .18s,background .3s,opacity .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn-hong{background:var(--hong-dam);box-shadow:0 10px 22px #e07f7640}
+.btn-vien{background:transparent;color:var(--xanh-dam);box-shadow:inset 0 0 0 2px var(--xanh)}
+.nhip{animation:nhip 2.2s ease-in-out infinite}
+@keyframes nhip{0%,100%{box-shadow:0 10px 22px #e07f7640,0 0 0 0 #e07f7655}50%{box-shadow:0 10px 22px #e07f7640,0 0 0 10px #e07f7600}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+section{padding:62px 0;position:relative}
+.giua{text-align:center}
+
+/* 0 HEADER */
+header{position:sticky;top:0;z-index:40;background:#fbfaf3ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.km{background:var(--xanh-dam);color:#fff;text-align:center;font-size:.76rem;font-weight:700;padding:7px 10px}
+.km b{color:#ffe3df;font-variant-numeric:tabular-nums}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none}
+.logo svg{width:38px;height:38px}
+.logo b{font-family:var(--tron);font-size:1.15rem;display:block;line-height:1;color:var(--xanh-dam)}
+.logo small{font-size:.62rem;color:var(--muted);letter-spacing:.08em}
+.menu{display:none;gap:22px;font-size:.86rem;font-weight:600}
+.menu a{text-decoration:none;color:var(--muted)}.menu a:hover{color:var(--xanh-dam)}
+.nav .btn{padding:9px 16px;min-height:40px;font-size:.86rem}
+
+/* 1 HERO */
+#hero{padding:30px 0 52px;background:radial-gradient(circle at 85% 10%,#fff3c9 0,transparent 40%),radial-gradient(circle at 0 100%,var(--xanh-nhat) 0,transparent 45%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;align-items:center}
+#hero h1{font-size:clamp(2.1rem,9vw,3.9rem);margin:12px 0}
+#hero h1 span{color:var(--hong-dam)}
+.gia{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.gia s{color:var(--muted)}
+.gia strong{font-family:var(--tron);font-size:2.4rem;color:var(--xanh-dam)}
+.gia em{font-style:normal;background:var(--hong);color:#5a2a25;font-weight:800;font-size:.78rem;border-radius:99px;padding:3px 10px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.huy{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.huy div{background:var(--trang);border:1px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center;font-size:.74rem;font-weight:700;line-height:1.3}
+.huy svg{width:26px;height:26px;margin:0 auto 4px}
+.hero-art{position:relative;max-width:540px;width:100%;margin:0 auto}
+.hero-art svg{width:100%;height:auto}
+.bong-chu{position:absolute;left:4%;top:6%;background:var(--trang);border-radius:18px 18px 18px 4px;padding:8px 13px;font-family:var(--tay);font-size:1.15rem;box-shadow:var(--shadow);transform:rotate(-3deg)}
+
+/* 2 TƯỚI RỒI MỚI ĐƯỢC MUA */
+#tuoi-roi-mua{background:linear-gradient(180deg,var(--xanh-nhat),#f3f8ef)}
+.tuoi-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:22px}
+.canh{position:relative;background:var(--trang);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden;user-select:none;-webkit-user-select:none}
+.canh svg{width:100%;height:auto}
+#sdBinh{cursor:grab;touch-action:none;outline:none}
+#sdBinh:active{cursor:grabbing}
+#sdBinh:focus-visible .vien-binh{stroke:#2f3a33;stroke-width:3}
+#sdBinh.khoa{cursor:not-allowed;opacity:.55}
+.goi-y-keo{position:absolute;right:10px;top:10px;background:#2f3a33d9;color:#fff;font-size:.72rem;font-weight:700;border-radius:99px;padding:5px 11px;pointer-events:none;transition:opacity .4s}
+.bong-sac{position:absolute;left:50%;top:10%;transform:translate(-50%,-10px) scale(.9);opacity:0;pointer-events:none;background:#fff;border:2px solid var(--hong-dam);color:#8c3a33;border-radius:18px;padding:9px 14px;font-family:var(--tay);font-size:1.2rem;text-align:center;box-shadow:var(--shadow);transition:opacity .25s,transform .25s;width:max-content;max-width:88%}
+.bong-sac small{display:block;font-family:var(--body);font-size:.74rem;color:var(--muted)}
+.canh.sac .bong-sac{opacity:1;transform:translate(-50%,0) scale(1)}
+.canh.sac #sdCay{animation:lac .35s ease-in-out 4}
+@keyframes lac{0%,100%{transform:translate(200px,232px) rotate(0)}25%{transform:translate(200px,232px) rotate(-6deg)}75%{transform:translate(200px,232px) rotate(6deg)}}
+#sdCay{transform:translate(200px,232px)}
+.cay-nay{animation:nay .5s ease}
+@keyframes nay{0%,100%{transform:translate(200px,232px) scale(1)}40%{transform:translate(200px,232px) scale(1.06,.94)}70%{transform:translate(200px,232px) scale(.97,1.04)}}
+.la{transition:transform .7s cubic-bezier(.3,1.6,.5,1)}
+.la-hong{transition:opacity 1s ease}
+#sdHoa{transition:transform .9s cubic-bezier(.3,1.5,.5,1);transform:scale(0);transform-origin:0 0}
+.no #sdHoa{transform:scale(1)}
+#sdCuongHoa{transition:stroke-dashoffset 1s ease}
+.mat .mat-sac,.mat .mat-vui{opacity:0}
+.canh.sac .mat .mat-thuong,.no .mat .mat-thuong{opacity:0}
+.canh.sac .mat .mat-sac{opacity:1}
+.no .mat .mat-vui{opacity:1}
+.canh.sac .mat .mat-vui{opacity:0}
+.bang-tuoi{background:var(--trang);border-radius:var(--r-lg);padding:18px 16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.giai-doan{display:flex;justify-content:space-between;gap:4px;margin:4px 0 14px}
+.giai-doan span{flex:1;text-align:center;font-size:.68rem;font-weight:700;color:var(--muted);padding:6px 2px;border-radius:10px;background:#f1efe6;line-height:1.2;transition:background .4s,color .4s}
+.giai-doan span.dat{background:var(--xanh);color:#fff}
+.yeu-thuong label{display:flex;justify-content:space-between;font-weight:700;font-size:.88rem}
+.yeu-thuong label b{color:var(--hong-dam);font-variant-numeric:tabular-nums}
+.thanh{height:18px;border-radius:99px;background:#f1e7e2;overflow:hidden;margin:6px 0 12px;box-shadow:inset 0 1px 3px #0000001a}
+.thanh i{display:block;height:100%;width:0;border-radius:99px;background:repeating-linear-gradient(45deg,#f2a7a0 0 10px,#f5b9b3 10px 20px);transition:width .6s cubic-bezier(.3,1.3,.5,1)}
+.loi-cay{font-family:var(--tay);font-size:1.25rem;color:var(--xanh-dam);min-height:2.6em;margin:0 0 12px;line-height:1.3}
+#sdMua{width:100%;font-size:1rem}
+#sdMua[disabled]{background:#c9cfc8;color:#59625b;box-shadow:none;cursor:not-allowed;opacity:.85}
+#sdMua .o-khoa{width:20px;height:20px}
+#sdMua.mo{animation:nhip 1.8s ease-in-out infinite}
+#sdVoi{display:block;margin:10px auto 0;background:none;border:0;color:var(--muted);font-size:.82rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px}
+.meo{font-size:.76rem;color:var(--muted);margin:10px 0 0;text-align:center}
+
+/* 3 NHẬT KÝ TRỒNG CÂY */
+.so-vo{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:24px}
+.trang-vo{position:relative;background:#fffef6;border-radius:6px 18px 18px 6px;padding:18px 16px 16px 40px;box-shadow:0 8px 20px #7a5a4318;background-image:linear-gradient(90deg,transparent 28px,#f2a7a088 28px,#f2a7a088 30px,transparent 30px),repeating-linear-gradient(180deg,transparent 0 27px,#9cc5e044 27px 28px);font-family:var(--tay);font-size:1.2rem;line-height:28px;color:#334}
+.trang-vo:before{content:"";position:absolute;left:8px;top:16px;bottom:16px;width:10px;background:radial-gradient(circle,#e6dfcf 3px,transparent 4px) 0 0/10px 28px}
+.trang-vo h3{font-family:var(--tay);font-weight:400;font-size:1.55rem;color:var(--hong-dam);margin:0;line-height:28px}
+.trang-vo p{margin:0 0 0}
+.trang-vo .hinh{float:right;width:84px;height:84px;margin:0 0 4px 8px}
+.trang-vo .ky{color:var(--xanh-dam)}
+
+/* 4 SÁU LOẠI */
+.loai-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.loai{background:var(--trang);border:1px solid var(--line);border-radius:var(--r);padding:12px 12px 14px;text-align:center;transition:transform .2s,box-shadow .2s}
+.loai:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.loai svg{width:100%;height:auto;max-width:150px;margin:0 auto}
+.loai h3{font-size:1rem;margin:6px 0 2px}
+.loai p{font-size:.78rem;color:var(--muted);margin:0;line-height:1.45}
+.loai .chip{display:inline-block;margin-top:8px;font-size:.68rem;font-weight:700;border-radius:99px;padding:3px 9px;background:var(--xanh-nhat);color:var(--xanh-dam)}
+
+/* 5 GÓI */
+#bang-goi{background:#f6f1e6}
+.goi-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:26px}
+.goi{background:var(--trang);border-radius:var(--r-lg);padding:20px 18px;border:2px solid var(--line);position:relative;display:flex;flex-direction:column}
+.goi.noi{border-color:var(--xanh);box-shadow:var(--shadow)}
+.goi .the{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--hong-dam);color:#fff;font-size:.72rem;font-weight:800;border-radius:99px;padding:4px 12px;white-space:nowrap}
+.goi .minh{height:96px;display:flex;justify-content:center;align-items:flex-end}
+.goi .minh svg{height:100%;width:auto}
+.goi h3{font-size:1.3rem;margin:10px 0 2px}
+.goi .phu{font-size:.8rem;color:var(--muted)}
+.goi .gia-goi{margin:12px 0}
+.goi .gia-goi s{color:var(--muted);font-size:.86rem;margin-right:6px}
+.goi .gia-goi b{font-family:var(--tron);font-size:2rem;color:var(--xanh-dam)}
+.goi ul{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:7px;font-size:.88rem;flex:1}
+.goi li{display:flex;gap:8px}
+.goi li:before{content:"";flex:none;width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--xanh-nhat) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%234f8f74' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
+
+/* 6 ĐÁNH GIÁ */
+.mau-nd{display:inline-block;background:#2f3a33;color:#fff;font-size:.72rem;font-weight:800;border-radius:6px;padding:3px 9px;margin-top:4px}
+.dg-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:22px}
+.dg{background:var(--trang);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.dg .sao{color:#e9a23b;letter-spacing:2px}
+.dg p{margin:8px 0 12px;font-size:.92rem}
+.dg .ai{display:flex;align-items:center;gap:10px;font-size:.84rem}
+.dg .ai i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff}
+.dg .ai small{display:block;color:var(--muted)}
+
+/* 7 FAQ */
+#hoi-dap{background:#f6f1e6}
+.faq{max-width:760px;margin:22px auto 0;display:grid;gap:10px}
+.faq details{background:var(--trang);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:16px 52px 16px 18px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--xanh-nhat);color:var(--xanh-dam);display:grid;place-items:center;font-size:1.2rem;transition:transform .25s}
+.faq details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding:0 18px 16px;color:var(--muted);margin:0}
+
+/* 8 FORM */
+.form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
+.dem{display:flex;gap:8px;margin:12px 0}
+.dem div{background:var(--trang);border:2px solid var(--xanh);border-radius:14px;min-width:62px;text-align:center;padding:6px}
+.dem b{display:block;font-family:var(--tron);font-size:1.6rem;color:var(--xanh-dam);font-variant-numeric:tabular-nums;line-height:1.2}
+.dem small{font-size:.66rem;color:var(--muted)}
+form.don{background:var(--trang);border-radius:var(--r-lg);padding:20px 16px;box-shadow:var(--shadow);border:1px solid var(--line);display:grid;gap:13px}
+.truong label{display:block;font-weight:700;font-size:.86rem;margin-bottom:5px}
+.truong input,.truong select,.truong textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 13px;background:#fff;font-size:1rem;outline:none}
+.truong input:focus,.truong select:focus,.truong textarea:focus{border-color:var(--xanh)}
+.truong.loi input,.truong.loi textarea{border-color:var(--hong-dam);background:#fff5f3}
+.bao-loi{display:none;color:#c2564c;font-size:.78rem;font-weight:600;margin-top:4px}
+.truong.loi .bao-loi{display:block}
+.tong{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:12px;font-weight:700}
+.tong b{font-family:var(--tron);font-size:1.5rem;color:var(--xanh-dam)}
+.thanh-cong{display:none;text-align:center;background:var(--trang);border-radius:var(--r-lg);padding:28px 16px;box-shadow:var(--shadow)}
+.thanh-cong.hien{display:block}
+.thanh-cong svg{width:110px;height:110px;margin:0 auto 6px}
+.thanh-cong h3{font-size:1.6rem;color:var(--xanh-dam)}
+
+/* 9 FOOTER */
+footer{background:#2f3a33;color:#d5ddd6;padding:42px 0 110px;font-size:.86rem}
+.ft{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+footer h4{font-family:var(--tron);color:#fff;font-size:1.05rem;margin:0 0 8px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--hong)}
+.bq{border-top:1px solid #45524a;margin-top:24px;padding-top:14px;font-size:.76rem;color:#9fb0a5}
+
+.cta-day{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fffef9f2;backdrop-filter:blur(8px);border-top:1px solid var(--line);box-shadow:0 -8px 24px #2f3a3318;transform:translateY(110%);transition:transform .35s}
+.cta-day.hien{transform:none}
+.cta-day div{flex:1;font-size:.78rem;line-height:1.2}
+.cta-day b{display:block;font-family:var(--tron);font-size:1.25rem;color:var(--xanh-dam)}
+.cta-day .btn{min-height:44px;padding:10px 18px}
+.zalo{position:fixed;right:14px;bottom:86px;z-index:46;width:54px;height:54px;border-radius:50%;background:#0f6ad8;color:#fff;display:grid;place-items:center;font-weight:800;font-size:.72rem;text-decoration:none;border:3px solid #fff;box-shadow:0 10px 22px #0f6ad84d}
+
+@media (min-width:720px){
+  .so-vo{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .loai-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .goi-grid,.dg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ft{grid-template-columns:2fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  section{padding:88px 0}
+  .menu{display:flex}
+  .hero-grid{grid-template-columns:1fr 1fr;gap:44px}
+  .tuoi-grid{grid-template-columns:1.25fr .75fr;align-items:center}
+  .so-vo{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .form-grid{grid-template-columns:.85fr 1.15fr;gap:44px}
+  .cta-day{display:none}
+  .zalo{bottom:24px}
+  footer{padding-bottom:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 0 · HEADER -->
+<header>
+  <div class="km">🌱 Tuần lễ cây xinh: tặng sỏi màu cho mọi đơn — còn <b id="kmDem">--:--:--</b> <!-- SỬA: khuyến mãi --></div>
+  <div class="wrap nav">
+    <a href="#hero" class="logo" aria-label="Mầm Xinh — về đầu trang">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 22h20l-3 14H13z" fill="#e9d8c4" stroke="#d6bfa3"/><path d="M20 22c-8-2-10-9-8-14 5 1 8 6 8 14z" fill="#7fb69e"/><path d="M20 22c8-2 10-9 8-14-5 1-8 6-8 14z" fill="#4f8f74"/><path d="M20 22c-1-6 0-11 0-15" stroke="#f2a7a0" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="16.5" cy="28" r="1.2" fill="#7a5a43"/><circle cx="23.5" cy="28" r="1.2" fill="#7a5a43"/><path d="M18 31q2 1.6 4 0" stroke="#7a5a43" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg>
+      <span><b>MẦM XINH</b><small>sen đá chậu gốm mini</small></span>
+    </a>
+    <nav class="menu" aria-label="Mục chính">
+      <a href="#tuoi-roi-mua">Tưới thử</a><a href="#nhat-ky">Nhật ký</a><a href="#sau-loai">6 loại</a><a href="#bang-goi">Bảng giá</a><a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+    <a href="#dat-hang" class="btn">Đặt ngay</a>
+  </div>
+</header>
+
+<!-- 1 · HERO -->
+<section id="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="nhan">🪴 Chậu gốm 7cm · có sỏi trang trí</span>
+      <h1>Một bé sen đá cho <span>góc bàn học</span> bớt trống trải</h1>
+      <p class="lead">Sen đá chậu gốm mini vẽ mặt cười, nhỏ bằng lòng bàn tay, ít phải tưới. Đặt cạnh hộp bút, bên máy tính hay bậu cửa sổ lớp học đều xinh.</p>
+      <div class="gia"><s>65.000đ</s><strong>45.000đ</strong><em>/ chậu</em></div>
+      <div class="hero-cta">
+        <a href="#tuoi-roi-mua" class="btn btn-hong nhip">Tưới thử một bé</a>
+        <a href="#bang-goi" class="btn btn-vien">Xem combo</a>
+      </div>
+      <div class="huy">
+        <div><svg viewBox="0 0 32 32" fill="none" stroke="#4f8f74" stroke-width="2" stroke-linecap="round"><path d="M16 4c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/></svg>Tưới 5–7 ngày/lần</div>
+        <div><svg viewBox="0 0 32 32" fill="none" stroke="#4f8f74" stroke-width="2" stroke-linecap="round"><path d="M9 14h14l-2 13H11z"/><path d="M8 14h16"/><circle cx="13" cy="19" r="1" fill="#4f8f74"/><circle cx="19" cy="19" r="1" fill="#4f8f74"/></svg>Chậu gốm mặt cười</div>
+        <div><svg viewBox="0 0 32 32" fill="none" stroke="#4f8f74" stroke-width="2" stroke-linecap="round"><rect x="5" y="9" width="22" height="15" rx="3"/><path d="M5 14h22M11 9V6h10v3"/></svg>Hộp giấy chống đổ</div>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <svg id="heroSvg" viewBox="0 0 540 460" role="img" aria-label="Ba chậu sen đá gốm vẽ mặt cười trên bậu cửa sổ lớp học, cạnh bình xịt nước">
+        <defs>
+          <linearGradient id="hTroi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe8f3"/><stop offset="1" stop-color="#fdf6dc"/></linearGradient>
+          <linearGradient id="gLa" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4f8f74"/><stop offset=".6" stop-color="#7fb69e"/><stop offset="1" stop-color="#a9d4bf"/></linearGradient>
+          <linearGradient id="gLaNau" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7d6a5a"/><stop offset="1" stop-color="#b79a86"/></linearGradient>
+          <linearGradient id="gLaTim" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8d86a8"/><stop offset="1" stop-color="#c9c0de"/></linearGradient>
+          <linearGradient id="gLaXanh" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3f8a7a"/><stop offset="1" stop-color="#9fd6c6"/></linearGradient>
+          <linearGradient id="gHong" x1="0" y1="1" x2="0" y2="0"><stop offset=".5" stop-color="#f2a7a0" stop-opacity="0"/><stop offset="1" stop-color="#ee8f86" stop-opacity=".95"/></linearGradient>
+          <linearGradient id="gGom" x1="0" x2="1"><stop offset="0" stop-color="#dcc7ae"/><stop offset=".45" stop-color="#f1e4d3"/><stop offset="1" stop-color="#cfb89c"/></linearGradient>
+          <linearGradient id="gGomHong" x1="0" x2="1"><stop offset="0" stop-color="#eeb3aa"/><stop offset=".45" stop-color="#fbd3cc"/><stop offset="1" stop-color="#e39d93"/></linearGradient>
+          <linearGradient id="gGomXanh" x1="0" x2="1"><stop offset="0" stop-color="#a9cbb9"/><stop offset=".45" stop-color="#d4eadf"/><stop offset="1" stop-color="#94bba6"/></linearGradient>
+        </defs>
+        <!-- cửa sổ lớp học -->
+        <rect x="40" y="10" width="460" height="330" rx="14" fill="#efe5d2"/>
+        <rect x="58" y="28" width="424" height="296" rx="6" fill="url(#hTroi)"/>
+        <circle cx="400" cy="90" r="38" fill="#fff1b8"/><circle cx="400" cy="90" r="54" fill="#fff1b8" opacity=".35"/>
+        <g fill="#b9dcc6"><circle cx="110" cy="250" r="50"/><circle cx="170" cy="230" r="44"/><circle cx="140" cy="200" r="38"/></g>
+        <rect x="134" y="250" width="12" height="80" fill="#9b7a5f"/>
+        <g fill="#fff" opacity=".85"><ellipse cx="200" cy="80" rx="40" ry="14"/><ellipse cx="228" cy="70" rx="26" ry="14"/></g>
+        <rect x="266" y="28" width="10" height="296" fill="#efe5d2"/><rect x="58" y="170" width="424" height="9" fill="#efe5d2"/>
+        <!-- bậu cửa -->
+        <rect x="16" y="330" width="508" height="26" rx="6" fill="#d6bfa3"/>
+        <rect x="16" y="352" width="508" height="10" rx="4" fill="#bfa587"/>
+        <rect x="0" y="362" width="540" height="98" fill="#f6efe1"/>
+        <!-- 3 chậu (cây vẽ bằng JS) -->
+        <g id="heroChau"></g>
+        <!-- bình xịt -->
+        <g transform="translate(456 250)">
+          <rect x="-18" y="20" width="40" height="62" rx="12" fill="#cfe6f2" stroke="#9cc5e0" stroke-width="2"/>
+          <rect x="-12" y="36" width="28" height="40" rx="8" fill="#9cc5e0" opacity=".5"/>
+          <rect x="-6" y="6" width="16" height="16" rx="3" fill="#f2a7a0"/>
+          <path d="M-6 8 h-16 v6 h16z" fill="#e07f76"/>
+          <path d="M8 10 q10 4 8 16" stroke="#e07f76" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <g fill="#9cc5e0"><circle cx="-30" cy="6" r="2.5"/><circle cx="-38" cy="14" r="2"/><circle cx="-36" cy="2" r="1.8"/></g>
+        </g>
+        <!-- sổ & bút -->
+        <g transform="translate(40 384) rotate(-4)"><rect width="150" height="56" rx="5" fill="#fffef6" stroke="#e6dfcf"/><rect width="14" height="56" fill="#f2a7a0"/><path d="M26 18h100M26 30h100M26 42h70" stroke="#9cc5e066" stroke-width="2"/></g>
+        <g transform="translate(220 418) rotate(-12)"><rect width="110" height="10" rx="5" fill="#f6c453"/><path d="M110 0 l14 5 -14 5z" fill="#e9d8c4"/></g>
+      </svg>
+      <div class="bong-chu">“Ngày 1: con chào chủ nhân!”</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · TƯỚI RỒI MỚI ĐƯỢC MUA (điểm nhấn) -->
+<section id="tuoi-roi-mua">
+  <div class="wrap">
+    <div class="giua">
+      <span class="nhan">Thử chăm trước khi rước</span>
+      <h2 class="h2">Tưới rồi mới được mua</h2>
+      <p class="lead">Bé sen đá này còn bé xíu. <b>Bấm hoặc kéo bình tưới</b> tới chậu để tưới cho bé lớn. Nhớ tưới từ từ thôi nha, bé không thích bị “tắm” đâu!</p>
+    </div>
+    <div class="tuoi-grid">
+      <div class="canh" id="sdCanh">
+        <span class="goi-y-keo" id="sdGoiY">👆 Bấm hoặc kéo bình tưới</span>
+        <div class="bong-sac" id="sdBongSac" role="status" aria-live="assertive">Sen đá ghét bị tưới nhiều đó!<small id="sdCho">Chờ 3 giây cho bé thở…</small></div>
+        <svg id="sdSvg" viewBox="0 0 400 340" aria-label="Chậu sen đá nhỏ trên bậu cửa và bình tưới">
+          <defs>
+            <linearGradient id="sTroi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9eef6"/><stop offset="1" stop-color="#fdf8e4"/></linearGradient>
+            <radialGradient id="sDat" cx=".5" cy=".4"><stop offset="0" stop-color="#8d6a50"/><stop offset="1" stop-color="#6a4c37"/></radialGradient>
+          </defs>
+          <!-- nền cửa sổ -->
+          <rect x="0" y="0" width="400" height="340" fill="#fbfaf3"/>
+          <rect x="22" y="16" width="356" height="262" rx="10" fill="#efe5d2"/>
+          <rect x="36" y="30" width="328" height="236" rx="5" fill="url(#sTroi)"/>
+          <circle cx="310" cy="78" r="28" fill="#fff1b8"/>
+          <g fill="#c6e3d1"><circle cx="70" cy="230" r="36"/><circle cx="110" cy="216" r="30"/></g>
+          <g fill="#fff"><ellipse cx="140" cy="70" rx="30" ry="10"/><ellipse cx="162" cy="62" rx="18" ry="10"/></g>
+          <rect x="196" y="30" width="8" height="236" fill="#efe5d2"/>
+          <rect x="10" y="276" width="380" height="20" rx="5" fill="#d6bfa3"/>
+          <rect x="10" y="292" width="380" height="8" rx="3" fill="#bfa587"/>
+          <!-- chậu -->
+          <ellipse cx="200" cy="300" rx="54" ry="6" fill="#00000018"/>
+          <path d="M152 236 H248 L238 296 Q237 300 232 300 H168 Q163 300 162 296 Z" fill="url(#gGom)"/>
+          <rect x="146" y="226" width="108" height="16" rx="7" fill="#efe2d0" stroke="#d6bfa3" stroke-width="1.5"/>
+          <ellipse id="sdDat" cx="200" cy="230" rx="49" ry="6" fill="url(#sDat)"/>
+          <g fill="#e6dfcf"><circle cx="172" cy="230" r="3.2"/><circle cx="182" cy="232" r="2.6" fill="#f2a7a0"/><circle cx="222" cy="231" r="3" fill="#cfe6f2"/><circle cx="232" cy="229" r="2.4"/></g>
+          <!-- mặt chậu -->
+          <g class="mat">
+            <g class="mat-thuong" style="transition:opacity .3s"><circle cx="186" cy="262" r="3.4" fill="#7a5a43"/><circle cx="214" cy="262" r="3.4" fill="#7a5a43"/><path d="M193 272 q7 6 14 0" stroke="#7a5a43" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+            <g class="mat-sac" style="transition:opacity .3s" stroke="#7a5a43" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M181 258 l9 6 M181 266 l9-6"/><path d="M219 258 l-9 6 M219 266 l-9-6"/><ellipse cx="200" cy="276" rx="5" ry="4" fill="#7a5a43"/></g>
+            <g class="mat-vui" style="transition:opacity .3s" stroke="#7a5a43" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M181 264 q5 -7 10 0"/><path d="M209 264 q5 -7 10 0"/><path d="M190 270 q10 10 20 0" fill="#e07f76"/></g>
+            <ellipse cx="176" cy="272" rx="6" ry="3.5" fill="#f2a7a0" opacity=".7"/><ellipse cx="224" cy="272" rx="6" ry="3.5" fill="#f2a7a0" opacity=".7"/>
+          </g>
+          <!-- cây: lá + hoa (vẽ bằng JS) -->
+          <g id="sdCay">
+            <g id="sdLa"></g>
+            <g id="sdHoaWrap">
+              <path id="sdCuongHoa" d="M2 -30 C4 -60 12 -90 20 -118" stroke="#6aa58a" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-dasharray="100" stroke-dashoffset="100"/>
+              <g transform="translate(20 -120) scale(1.25)"><g id="sdHoa">
+                <g fill="#f2a7a0" stroke="#e07f76" stroke-width="1"><ellipse cx="0" cy="-8" rx="5" ry="8"/><ellipse cx="0" cy="-8" rx="5" ry="8" transform="rotate(72)"/><ellipse cx="0" cy="-8" rx="5" ry="8" transform="rotate(144)"/><ellipse cx="0" cy="-8" rx="5" ry="8" transform="rotate(216)"/><ellipse cx="0" cy="-8" rx="5" ry="8" transform="rotate(288)"/></g>
+                <circle r="4.5" fill="#f6c453"/>
+              </g></g>
+            </g>
+          </g>
+          <!-- lấp lánh khi nở -->
+          <g id="sdLapLanh" opacity="0" fill="#f6c453"><path d="M150 140 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/><path d="M262 120 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/><path d="M246 180 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/></g>
+          <!-- giọt nước -->
+          <g id="sdGiot"></g>
+          <!-- bình tưới (kéo được) -->
+          <g id="sdBinh" tabindex="0" role="button" aria-label="Bình tưới: bấm hoặc kéo tới chậu để tưới">
+            <g id="sdBinhXoay">
+              <rect x="-60" y="-60" width="130" height="110" fill="transparent"/>
+              <path d="M-26 0 L-70 -30" stroke="#e07f76" stroke-width="9" stroke-linecap="round"/>
+              <path d="M-26 0 L-70 -30" stroke="#f2a7a0" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="-74" cy="-33" rx="9" ry="6" transform="rotate(-34 -74 -33)" fill="#e07f76"/>
+              <path d="M18 -26 C46 -30 50 10 26 14" stroke="#e07f76" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <rect class="vien-binh" x="-32" y="-28" width="58" height="52" rx="16" fill="#f2a7a0" stroke="#e07f76" stroke-width="2"/>
+              <rect x="-24" y="-20" width="14" height="36" rx="7" fill="#fff" opacity=".35"/>
+              <ellipse cx="-3" cy="-28" rx="22" ry="5" fill="#e07f76"/>
+              <path d="M-12 2 q3 -6 6 0 q3 -6 6 0 l-6 7z" fill="#fff" opacity=".9"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="bang-tuoi">
+        <div class="giai-doan" id="sdGiaiDoan" aria-label="Các giai đoạn lớn">
+          <span class="dat">Mầm</span><span>Thêm lá</span><span>Lá căng</span><span>Ửng hồng</span><span>Nở hoa</span>
+        </div>
+        <div class="yeu-thuong">
+          <label>Độ yêu thương <b id="sdPhanTram">0%</b></label>
+          <div class="thanh" role="progressbar" aria-label="Độ yêu thương" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sdThanh"><i id="sdThanhI"></i></div>
+        </div>
+        <p class="loi-cay" id="sdLoiCay">“Con còn bé xíu à… cho con xin ngụm nước đi!”</p>
+        <button type="button" class="btn btn-hong" id="sdMua" disabled>
+          <svg class="o-khoa" id="sdIconKhoa" viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="9" rx="2" fill="currentColor"/><path d="M6.5 9V6.5a3.5 3.5 0 0 1 7 0V9" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <span id="sdMuaChu">Đặt hàng · Cây chưa đủ lớn</span>
+        </button>
+        <button type="button" id="sdVoi">Tôi vội, cho mua luôn</button>
+        <p class="meo">Mẹo thật: sen đá thích đất khô ráo — ở nhà bạn chỉ cần tưới khi đất khô hẳn.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · NHẬT KÝ TRỒNG CÂY -->
+<section id="nhat-ky">
+  <div class="wrap">
+    <div class="giua">
+      <span class="nhan">Trang vở của một bạn lớp 8</span>
+      <h2 class="h2">Nhật ký trồng cây</h2>
+      <p class="lead">Ghi chép vui của một bạn học sinh khi rước bé sen đá về bàn học. (Câu chuyện minh hoạ)</p>
+    </div>
+    <div class="so-vo">
+      <article class="trang-vo reveal"><svg class="hinh" viewBox="0 0 84 84" data-cay="1"></svg><h3>Ngày 1</h3><p>Bé về tới nơi, hộp giấy không đổ tí đất nào. Đặt tên là <span class="ky">“Bé Mập”</span>. Chưa tưới vì shop dặn để bé nghỉ 1–2 ngày cho quen chỗ.</p></article>
+      <article class="trang-vo reveal"><svg class="hinh" viewBox="0 0 84 84" data-cay="2"></svg><h3>Ngày 3</h3><p>Tưới lần đầu bằng bình xịt nhỏ, xịt quanh gốc chứ không xịt lên lá. Bé Mập vẫn đứng nghiêm như lớp trưởng.</p></article>
+      <article class="trang-vo reveal"><svg class="hinh" viewBox="0 0 84 84" data-cay="3"></svg><h3>Ngày 7</h3><p>Dời bé ra bậu cửa sổ lớp học có nắng sớm. Đầu lá hơi ửng hồng, nhìn như đang ngại. Cả bàn xin ngắm.</p></article>
+      <article class="trang-vo reveal"><svg class="hinh" viewBox="0 0 84 84" data-cay="4"></svg><h3>Ngày 30</h3><p>Bé ra thêm vài lá non ở giữa! Mỗi tuần tưới một lần, còn lại chỉ cần nhìn và nói chuyện. Học bài đỡ chán hơn hẳn.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · 6 LOẠI SEN ĐÁ -->
+<section id="sau-loai">
+  <div class="wrap">
+    <div class="giua">
+      <span class="nhan">Chọn bé hợp tính</span>
+      <h2 class="h2">6 loại sen đá dễ thương</h2>
+      <p class="lead">Màu lá có thể đậm nhạt khác nhau theo ánh nắng — mỗi bé là một phiên bản riêng.</p>
+    </div>
+    <div class="loai-grid" id="loaiGrid">
+      <article class="loai reveal" data-loai="hong"><svg viewBox="0 0 150 130"></svg><h3>Hồng Phấn</h3><p>Lá xanh nhạt, đầu lá ửng hồng khi có nắng.</p><span class="chip">Dễ chăm nhất</span></article>
+      <article class="loai reveal" data-loai="nau"><svg viewBox="0 0 150 130"></svg><h3>Nâu Sô-cô-la</h3><p>Lá dày màu nâu ấm, nhìn là thấy “ngọt”.</p><span class="chip">Chịu nắng tốt</span></article>
+      <article class="loai reveal" data-loai="xanh"><svg viewBox="0 0 150 130"></svg><h3>Xanh Ngọc</h3><p>Lá tròn mập xếp như bông hoa hồng xanh.</p><span class="chip">Hợp bàn làm việc</span></article>
+      <article class="loai reveal" data-loai="tim"><svg viewBox="0 0 150 130"></svg><h3>Tím Khói</h3><p>Lá phủ phấn tím xám, rất “nghệ”.</p><span class="chip">Hợp làm quà</span></article>
+      <article class="loai reveal" data-loai="nhon"><svg viewBox="0 0 150 130"></svg><h3>Móng Rồng</h3><p>Lá nhọn dài, mạnh mẽ, ít khi đòi nước.</p><span class="chip">Cho bạn hay quên</span></article>
+      <article class="loai reveal" data-loai="tron"><svg viewBox="0 0 150 130"></svg><h3>Bánh Bao</h3><p>Lá ngắn tròn núc ních, cưng muốn xỉu.</p><span class="chip">Được chọn nhiều</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · BẢNG 3 GÓI -->
+<section id="bang-goi">
+  <div class="wrap">
+    <div class="giua">
+      <span class="nhan">Bảng giá</span>
+      <h2 class="h2">1 bé hay cả một khu vườn nhỏ?</h2>
+      <p class="lead">Mỗi chậu đều có sỏi trang trí, đất trộn sẵn và thẻ hướng dẫn chăm. <!-- SỬA: giá các gói --></p>
+    </div>
+    <div class="goi-grid">
+      <div class="goi reveal">
+        <div class="minh"><svg viewBox="0 0 80 96" data-goi-minh="1"></svg></div>
+        <h3>1 chậu</h3><span class="phu">Chọn 1 trong 6 loại</span>
+        <div class="gia-goi"><s>65.000đ</s><b>45.000đ</b></div>
+        <ul><li>Chậu gốm 7cm vẽ mặt cười</li><li>Sỏi trang trí 3 màu</li><li>Thẻ hướng dẫn chăm cây</li></ul>
+        <a href="#dat-hang" class="btn btn-vien" data-goi="1">Chọn 1 chậu</a>
+      </div>
+      <div class="goi noi reveal">
+        <span class="the">Hay mua làm quà</span>
+        <div class="minh"><svg viewBox="0 0 200 96" data-goi-minh="3"></svg></div>
+        <h3>Bộ 3 chậu</h3><span class="phu">3 loại khác nhau</span>
+        <div class="gia-goi"><s>195.000đ</s><b>119.000đ</b></div>
+        <ul><li>3 bé khác màu, khác dáng</li><li>Hộp quà giấy kraft có quai</li><li>Thiệp viết lời chúc</li></ul>
+        <a href="#dat-hang" class="btn" data-goi="3">Chọn bộ 3 chậu</a>
+      </div>
+      <div class="goi reveal">
+        <div class="minh"><svg viewBox="0 0 260 96" data-goi-minh="6"></svg></div>
+        <h3>Góc bàn học 6 chậu</h3><span class="phu">Đủ 6 loại + khay gỗ</span>
+        <div class="gia-goi"><s>390.000đ</s><b>219.000đ</b></div>
+        <ul><li>Trọn bộ 6 loại sen đá</li><li>Khay gỗ thông đặt vừa bàn học</li><li>Bình xịt nước mini</li></ul>
+        <a href="#dat-hang" class="btn btn-vien" data-goi="6">Chọn góc 6 chậu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · ĐÁNH GIÁ -->
+<section id="danh-gia">
+  <div class="wrap">
+    <div class="giua">
+      <span class="nhan">Góc khoe cây</span>
+      <h2 class="h2">Bé đã về nhà mới</h2>
+      <span class="mau-nd">Nội dung mẫu</span>
+    </div>
+    <div class="dg-grid">
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Mua bộ 3 chậu tặng hai đứa bạn thân, mỗi đứa một bé. Mặt cười trên chậu dễ thương xỉu.”</p><div class="ai"><i style="background:#7fb69e">L</i><div><b>Bạn Linh</b><small>Học sinh lớp 9 · Nội dung mẫu</small></div></div></div>
+      <div class="dg reveal"><div class="sao">★★★★★</div><p>“Đặt góc 6 chậu cho bàn làm việc, khay gỗ vừa khít. Giao trong hộp giấy, không đổ đất.”</p><div class="ai"><i style="background:#e07f76">M</i><div><b>Anh Minh</b><small>Nhân viên văn phòng · Nội dung mẫu</small></div></div></div>
+      <div class="dg reveal"><div class="sao">★★★★☆</div><p>“Con gái tưới thử trên landing tới lúc cây nở hoa mới chịu bấm mua. Thẻ hướng dẫn ghi rõ, dễ làm theo.”</p><div class="ai"><i style="background:#7a5a43">T</i><div><b>Chị Trang</b><small>Phụ huynh · Nội dung mẫu</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · CÂU HỎI THƯỜNG GẶP -->
+<section id="hoi-dap">
+  <div class="wrap">
+    <div class="giua"><span class="nhan">Hỏi nhanh</span><h2 class="h2">Câu hỏi thường gặp</h2></div>
+    <div class="faq">
+      <details open><summary>Mấy ngày tưới một lần?</summary><p>Thường 5–7 ngày một lần, tưới khi đất đã khô hẳn. Trời nồm ẩm thì giãn ra lâu hơn. Tưới quanh gốc, tránh để nước đọng trên lá. (Đúng như bé trên landing: tưới nhiều là bé “sặc” đó!)</p></details>
+      <details><summary>Để trong phòng, phòng máy lạnh được không?</summary><p>Được, miễn có chỗ sáng như cạnh cửa sổ. Mỗi tuần cho bé ra chỗ có nắng sớm vài tiếng để lá giữ màu đẹp và không bị vươn dài.</p></details>
+      <details><summary>Cây có giống y hình không?</summary><p>Hình trên landing là minh hoạ. Cây thật là cây sống nên kích thước, màu lá có thể khác một chút; shop chọn bé khoẻ, lá đều trước khi gửi.</p></details>
+      <details><summary>Giao xa có bị dập lá không?</summary><p>Mỗi chậu được cố định trong hộp giấy có vách ngăn, đất được phủ sỏi để không đổ. Nếu bé bị gãy dập khi nhận, chụp ảnh gửi shop để được đổi bé khác. <!-- SỬA: chính sách đổi --></p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · FORM ĐẶT HÀNG -->
+<section id="dat-hang">
+  <div class="wrap form-grid">
+    <div class="reveal">
+      <span class="nhan">Rước bé về</span>
+      <h2 class="h2">Điền thông tin, bé lên đường</h2>
+      <p class="lead">Shop gọi xác nhận đơn trước khi đóng hộp. Thanh toán khi nhận hàng.</p>
+      <p style="font-weight:700;margin:14px 0 0">Quà sỏi màu còn trong:</p>
+      <div class="dem"><div><b id="dGio">00</b><small>giờ</small></div><div><b id="dPhut">00</b><small>phút</small></div><div><b id="dGiay">00</b><small>giây</small></div></div>
+    </div>
+    <div class="reveal">
+      <form class="don" id="formDon" novalidate>
+        <div class="truong" id="tHoTen"><label for="hoTen">Họ và tên</label><input id="hoTen" name="hoTen" autocomplete="name" placeholder="Trần Thị Mai"><span class="bao-loi">Bạn nhập họ tên giúp shop nhé.</span></div>
+        <div class="truong" id="tSdt"><label for="sdt">Số điện thoại</label><input id="sdt" name="sdt" type="tel" inputmode="numeric" autocomplete="tel" placeholder="0987654321"><span class="bao-loi">Số điện thoại gồm 10 số, bắt đầu bằng 0.</span></div>
+        <div class="truong" id="tDiaChi"><label for="diaChi">Địa chỉ nhận hàng</label><textarea id="diaChi" name="diaChi" rows="2" autocomplete="street-address" placeholder="Số nhà, đường, phường/xã, tỉnh/thành"></textarea><span class="bao-loi">Bạn nhập địa chỉ đầy đủ giúp shop nhé.</span></div>
+        <div class="truong"><label for="goi">Gói</label><select id="goi" name="goi"><option value="1" data-gia="45000">1 chậu — 45.000đ</option><option value="3" data-gia="119000">Bộ 3 chậu — 119.000đ</option><option value="6" data-gia="219000">Góc bàn học 6 chậu — 219.000đ</option></select></div>
+        <div class="truong"><label for="loai">Loại thích nhất</label><select id="loai" name="loai"><option>Hồng Phấn</option><option>Nâu Sô-cô-la</option><option>Xanh Ngọc</option><option>Tím Khói</option><option>Móng Rồng</option><option>Bánh Bao</option><option>Để shop chọn giúp</option></select></div>
+        <div class="truong"><label for="ghiChu">Ghi chú (không bắt buộc)</label><input id="ghiChu" name="ghiChu" placeholder="Ví dụ: gói quà, viết thiệp tặng bạn"></div>
+        <div class="tong"><span>Tạm tính</span><b id="tamTinh">45.000đ</b></div>
+        <button type="submit" class="btn btn-hong" style="width:100%">Gửi đơn rước bé</button>
+      </form>
+      <div class="thanh-cong" id="thanhCong" role="status">
+        <svg viewBox="0 0 110 110" aria-hidden="true"><path d="M30 64h50l-6 36H36z" fill="#e9d8c4" stroke="#d6bfa3" stroke-width="2"/><path d="M55 64c-14-4-20-18-16-30 10 3 16 13 16 30z" fill="#7fb69e"/><path d="M55 64c14-4 20-18 16-30-10 3-16 13-16 30z" fill="#4f8f74"/><path d="M55 62c-2-12 0-22 0-30" stroke="#f2a7a0" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M45 78q2.5-4 5 0M60 78q2.5-4 5 0" stroke="#7a5a43" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M50 86q5 5 10 0" stroke="#7a5a43" stroke-width="2" fill="#e07f76" stroke-linecap="round"/><circle cx="55" cy="22" r="7" fill="#f2a7a0"/><circle cx="55" cy="22" r="3" fill="#f6c453"/></svg>
+        <h3>Đặt hàng thành công</h3>
+        <p id="thanhCongChu">Shop sẽ gọi xác nhận sớm. Bé đang chuẩn bị hành lý!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><h4>MẦM XINH</h4><p>Sen đá chậu gốm mini cho bàn học, bàn làm việc. Thương hiệu hư cấu dùng cho landing mẫu. <!-- SỬA: thông tin shop --></p><p>Hotline/Zalo: 0900 000 000 · 8h–21h</p></div>
+      <div><h4>Chính sách</h4><ul><li><a href="#hoi-dap">Đổi bé khác nếu dập gãy khi nhận</a></li><li><a href="#hoi-dap">Kiểm tra hàng khi nhận</a></li><li><a href="#hoi-dap">Bảo mật thông tin</a></li></ul></div>
+      <div><h4>Mua nhanh</h4><ul><li><a href="#tuoi-roi-mua">Tưới thử</a></li><li><a href="#bang-goi">Bảng giá</a></li><li><a href="#dat-hang">Đặt hàng</a></li></ul></div>
+    </div>
+    <div class="bq">© 2026 Mầm Xinh · Hình minh hoạ vẽ bằng mã, không phải ảnh chụp cây thật.</div>
+  </div>
+</footer>
+
+<div class="cta-day" id="ctaDay"><div>Sen đá chậu gốm mini<b>45.000đ</b></div><a href="#dat-hang" class="btn btn-hong">Đặt ngay</a></div>
+<!-- SỬA: số Zalo -->
+<a class="zalo" href="https://zalo.me/0900000000" target="_blank" rel="noopener" aria-label="Nhắn Zalo cho shop">Zalo</a>
+
+<script>
+(function(){
+  "use strict";
+  var giam = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function(id){ return document.getElementById(id); };
+  var NS = "http://www.w3.org/2000/svg";
+  var dinhDang = function(n){ return n.toLocaleString("vi-VN"); };
+  function tao(ten, thuocTinh, cha){ var e = document.createElementNS(NS, ten); for (var k in thuocTinh) e.setAttribute(k, thuocTinh[k]); if (cha) cha.appendChild(e); return e; }
+  function duongLa(l, w){ return "M0 0 C" + w + " " + (-l*.25) + " " + (w*.85) + " " + (-l*.85) + " 0 " + (-l) + " C" + (-w*.85) + " " + (-l*.85) + " " + (-w) + " " + (-l*.25) + " 0 0Z"; }
+
+  /* ---------- Vẽ cây nhỏ (dùng cho hero, nhật ký, 6 loại, gói) ---------- */
+  var KIEU = {
+    hong: {mau:"url(#gLa)", hong:true,  so:9,  l:26, w:11},
+    nau:  {mau:"url(#gLaNau)", hong:false, so:9, l:24, w:11},
+    xanh: {mau:"url(#gLaXanh)", hong:false, so:11, l:22, w:12},
+    tim:  {mau:"url(#gLaTim)", hong:true, so:9, l:25, w:11},
+    nhon: {mau:"url(#gLa)", hong:false, so:9, l:32, w:7},
+    tron: {mau:"url(#gLaXanh)", hong:true, so:8, l:18, w:12}
+  };
+  function veCay(cha, kieu, tl){
+    var k = KIEU[kieu] || KIEU.hong, n = k.so, g = tao("g", {}, cha);
+    // lớp sau (giữa, cao) → lớp trước (ngoài, thấp)
+    var dsach = [];
+    for (var i = 0; i < n; i++){
+      var t = n === 1 ? 0 : i/(n-1), a = -88 + 176*t, lop = Math.abs(a) < 30 ? 0 : (Math.abs(a) < 62 ? 1 : 2);
+      dsach.push({a:a, lop:lop, l:k.l*(lop===0?1.05:lop===1?.95:.82)*(tl||1), w:k.w*(tl||1)});
+    }
+    dsach.sort(function(x,y){ return x.lop - y.lop; });
+    dsach.forEach(function(d){
+      var la = tao("g", {transform:"rotate(" + d.a.toFixed(1) + ")"}, g);
+      tao("path", {d:duongLa(d.l,d.w), fill:k.mau, stroke:"#00000014", "stroke-width":".6"}, la);
+      if (k.hong) tao("path", {d:duongLa(d.l,d.w), fill:"url(#gHong)"}, la);
+      tao("path", {d:"M0 -2 L0 " + (-d.l*.7).toFixed(1), stroke:"#ffffff40", "stroke-width":"1", fill:"none"}, la);
+    });
+    return g;
+  }
+  function veChau(cha, x, y, s, kieu, mauGom, matVui){
+    var g = tao("g", {transform:"translate(" + x + " " + y + ") scale(" + s + ")"}, cha);
+    tao("ellipse", {cx:0, cy:44, rx:30, ry:4, fill:"#00000016"}, g);
+    tao("path", {d:"M-26 8 H26 L21 40 Q20 44 16 44 H-16 Q-20 44 -21 40 Z", fill:mauGom || "url(#gGom)"}, g);
+    tao("rect", {x:-29, y:0, width:58, height:10, rx:5, fill:"#f4eadc", stroke:"#d6bfa3"}, g);
+    tao("ellipse", {cx:0, cy:3, rx:26, ry:3.5, fill:"#7a5a43"}, g);
+    var cay = veCay(tao("g", {transform:"translate(0 3)"}, g), kieu, 1);
+    var mat = tao("g", {stroke:"#7a5a43", "stroke-width":"1.8", fill:"none", "stroke-linecap":"round"}, g);
+    if (matVui){ tao("path", {d:"M-10 22 q3 -4 6 0 M4 22 q3 -4 6 0"}, mat); }
+    else { tao("circle", {cx:-7, cy:21, r:1.6, fill:"#7a5a43", stroke:"none"}, mat); tao("circle", {cx:7, cy:21, r:1.6, fill:"#7a5a43", stroke:"none"}, mat); }
+    tao("path", {d:"M-4 27 q4 4 8 0"}, mat);
+    tao("ellipse", {cx:-13, cy:27, rx:3.5, ry:2, fill:"#f2a7a0", opacity:".7"}, g);
+    tao("ellipse", {cx:13, cy:27, rx:3.5, ry:2, fill:"#f2a7a0", opacity:".7"}, g);
+    return {g:g, cay:cay};
+  }
+  // Hero: 3 chậu trên bậu cửa
+  var heroG = $("heroChau");
+  veChau(heroG, 130, 262, 1.55, "nau", "url(#gGomXanh)", false);
+  veChau(heroG, 270, 240, 2.0, "hong", "url(#gGom)", true);
+  veChau(heroG, 395, 268, 1.45, "xanh", "url(#gGomHong)", false);
+  // 6 loại
+  document.querySelectorAll("[data-loai]").forEach(function(the, i){
+    var mau = ["url(#gGom)","url(#gGomHong)","url(#gGomXanh)"][i%3];
+    veChau(the.querySelector("svg"), 75, 50, 1.45, the.dataset.loai, mau, i%2===0);
+  });
+  // Gói
+  document.querySelectorAll("[data-goi-minh]").forEach(function(sv){
+    var n = +sv.dataset.goiMinh, ks = ["hong","nau","xanh","tim","nhon","tron"], mau = ["url(#gGom)","url(#gGomHong)","url(#gGomXanh)"];
+    if (n === 6) tao("rect", {x:4, y:84, width:252, height:10, rx:4, fill:"#c9a77f"}, sv);
+    for (var i = 0; i < n; i++) veChau(sv, n===1 ? 40 : (n===3 ? 36 + i*64 : 24 + i*42.4), 40, n===6 ? .78 : 1.05, ks[i], mau[i%3], i%2===0);
+  });
+  // Nhật ký: cây lớn dần qua 4 trang
+  document.querySelectorAll("[data-cay]").forEach(function(sv){
+    var d = +sv.dataset.cay, c = veChau(sv, 42, 30, .95, d >= 3 ? "hong" : "xanh", "url(#gGom)", d === 4);
+    c.cay.setAttribute("transform", "scale(" + [0,.55,.75,.95,1.1][d] + ")");
+  });
+
+  /* ---------- Đếm ngược, hiện dần, CTA đáy ---------- */
+  function dem(){
+    var now = new Date(), c = new Date(now); c.setHours(23,59,59,999);
+    var s = Math.max(0, Math.floor((c-now)/1000)), g = String(Math.floor(s/3600)).padStart(2,"0"), p = String(Math.floor(s%3600/60)).padStart(2,"0"), gi = String(s%60).padStart(2,"0");
+    $("kmDem").textContent = g+":"+p+":"+gi; $("dGio").textContent = g; $("dPhut").textContent = p; $("dGiay").textContent = gi;
+  }
+  dem(); setInterval(dem, 1000);
+  var revs = document.querySelectorAll(".reveal");
+  if (giam || !("IntersectionObserver" in window)) revs.forEach(function(e){ e.classList.add("in"); });
+  else { var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {threshold:.12}); revs.forEach(function(e){ io.observe(e); }); }
+  var cta = $("ctaDay");
+  window.addEventListener("scroll", function(){ cta.classList.toggle("hien", window.scrollY > 520); }, {passive:true});
+
+  /* =========================================================
+     ĐIỂM NHẤN: TƯỚI RỒI MỚI ĐƯỢC MUA
+     ========================================================= */
+  var svg = $("sdSvg"), canh = $("sdCanh"), binh = $("sdBinh"), binhXoay = $("sdBinhXoay"), cayG = $("sdCay"), laG = $("sdLa"), giotG = $("sdGiot");
+  var CAY_X = 200, DAT_Y = 230;
+  var NGHI = {x:318, y:150};            // chỗ bình nằm nghỉ
+  var TUOI = {x:286, y:128};            // chỗ bình nghiêng tưới
+  var VOI = {x:-74, y:-33};             // đầu vòi (toạ độ trong bình)
+  var GOC_TUOI = -32;
+  var BUOC = 12.5;                      // mỗi lần tưới +12.5% → 8 lần nở hoa
+  var yeu = 0, giaiDoan = 0, moKhoa = false, dangSac = false;
+  var lanTuoi = [];                     // mốc thời gian để phát hiện tưới quá tay
+  var binhPos = {x:NGHI.x, y:NGHI.y}, binhGoc = 0;
+  var keo = null, tap = null, giots = [];
+
+  // Lá của cây chính: mỗi lá xuất hiện từ giai đoạn gd
+  var LA = [
+    {a:-6,  l:30, w:12, gd:0}, {a:-30, l:28, w:12, gd:0}, {a:26, l:28, w:12, gd:0},
+    {a:-52, l:32, w:14, gd:1}, {a:50, l:32, w:14, gd:1}, {a:10, l:26, w:11, gd:1},
+    {a:-78, l:34, w:15, gd:2}, {a:76, l:34, w:15, gd:2}, {a:-18, l:22, w:10, gd:2}, {a:18, l:22, w:10, gd:2},
+    {a:-100, l:28, w:13, gd:2}, {a:100, l:28, w:13, gd:2}
+  ];
+  LA.forEach(function(d){ d.l = Math.round(d.l*1.42); d.w = Math.round(d.w*1.22); });
+  var laEls = LA.map(function(d){
+    var ngoai = tao("g", {transform:"rotate(" + d.a + ")"}, laG);
+    var trong = tao("g", {"class":"la"}, ngoai);
+    trong.style.transform = "scale(0)";
+    tao("path", {d:duongLa(d.l, d.w), fill:"url(#gLa)", stroke:"#2f6b5222", "stroke-width":".8"}, trong);
+    var h = tao("path", {d:duongLa(d.l, d.w), fill:"url(#gHong)", "class":"la-hong", opacity:"0"}, trong);
+    tao("path", {d:"M0 -3 L0 " + (-d.l*.7), stroke:"#ffffff50", "stroke-width":"1.2", fill:"none", "stroke-linecap":"round"}, trong);
+    return {d:d, trong:trong, hong:h};
+  });
+
+  var LOI = [
+    "“Con còn bé xíu à… cho con xin ngụm nước đi!”",
+    "“Ơ, con mọc thêm lá rồi nè! Tưới tiếp đi chủ nhân!”",
+    "“Lá con căng mọng chưa? Nắng sớm là con mê lắm.”",
+    "“Đầu lá con ửng hồng rồi… ngại ghê!”",
+    "“Con nở hoa rồi! Rước con về bàn học nha!”"
+  ];
+  function veGiaiDoan(){
+    var tl = [.5, .72, 1, 1.02, 1.06][giaiDoan], cang = giaiDoan >= 2 ? 1.16 : 1;
+    laEls.forEach(function(e){
+      e.trong.style.transform = e.d.gd <= giaiDoan ? "scale(" + (tl*cang).toFixed(3) + "," + tl.toFixed(3) + ")" : "scale(0)";
+      e.hong.setAttribute("opacity", giaiDoan >= 3 ? "1" : "0");
+    });
+    $("sdCuongHoa").setAttribute("stroke-dashoffset", giaiDoan >= 4 ? "0" : "100");
+    svg.classList.toggle("no", giaiDoan >= 4);
+    $("sdLapLanh").setAttribute("opacity", giaiDoan >= 4 ? "1" : "0");
+    document.querySelectorAll("#sdGiaiDoan span").forEach(function(s, i){ s.classList.toggle("dat", i <= giaiDoan); });
+    $("sdLoiCay").textContent = LOI[giaiDoan];
+    $("sdPhanTram").textContent = Math.round(yeu) + "%";
+    $("sdThanhI").style.width = yeu + "%";
+    $("sdThanh").setAttribute("aria-valuenow", String(Math.round(yeu)));
+    if (giaiDoan >= 4) moKhoaMua("no");
+  }
+  function moKhoaMua(lyDo){
+    if (moKhoa) return; moKhoa = true;
+    var nut = $("sdMua");
+    nut.disabled = false; nut.classList.add("mo");
+    $("sdIconKhoa").innerHTML = '<path d="M10 17s-6-3.8-6-8a3.2 3.2 0 0 1 6-1.6A3.2 3.2 0 0 1 16 9c0 4.2-6 8-6 8z" fill="currentColor"/>';
+    $("sdMuaChu").textContent = "Rước bé về";
+    if (lyDo === "voi"){ $("sdLoiCay").textContent = "“Ok luôn! Về nhà bạn con lớn tiếp nha.”"; $("sdVoi").style.visibility = "hidden"; }
+    else $("sdVoi").style.visibility = "hidden";
+  }
+
+  function tuoi(){
+    if (dangSac) return;
+    var now = performance.now();
+    lanTuoi = lanTuoi.filter(function(t){ return now - t < 1300; });
+    lanTuoi.push(now);
+    themGiot();
+    if (lanTuoi.length >= 4){ sacNuoc(); return; }   // 4 lần trong 1,3 giây = quá tay
+    if (yeu >= 100) return;
+    yeu = Math.min(100, yeu + BUOC);
+    var gdMoi = yeu >= 100 ? 4 : yeu >= 75 ? 3 : yeu >= 50 ? 2 : yeu >= 25 ? 1 : 0;
+    giaiDoan = gdMoi;
+    veGiaiDoan();
+    if (!giam){ cayG.classList.remove("cay-nay"); void cayG.getBoundingClientRect(); cayG.classList.add("cay-nay"); }
+    $("sdGoiY").style.opacity = "0";
+  }
+  function sacNuoc(){
+    dangSac = true; lanTuoi = [];
+    yeu = Math.max(0, yeu - BUOC/2); veGiaiDoan();
+    canh.classList.add("sac"); binh.classList.add("khoa");
+    keo = null; tap = null;
+    var con = 3; $("sdCho").textContent = "Chờ " + con + " giây cho bé thở…";
+    var hen = setInterval(function(){
+      con--;
+      if (con > 0){ $("sdCho").textContent = "Chờ " + con + " giây cho bé thở…"; return; }
+      clearInterval(hen); dangSac = false; canh.classList.remove("sac"); binh.classList.remove("khoa");
+      $("sdLoiCay").textContent = giaiDoan >= 4 ? LOI[4] : "“Khụ khụ… ổn rồi. Tưới từ từ thôi nha!”";
+    }, 1000);
+  }
+
+  function dauVoi(){
+    var r = binhGoc*Math.PI/180, c = Math.cos(r), s = Math.sin(r);
+    return {x: binhPos.x + VOI.x*c - VOI.y*s, y: binhPos.y + VOI.x*s + VOI.y*c};
+  }
+  function themGiot(){
+    var goc = {x: TUOI.x + VOI.x*Math.cos(GOC_TUOI*Math.PI/180) - VOI.y*Math.sin(GOC_TUOI*Math.PI/180), y: TUOI.y + VOI.x*Math.sin(GOC_TUOI*Math.PI/180) + VOI.y*Math.cos(GOC_TUOI*Math.PI/180)};
+    if (keo) goc = dauVoi();
+    for (var i = 0; i < 5; i++){
+      var el = tao("path", {d:"M0 -6 C3 -1 4 2 0 4 C-4 2 -3 -1 0 -6Z", fill:"#7cc0e8", opacity:".9"}, giotG);
+      giots.push({el:el, x:goc.x + (Math.random()*10-5), y:goc.y + 4, vx:-0.4 + Math.random()*0.8, vy:1 + Math.random(), tre:i*70, t0:performance.now()});
+    }
+  }
+
+  function vaoSvg(e){
+    var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+    var p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    return {x:p.x, y:p.y};
+  }
+  binh.addEventListener("pointerdown", function(e){
+    if (dangSac) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    e.preventDefault();
+    try { binh.setPointerCapture(e.pointerId); } catch(_){}
+    var p = vaoSvg(e);
+    keo = {id:e.pointerId, bd:p, lech:{x:binhPos.x - p.x, y:binhPos.y - p.y}, daKeo:false, lanCuoi:0, vaoLuc:0};
+  });
+  // chặn cuộn trang khi ngón tay bắt đầu kéo từ bình tưới
+  binh.addEventListener("touchstart", function(e){ e.preventDefault(); }, {passive:false});
+  binh.addEventListener("pointermove", function(e){
+    if (!keo || e.pointerId !== keo.id) return;
+    var p = vaoSvg(e);
+    if (!keo.daKeo && Math.hypot(p.x - keo.bd.x, p.y - keo.bd.y) > 8) keo.daKeo = true;
+    if (keo.daKeo){
+      binhPos.x = Math.max(60, Math.min(380, p.x + keo.lech.x));
+      binhPos.y = Math.max(40, Math.min(250, p.y + keo.lech.y));
+    }
+  });
+  function thaBinh(e){
+    if (!keo || (e && e.pointerId !== keo.id)) return;
+    var laBam = !keo.daKeo;
+    keo = null;
+    if (laBam) batDauTap(); else tap = {pha:"ve", t0:performance.now(), tu:{x:binhPos.x, y:binhPos.y}};
+  }
+  binh.addEventListener("pointerup", thaBinh);
+  binh.addEventListener("pointercancel", function(e){ if (keo){ keo = null; tap = {pha:"ve", t0:performance.now(), tu:{x:binhPos.x, y:binhPos.y}}; } });
+  binh.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " "){ e.preventDefault(); if (!dangSac) batDauTap(); } });
+
+  function batDauTap(){
+    if (dangSac) return;
+    if (tap && tap.pha === "tuoi"){ tap.t0 = performance.now(); tuoi(); return; }  // bấm dồn khi đang tưới
+    if (tap && tap.pha === "di") return;
+    tap = {pha:"di", t0:performance.now(), tu:{x:binhPos.x, y:binhPos.y}};
+  }
+  function em(k){ return k < .5 ? 2*k*k : 1 - Math.pow(-2*k+2, 2)/2; }
+
+  function vong(now){
+    // điều khiển bình
+    if (keo){
+      var gan = Math.hypot(binhPos.x - TUOI.x, binhPos.y - TUOI.y) < 62;
+      binhGoc += ((gan ? GOC_TUOI : 0) - binhGoc)*.2;
+      if (keo.daKeo && gan && !dangSac){
+        if (!keo.vaoLuc) keo.vaoLuc = now;
+        if (now - keo.vaoLuc > 220 && now - keo.lanCuoi > 650){ keo.lanCuoi = now; tuoi(); }
+      } else keo.vaoLuc = 0;
+    } else if (tap){
+      var dt = now - tap.t0, D = giam ? 1 : 260;
+      if (tap.pha === "di"){
+        var k = Math.min(1, dt/D), e2 = em(k);
+        binhPos.x = tap.tu.x + (TUOI.x - tap.tu.x)*e2; binhPos.y = tap.tu.y + (TUOI.y - tap.tu.y)*e2; binhGoc = GOC_TUOI*e2;
+        if (k >= 1){ tap = {pha:"tuoi", t0:now}; tuoi(); }
+      } else if (tap.pha === "tuoi"){
+        binhPos.x = TUOI.x; binhPos.y = TUOI.y; binhGoc = GOC_TUOI;
+        if (dt > (giam ? 300 : 620)) tap = {pha:"ve", t0:now, tu:{x:binhPos.x, y:binhPos.y}};
+      } else {
+        var k3 = Math.min(1, dt/(giam ? 1 : 380)), e3 = em(k3), g0 = binhGoc;
+        binhPos.x = tap.tu.x + (NGHI.x - tap.tu.x)*e3; binhPos.y = tap.tu.y + (NGHI.y - tap.tu.y)*e3; binhGoc = g0*(1-e3);
+        if (k3 >= 1){ tap = null; binhGoc = 0; }
+      }
+    } else if (dangSac){
+      binhPos.x += (NGHI.x - binhPos.x)*.15; binhPos.y += (NGHI.y - binhPos.y)*.15; binhGoc *= .8;
+    }
+    binh.setAttribute("transform", "translate(" + binhPos.x.toFixed(1) + " " + binhPos.y.toFixed(1) + ")");
+    binhXoay.setAttribute("transform", "rotate(" + binhGoc.toFixed(1) + ")");
+    // giọt nước rơi
+    for (var i = giots.length - 1; i >= 0; i--){
+      var gt = giots[i];
+      if (now - gt.t0 < gt.tre){ gt.el.setAttribute("opacity","0"); continue; }
+      gt.vy += .35; gt.x += gt.vx; gt.y += gt.vy;
+      gt.el.setAttribute("opacity", ".9");
+      gt.el.setAttribute("transform", "translate(" + gt.x.toFixed(1) + " " + gt.y.toFixed(1) + ")");
+      if (gt.y >= DAT_Y - 2 || giam){ gt.el.remove(); giots.splice(i, 1); }
+    }
+    requestAnimationFrame(vong);
+  }
+  requestAnimationFrame(vong);
+  veGiaiDoan();
+
+  $("sdVoi").addEventListener("click", function(){ moKhoaMua("voi"); });
+  $("sdMua").addEventListener("click", function(){
+    if (!moKhoa) return;
+    $("goi").value = "1"; capNhatTong();
+    $("dat-hang").scrollIntoView({behavior: giam ? "auto" : "smooth"});
+    setTimeout(function(){ $("hoTen").focus({preventScroll:true}); }, giam ? 0 : 700);
+  });
+
+  /* ---------- Form đặt hàng ---------- */
+  function capNhatTong(){ $("tamTinh").textContent = dinhDang(+$("goi").selectedOptions[0].dataset.gia) + "đ"; }
+  $("goi").addEventListener("change", capNhatTong);
+  document.querySelectorAll("[data-goi]").forEach(function(a){ a.addEventListener("click", function(){ $("goi").value = a.dataset.goi; capNhatTong(); }); });
+  function loi(id, co){ $(id).classList.toggle("loi", co); return !co; }
+  $("formDon").addEventListener("submit", function(e){
+    e.preventDefault();
+    var ten = $("hoTen").value.trim(), sdt = $("sdt").value.replace(/[\s.-]/g,""), dc = $("diaChi").value.trim();
+    var ok = loi("tHoTen", ten.replace(/[^A-Za-zÀ-ỹ]/g,"").length < 2);
+    ok = loi("tSdt", !/^0\d{9}$/.test(sdt)) && ok;
+    ok = loi("tDiaChi", dc.length < 8) && ok;
+    if (!ok){ var dau = document.querySelector(".truong.loi input, .truong.loi textarea"); if (dau) dau.focus(); return; }
+    var don = {hoTen:ten, sdt:sdt, diaChi:dc, goi:$("goi").value, loai:$("loai").value, ghiChu:$("ghiChu").value.trim(), luc:new Date().toISOString()};
+    // NỐI GOOGLE SHEET: thay dòng dưới bằng fetch(URL_APPS_SCRIPT, {method:"POST", mode:"no-cors", body: JSON.stringify(don)})
+    console.log("Đơn mẫu:", don);
+    $("formDon").style.display = "none";
+    $("thanhCongChu").textContent = "Cảm ơn " + ten + "! Shop sẽ gọi " + sdt + " để xác nhận. Bé " + don.loai + " đang chuẩn bị hành lý!";
+    $("thanhCong").classList.add("hien");
+  });
+  ["hoTen","sdt","diaChi"].forEach(function(id){ $(id).addEventListener("input", function(){ $(id).parentNode.classList.remove("loi"); }); });
+})();
+</script>
+</body>
+</html>
