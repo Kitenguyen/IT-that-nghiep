@@ -77,6 +77,16 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 2027-02-22 che-tang-tu-chon — 6-cho-dang/2027-02-22-tiktok-che-tang-tu-chon/ (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng TikTok 2027-02-24 pho-ganh-gio-mo — 6-cho-dang/2027-02-24-tiktok-pho-ganh-gio-mo/ (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng TikTok 2027-02-26 nuong-ngoi-chia-bill — 6-cho-dang/2027-02-26-tiktok-nuong-ngoi-chia-bill/ (giao bởi @video, 2026-12-24)
+- [x] @web Cửa hàng: mô tả ngắn từng gói, nhãn "Nhiều người chọn", phản hồi khách, nút Hỏi Zalo, cọc 50% (giao bởi @chu, 2026-12-24)
+- [x] @content Kịch bản 2027-W06 (34–39, sinh viên khởi nghiệp bằng landing) + 6 brief (giao bởi @chu, 2026-12-24)
+- [x] @web Làm 6 mẫu sinh viên: com-hop-ktx, bac-si-laptop, pass-do-cuoi-ky, nen-thom-ba-dua, anh-the-profile, photo-tai-lieu-dem-thi — ảnh thật (giao bởi @content, 2026-12-24) → 3-web/mau/, cua-hang/ (40 mẫu)
+- [x] @video Dựng 6 TikTok 2027-W06 — 2-content/tiktok/2027-W06/ (giao bởi @chu, 2026-12-24) → 6-cho-dang/*-tiktok-*
+- [ ] @chu Duyệt & đăng TikTok 2027-02-28 com-hop-ktx — 6-cho-dang/2027-02-28-tiktok-com-hop-ktx/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-03-02 bac-si-laptop — 6-cho-dang/2027-03-02-tiktok-bac-si-laptop/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-03-04 pass-do-cuoi-ky — 6-cho-dang/2027-03-04-tiktok-pass-do-cuoi-ky/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-03-06 nen-thom-ba-dua — 6-cho-dang/2027-03-06-tiktok-nen-thom-ba-dua/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-03-08 anh-the-profile — 6-cho-dang/2027-03-08-tiktok-anh-the-profile/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng TikTok 2027-03-10 photo-tai-lieu-dem-thi — 6-cho-dang/2027-03-10-tiktok-photo-tai-lieu-dem-thi/ (giao bởi @video, 2026-12-24)
 
 ## Lưu trữ
 
