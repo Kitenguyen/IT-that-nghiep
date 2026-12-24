@@ -1,0 +1,13 @@
+{
+  "id":"tt-2027-W05-28-bun-cha-quat-than","mau":"bun-cha-quat-than","kieu":"dem","khach":{"ten":"Na"},
+  "canh":[
+    {"loai":"hook","chu":"Hẹn lần 1|Na chọn bún chả|anh gặp cái quạt than","loi":"Hẹn lần một, Na rủ anh ăn bún chả. Anh tới nơi mới biết cái quạt than đang làm thêm ca đêm."},
+    {"loai":"goi-dien","ten":"Na","nhan":"Na gọi anh","tin":[{"chu":"Anh tới chưa? Em giữ bàn nhé."},{"chu":"Cô chủ nghe điện thoại không kịp luôn."},{"chu":"Tay cô ấy quạt than đỏ hết rồi."}],"loi":"Na gọi anh. Quán đông, cô chủ vừa đảo chả vừa quạt than, điện thoại reo mà tay không rảnh nghe. Khách muốn giữ bàn cứ gọi lại, còn cô chủ quạt liên tục như thi sức bền."},
+    {"loai":"ke","chu":"Bài toán của quán","ten":"Bún chả Ngõ Gạch","mo_ta":"Than cần quạt. Bàn cần giữ. Hai việc, một đôi tay.","loi":"Cô chủ bảo, khách gọi giữ bàn lúc đông thì cô không nghe nổi. Anh nhìn cái quạt nan, tự nhiên thấy nó hợp làm nút bấm hơn là để anh ngồi quạt phụ."},
+    {"loai":"cau-tu","loi":"Mười lăm năm gõ phím, chưa con cá nào lọt lưới."},
+    {"loai":"vo-dau","chu":"Giữ bàn bằng|cách nào đây?","y":[{"chu":"Bắt cô chủ cầm thêm ba điện thoại","bo":true},{"chu":"Cho than tự gọi lại khách","bo":true},{"chu":"Anh quạt thay, khỏi làm landing","bo":true},{"chu":"Khách quạt trên trang, chả chín mới giữ bàn","chon":true}],"loi":"Anh nghĩ ba cách. Thêm điện thoại thì cô chủ mọc tay mới. Than gọi lại thì chắc nó bận đỏ mặt. Anh quạt thay thì khách vẫn gọi. Chốt: khách tự quạt trên landing, chả vàng rồi mới hiện nút giữ bàn."},
+    {"loai":"phac-thao","chu":"Phác thảo bàn ăn","khoi":[1,2,3,4,8],"ghi_chu":[{"khoi":1,"chu":"Bếp than ấm, bảng tên ngõ nhỏ"},{"khoi":2,"chu":"Quạt nan kéo than đỏ lên"},{"khoi":3,"chu":"Chả vàng dần qua bốn nấc"},{"khoi":4,"chu":"Mẹt bún, rau, nước chấm"},{"khoi":8,"chu":"Chả chín mới mở giữ bàn"}],"loi":"Anh phác đầu tiên là bảng quán trong ngõ. Khối bếp có quạt nan kéo được, than đỏ lên từng chút. Chả chuyển màu qua bốn nấc. Bên dưới là mẹt bún, rau, nước chấm. Khối giữ bàn khoá lại, chả chín vàng mới mở."},
+    {"loai":"dung","chu":"Làm landing, quạt than","loi":"Anh ráp tương tác quạt nan, bốn nấc chả chín và nút giữ bàn. Không cần gọi điện, cô chủ cũng không phải quạt bằng một tay rồi lau mồ hôi bằng tay kia."},
+    {"loai":"ket","nhan":"Na xem bản thử","tin":[{"ai":"khach","chu":"Anh làm chả vàng nhìn ngon ghê."},{"ai":"minh","chu":"Anh suýt quạt màn hình thật."},{"ai":"khach","chu":"Cô chủ bảo cái này đỡ cuống rồi."}],"loi":"Na xem xong bảo chả nhìn vàng ngon. Anh thú thật là vừa rồi suýt quạt vào màn hình. Cô chủ cười, nói ít nhất bây giờ khách biết đường giữ bàn. Hẹn lần một, anh được ăn bún chả và không phải cầm quạt."}
+  ]
+}

@@ -28,3 +28,9 @@
 | 2026-12-24 | ao-lop-ky-yeu | chú bị thêm vào nhóm chat lớp 12, 40 đứa cùng gõ | chụp ảnh tập thể trên landing | dem |
 | 2026-12-24 | thu-phap-ten | trả công bằng một bức chữ (đổi chác) | gõ tên, bút lông viết từng nét | dien-anh |
 | 2026-12-24 | sen-da-mini | nhật ký trồng cây — cháu chăm chú như chăm cây | tưới cây rồi mới được mua | so-tay |
+| 2027-02-01 | bun-cha-quat-than | Na rủ ăn bún chả, cô chủ quạt than không rảnh nghe điện thoại | khách quạt nan, chả vàng bốn nấc mới giữ bàn | dem |
+| 2027-02-01 | oc-dem-khe | Na gọi bảy đĩa, anh ngại hỏi giá | khều ốc hiện tên/giá, bỏ vào mẹt thành giỏ | so-tay |
+| 2027-02-01 | lau-nam-soi | hẹn lẩu nấm hôm mưa, nồi kể món bằng hơi nước | thả năm thứ, nồi sôi mới đặt bàn | dien-anh |
+| 2027-02-01 | che-tang-tu-chon | Na đứng mười lăm phút chọn topping | kéo topping xếp ly, cộng giá, khuấy rồi đặt | bang-trang |
+| 2027-02-01 | pho-ganh-gio-mo | hẹn 5 giờ sáng nhưng phở đã hết | giờ thật 5–9, ngoài giờ gánh ngủ, hiện suất còn | dem |
+| 2027-02-01 | nuong-ngoi-chia-bill | lần hẹn sáu lộ Na là con bà chủ, khảo sát landing | chia hóa đơn; nút chia đôi né vài lượt rồi dừng | so-tay |
