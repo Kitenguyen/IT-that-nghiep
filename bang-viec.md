@@ -22,9 +22,9 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt chiến dịch Noel 23–26/12 — 2-content/chien-dich/noel-2026/ (giao bởi @content, 2026-12-22)
 - [ ] @web Làm mẫu phu-kien-dien-thoai — 3-web/brief/phu-kien-dien-thoai.md (giao bởi @content, 2026-12-22)
 - [ ] @web Làm mẫu decor-nha — 3-web/brief/decor-nha.md (giao bởi @content, 2026-12-22)
-- [ ] @video Dựng Reels my-pham-glow — 2-content/tuan/2026-W52/t2-reels-serum.md (giao bởi @content, 2026-12-22)
-- [ ] @video Dựng Reels thoi-trang-linen — 2-content/tuan/2026-W52/t4-reels-linen.md (giao bởi @content, 2026-12-22)
-- [ ] @video Dựng Reels nuoc-hoa-noir — 2-content/tuan/2026-W52/t6-reels-nuoc-hoa.md (giao bởi @content, 2026-12-22)
+- [ ] @video Dựng Reels my-pham-glow — 2-content/tuan/2026-W52/t2-reels-serum.md (giao bởi @content, 2026-12-22) (dở: chờ @web sửa lỗi mã hoá "N?i dung m?u" dòng 297 và lệch icon nút gọi trên 3-web/mau/my-pham-glow/index.html rồi quay & dựng lại; đã tạo sẵn giọng đọc 5-video/xuat/loi-2026-W52-t2.wav)
+- [x] @video Dựng Reels thoi-trang-linen — 2-content/tuan/2026-W52/t4-reels-linen.md (giao bởi @content, 2026-12-22) → 6-cho-dang/2026-12-30-reels-thoi-trang-linen/
+- [x] @video Dựng Reels nuoc-hoa-noir — 2-content/tuan/2026-W52/t6-reels-nuoc-hoa.md (giao bởi @content, 2026-12-22) → 6-cho-dang/2027-01-01-reels-nuoc-hoa-noir/
 - [ ] @chu Duyệt lịch đăng tuần 2026-W52 — 2-content/tuan/2026-W52/lich-dang.md (giao bởi @content, 2026-12-22)
 
 - [x] @video Dựng TikTok 01-khoi-bep, 02-tuyet-am, 03-ngui-qua-dien-thoai — 2-content/tiktok/2026-W52/ (giao bởi @chu, 2026-12-23) → 6-cho-dang/*-tiktok-*
@@ -57,6 +57,9 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 2027-01-29 goi-tu-dinh-may — 6-cho-dang/2027-01-29-tiktok-goi-tu-dinh-may/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-01-31 bo-nhan-mot-chu — 6-cho-dang/2027-01-31-tiktok-bo-nhan-mot-chu/ (giao bởi @video, 2026-12-23)
 - [ ] @chu Duyệt & đăng TikTok 2027-02-02 ai-de-flan-o-bot — 6-cho-dang/2027-02-02-tiktok-ai-de-flan-o-bot/ (giao bởi @video, 2026-12-23)
+- [ ] @web Sửa lỗi mã hoá "N?i dung m?u" (dòng 297) và lệch icon nút gọi trên 3-web/mau/my-pham-glow/index.html (kèm chỉnh lệch icon nút gọi ở 3-web/mau/thoi-trang-linen/index.html) — 3-web/mau/my-pham-glow/index.html (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng 2026-12-30-reels-thoi-trang-linen — 6-cho-dang/2026-12-30-reels-thoi-trang-linen/ (giao bởi @video, 2026-12-24)
+- [ ] @chu Duyệt & đăng 2027-01-01-reels-nuoc-hoa-noir — 6-cho-dang/2027-01-01-reels-nuoc-hoa-noir/ (giao bởi @video, 2026-12-24)
 
 ## Lưu trữ
 
