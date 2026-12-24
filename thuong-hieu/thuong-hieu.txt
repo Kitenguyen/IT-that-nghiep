@@ -13,16 +13,19 @@ Màu chủ đạo (vd: xanh lá, hoặc mã #16a34a): đỏ và đen
 
 ----- BẢNG GIÁ (nhân viên AI chỉ được dùng đúng giá ở đây) -----
 Gói 1 - Tên gói: Tàu nhanh
+Gói 1 - Mô tả ngắn: Dùng mẫu có sẵn, thay chữ – ảnh – giá – Zalo của shop bạn
 Gói 1 - Giá: 200.000đ
 Gói 1 - Gồm những gì: Chọn 1 mẫu có sẵn, thay chữ, ảnh, giá, SĐT/Zalo
 (không bao gồm tên miền)
 
 Gói 2 - Tên gói: Thích được phạt
+Gói 2 - Mô tả ngắn: Thiết kế lại theo sản phẩm của bạn + thêm 1 tính năng bất kỳ lúc nào
 Gói 2 - Giá:500.000đ
 Gói 2 - Gồm những gì:  design  màu sắc phù hợp với sản phẩm, đặc tính sản phẩm, được bổ sung tính năng landing 1 lần bất kỳ thời gian nào.
 (không bao gồm tên miền)
 
 Gói 3 - Tên gói: Thích gì chiều nấy
+Gói 3 - Mô tả ngắn: Làm theo yêu cầu riêng, gồm mọi thứ của 2 gói kia
 Gói 3 - Giá: 1.000.000đ
 Gói 3 - Gồm những gì: đáp ứng mọi yêu cầu của khách. gói bao gồm các dịch vụ của các gói khác.
 (không bao gồm tên miền)
