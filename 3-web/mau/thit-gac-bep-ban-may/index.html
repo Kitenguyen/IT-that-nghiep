@@ -60,7 +60,6 @@
   <footer>
     <div class="wrap"><div class="foot-grid"><div><div class="foot-brand">Bếp Khói <span>A Páo</span></div><p>Đặc sản hun khói · câu chuyện minh hoạ</p></div><div><h3>Thông tin cần shop xác nhận</h3><ul><li>Thành phần và quy cách</li><li>Giá và lịch giao</li><li>Hạn dùng và bảo quản</li></ul></div><div><h3>Chính sách mẫu</h3><p>Đổi trả, vận chuyển và thanh toán cần shop bổ sung theo chính sách thực tế.</p></div></div><div class="fineprint">© Bếp Khói A Páo · Tên sản phẩm hư cấu dùng cho bản mẫu landing. Vui lòng thay nội dung minh hoạ bằng thông tin đã xác nhận trước khi bán.</div><a class="float-help" href="#order" aria-label="Mở form hỏi shop">Hỏi shop ↗</a></div>
     <div class="bottom-cta"><span>Chọn món rồi hỏi shop</span><a class="btn" href="#order">Gửi yêu cầu</a></div>
-  </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script>
     const tone=document.querySelector('#smoke-tone'), smokePhoto=document.querySelector('#smoke-photo');
@@ -75,6 +74,6 @@
     // SỬA: Nối form này với Google Sheet sau khi shop cung cấp endpoint nhận đơn.
     document.querySelector('#order-form').addEventListener('submit',e=>{e.preventDefault();const form=e.currentTarget,name=form.elements.name.value.trim(),phone=form.elements.phone.value.replace(/\D/g,''),address=form.elements.address.value.trim(),status=document.querySelector('#form-status');if(name.length<2){status.textContent='Bạn nhập giúp mình họ tên nhé.';form.elements.name.focus();return}if(!/^0\d{9}$/.test(phone)){status.textContent='Số điện thoại cần đủ 10 số và bắt đầu bằng 0.';form.elements.phone.focus();return}if(address.length<6){status.textContent='Bạn nhập địa chỉ nhận hàng rõ hơn nhé.';form.elements.address.focus();return}status.textContent='Đặt hàng thành công · yêu cầu đã được ghi nhận trên bản thử.';form.reset();});
     const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-  </script>
+  </script></footer>
 </body>
 </html>
