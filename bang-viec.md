@@ -87,6 +87,16 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [ ] @chu Duyệt & đăng TikTok 2027-03-06 nen-thom-ba-dua — 6-cho-dang/2027-03-06-tiktok-nen-thom-ba-dua/ (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng TikTok 2027-03-08 anh-the-profile — 6-cho-dang/2027-03-08-tiktok-anh-the-profile/ (giao bởi @video, 2026-12-24)
 - [ ] @chu Duyệt & đăng TikTok 2027-03-10 photo-tai-lieu-dem-thi — 6-cho-dang/2027-03-10-tiktok-photo-tai-lieu-dem-thi/ (giao bởi @video, 2026-12-24)
+- [x] @chu Gắn Google Sheet + SePay tự xác nhận chuyển khoản (giao bởi @chu, 2026-12-25)
+- [x] @content Kịch bản 2027-W07 (40–45, hàng Tết cần landing) + 6 brief (giao bởi @chu, 2026-12-25)
+- [x] @web Làm 6 mẫu Tết: banh-chung-ba-tu, mut-tet-khay-bat-giac, quat-canh-cho-tet, gio-qua-tet-cong-ty, thit-gac-bep-ban-may, bao-li-xi-in-ten — ảnh thật (giao bởi @content, 2026-12-25) → 3-web/mau/, cua-hang/ (46 mẫu)
+- [x] @video Dựng 6 TikTok 2027-W07 — 2-content/tiktok/2027-W07/ (giao bởi @chu, 2026-12-25) → 6-cho-dang/*-tiktok-*
+- [ ] @chu Duyệt & đăng TikTok 2027-01-02 banh-chung-ba-tu — 6-cho-dang/2027-01-02-tiktok-banh-chung-ba-tu/ (giao bởi @video, 2026-12-25)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-04 mut-tet-khay-bat-giac — 6-cho-dang/2027-01-04-tiktok-mut-tet-khay-bat-giac/ (giao bởi @video, 2026-12-25)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-06 quat-canh-cho-tet — 6-cho-dang/2027-01-06-tiktok-quat-canh-cho-tet/ (giao bởi @video, 2026-12-25)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-08 gio-qua-tet-cong-ty — 6-cho-dang/2027-01-08-tiktok-gio-qua-tet-cong-ty/ (giao bởi @video, 2026-12-25)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-10 thit-gac-bep-ban-may — 6-cho-dang/2027-01-10-tiktok-thit-gac-bep-ban-may/ (giao bởi @video, 2026-12-25)
+- [ ] @chu Duyệt & đăng TikTok 2027-01-12 bao-li-xi-in-ten — 6-cho-dang/2027-01-12-tiktok-bao-li-xi-in-ten/ (giao bởi @video, 2026-12-25)
 
 ## Lưu trữ
 
