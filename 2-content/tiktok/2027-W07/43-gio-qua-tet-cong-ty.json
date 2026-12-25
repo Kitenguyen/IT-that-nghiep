@@ -1,0 +1,144 @@
+{
+  "id": "tt-2027-W07-43-gio-qua-tet-cong-ty",
+  "mau": "gio-qua-tet-cong-ty",
+  "kieu": "dem",
+  "khach": {
+    "ten": "Chị Ngân"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Email đặt sỉ tới|giỏ quà chưa có chiếc giỏ?",
+      "dur": 7,
+      "loi": "Tết tới gần, giữa khói bếp và tiếng giục, một câu hỏi làm mình ngẩng lên.",
+      "start": 0
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Hộp thư · yêu cầu đặt sỉ",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Chị cần phối giỏ theo danh sách."
+        },
+        {
+          "ai": "khach",
+          "chu": "Có trà, bánh, rượu vang, hạt."
+        },
+        {
+          "ai": "minh",
+          "chu": "Thiệp ghi tên công ty giúp chị nhé."
+        }
+      ],
+      "dur": 9,
+      "loi": "Email của chị Ngân tới lúc mình đang dọn bàn, nội dung lịch sự nhưng dài như danh sách việc nhà. Chị làm giỏ quà Tết cho công ty đặt sỉ; mỗi bên muốn món",
+      "start": 7
+    },
+    {
+      "loai": "ke",
+      "chu": "Tết tới gần, câu hỏi nối nhau",
+      "ten": "Chị Ngân · gio-qua-tet-cong-ty",
+      "mo_ta": "giỏ mây trống, khách kéo trà, bánh, rượu vang, hạt vào; bấm thắt nơ thì nơ đỏ tự buộc, nhập tên công ty là thiệp in tên ngay, chọn số lượng để hiện giá sỉ do chị nhập.",
+      "dur": 8,
+      "loi": "khác nhau, thiệp lại cần ghi tên riêng. Chị sợ sửa tay nhầm tên, còn mình đọc đến dòng “nơ đỏ” thì nhìn dây sạc laptop đang rối thành một cái nơ thất nghiệp.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "chu": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Yêu cầu quái, gạch ý trước",
+      "y": [
+        {
+          "chu": "Cho sản phẩm tự bay",
+          "bo": true
+        },
+        {
+          "chu": "Bắt khách gọi ba lần",
+          "bo": true
+        },
+        {
+          "chu": "Màn hình làm thay việc thật",
+          "bo": true
+        },
+        {
+          "chu": "Tương tác rõ, thông tin thật",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Mình gạch giỏ tự đan bằng email, nơ biết đọc tên công ty, với bắt khách thổi vào màn hình cho nơ thắt. Chốt giỏ mây kéo món, nút thắt nơ, ô nhập tên hiện thiệp xem trước; số lượng chỉ tính theo bảng sỉ chị cung cấp.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác từng khối landing",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh thật giỏ quà Tết và món"
+        },
+        {
+          "khoi": 2,
+          "chu": "Giỏ mây trống, nhóm món chọn được"
+        },
+        {
+          "khoi": 3,
+          "chu": "Kéo trà, bánh, rượu vang, hạt"
+        },
+        {
+          "khoi": 4,
+          "chu": "Thắt nơ đỏ, thiệp hiện tên công ty"
+        },
+        {
+          "khoi": 8,
+          "chu": "Chọn số lượng, giá sỉ chị nhập"
+        }
+      ],
+      "dur": 11,
+      "loi": "Đầu trang dùng ảnh thật giỏ quà và món rời. Khối hai là giỏ mây trống. Khối ba kéo trà, bánh, rượu vang, hạt vào hoặc bỏ ra. Khối bốn bấm “thắt nơ”, nơ đỏ tự buộc; tên công ty hiện trên thiệp xem trước. Khối tám chọn số lượng, hiện giá sỉ chị nhập.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thử trên điện thoại",
+      "dur": 9,
+      "loi": "Mình ráp giỏ kéo thả, nút thắt nơ có chuyển động ngắn rồi dừng để không làm khách chóng mặt. Tên công ty đi thẳng lên thiệp xem trước.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Một buổi xem bản thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Nhìn rõ từng lựa chọn rồi anh ơi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Mình đã ghi phần cần xác nhận."
+        },
+        {
+          "ai": "khach",
+          "chu": "Tết này cả nhà cùng phụ nhé."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Chị Ngân thử nhập tên công ty hư cấu, thiệp đổi ngay, cả hai cùng rà chính tả như đang soát thiệp thật. Chị nói để cả nhà phụ kiểm danh sách trước Tết. Mình đóng máy, nghe tiếng giục ngoài phòng: “Ăn cơm đi ông IT!” Lần này mình phản hồi nhanh hơn email.",
+      "start": 56
+    }
+  ]
+}

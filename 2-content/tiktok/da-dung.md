@@ -40,3 +40,9 @@
 | 2027-02-08 | nen-thom-ba-dua | comment dưới ảnh nến | kéo diêm thắp, khói hiện ghi chú hương, sáp mô phỏng chảy ra giá | dien-anh |
 | 2027-02-08 | anh-the-profile | email lúc 2 giờ sáng | thanh biểu cảm, nút chụp có màn trập/flash rồi lộ lịch trống | so-tay |
 | 2027-02-08 | photo-tai-lieu-dem-thi | đứng chờ trước cửa | chọn trang/gáy, bấm In, tờ cuối là bảng giá; có chế độ khẩn cấp | dem |
+| 2027-02-15 | banh-chung-ba-tu | đang gói bánh thì gọi điện | landing phải cho khách tự xếp lá dong, gạo nếp, đỗ xanh, thịt vào khuôn gỗ vuông đúng thứ tự; buộc lạt xong bánh mới được vào nồi, đồng hồ luộc mười tiếng chạy tua nhanh, và phải chốt trước hai mươi lăm tháng Chạp. | dien-anh |
+| 2027-02-15 | mut-tet-khay-bat-giac | tin thoại / comment / email | landing có khay mứt bát giác tám ô; khách kéo từng loại vào từng ô, đủ khay thì nắp sơn mài tự đậy, hiện giá và một câu chúc Tết. | so-tay |
+| 2027-02-15 | quat-canh-cho-tet | gặp trực tiếp giữa chợ hoa | landing có chậu quất; kéo thanh chiều cao thì cây lớn và quả nhiều dần, giá đổi theo lựa chọn; chạm quả rụng ra lời chúc, chọn ngày giao, ghi mốc giao trước 28 Tết. | bang-trang |
+| 2027-02-15 | gio-qua-tet-cong-ty | tin thoại / comment / email | giỏ mây trống, khách kéo trà, bánh, rượu vang, hạt vào; bấm thắt nơ thì nơ đỏ tự buộc, nhập tên công ty là thiệp in tên ngay, chọn số lượng để hiện giá sỉ do chị nhập. | dem |
+| 2027-02-15 | thit-gac-bep-ban-may | tin thoại / comment / email | gian bếp có khói bay; kéo thanh độ khói thì miếng thịt sẫm dần, kéo một xâu từ gác bếp xuống là cho vào giỏ; landing ghi rõ cách bảo quản. | dien-anh |
+| 2027-02-15 | bao-li-xi-in-ten | gặp trực tiếp giữa chợ hoa | khách gõ họ tên gia đình, bao lì xì đỏ in chữ vàng ngay; bấm hoặc lắc thì bao mở ra một lời chúc ngẫu nhiên; chọn số lượng hiện giá; không vẽ tiền thật. | so-tay |

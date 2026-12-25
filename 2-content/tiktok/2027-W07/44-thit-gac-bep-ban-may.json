@@ -1,0 +1,144 @@
+{
+  "id": "tt-2027-W07-44-thit-gac-bep-ban-may",
+  "mau": "thit-gac-bep-ban-may",
+  "kieu": "dien-anh",
+  "khach": {
+    "ten": "Cậu A Páo"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Tin thoại toàn tiếng chặt thịt|cậu đang gọi hay đang làm bếp?",
+      "dur": 7,
+      "loi": "Tết tới gần, giữa khói bếp và tiếng giục, một câu hỏi làm mình ngẩng lên.",
+      "start": 0
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Tin thoại gửi từ gian bếp",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Cộc cộc… xèo… khụ khụ…"
+        },
+        {
+          "ai": "khach",
+          "chu": "Cậu A Páo ơi, cháu nghe tiếng gì vậy?"
+        },
+        {
+          "ai": "minh",
+          "chu": "Cậu đang hạ thịt khỏi gác bếp đây!"
+        }
+      ],
+      "dur": 9,
+      "loi": "Cậu A Páo ở Tây Bắc bán thịt trâu gác bếp và lạp xưởng hun khói. Cậu gọi khi đang kiểm tra mẻ hàng, quanh bếp tiếng dao thớt xen tiếng củi tí tách. Khách hỏi độ khói, cách",
+      "start": 7
+    },
+    {
+      "loai": "ke",
+      "chu": "Tết tới gần, câu hỏi nối nhau",
+      "ten": "Cậu A Páo · thit-gac-bep-ban-may",
+      "mo_ta": "gian bếp có khói bay; kéo thanh độ khói thì miếng thịt sẫm dần, kéo một xâu từ gác bếp xuống là cho vào giỏ; landing ghi rõ cách bảo quản.",
+      "dur": 8,
+      "loi": "bảo quản, loại nào còn. Cậu gửi thoại trả lời mà âm thanh át gần hết câu. Mình bắt được chữ “khói” với một tiếng cộc, ghi vào sổ như nhà khảo cổ đang giải mã nồi gang.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "chu": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Yêu cầu quái, gạch ý trước",
+      "y": [
+        {
+          "chu": "Cho sản phẩm tự bay",
+          "bo": true
+        },
+        {
+          "chu": "Bắt khách gọi ba lần",
+          "bo": true
+        },
+        {
+          "chu": "Màn hình làm thay việc thật",
+          "bo": true
+        },
+        {
+          "chu": "Tương tác rõ, thông tin thật",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Mình gạch khói chui khỏi điện thoại, thịt tự nhảy vào giỏ, với bếp tự thổi còi báo món.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác từng khối landing",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh thật thịt trâu và lạp xưởng"
+        },
+        {
+          "khoi": 2,
+          "chu": "Gian bếp, khói minh hoạ chuyển nhẹ"
+        },
+        {
+          "khoi": 3,
+          "chu": "Thanh độ khói đổi sắc ảnh minh hoạ"
+        },
+        {
+          "khoi": 4,
+          "chu": "Kéo xâu từ gác bếp vào giỏ"
+        },
+        {
+          "khoi": 8,
+          "chu": "Cách bảo quản do cậu xác nhận"
+        }
+      ],
+      "dur": 11,
+      "loi": "Gian bếp dùng ảnh thật sản phẩm, khói là lớp minh hoạ nhẹ. Khối hai kéo độ khói đổi sắc ảnh, không mô tả cách chế biến. Khối ba ghi tên món và thông tin cậu cung cấp. Khối bốn kéo xâu khỏi gác bếp vào giỏ. Khối tám ghi cách bảo quản cậu xác nhận và nhắc xem hạn dùng trên nhãn.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thử trên điện thoại",
+      "dur": 9,
+      "loi": "Mình làm khói bay chậm để chữ còn đọc được, thanh kéo đổi sắc ảnh minh hoạ chứ không giả làm quy trình hun khói. Xâu kéo xuống thì vào giỏ, thông tin bảo quản nằm cạnh sản phẩm.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Một buổi xem bản thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Nhìn rõ từng lựa chọn rồi anh ơi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Mình đã ghi phần cần xác nhận."
+        },
+        {
+          "ai": "khach",
+          "chu": "Tết này cả nhà cùng phụ nhé."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Cậu xem xong gửi thêm ghi chú bảo quản cho mình rà lại. Cậu bảo trả công bằng một xâu lạp xưởng hun khói, nhưng dặn rõ đây là quà minh hoạ trong câu chuyện, không phải lời quảng cáo hay đánh giá thật.",
+      "start": 56
+    }
+  ]
+}

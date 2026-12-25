@@ -1,0 +1,142 @@
+{
+  "id": "tt-2027-W07-40-banh-chung-ba-tu",
+  "mau": "banh-chung-ba-tu",
+  "kieu": "dien-anh",
+  "khach": {
+    "ten": "Bà Tư"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Đang gói bánh|điện thoại réo: còn kịp Tết?",
+      "dur": 7,
+      "loi": "Tết tới gần, giữa khói bếp và tiếng giục, một câu hỏi làm mình ngẩng lên.",
+      "start": 0
+    },
+    {
+      "loai": "goi-dien",
+      "ten": "Bà Tư",
+      "nhan": "Cuộc gọi bên bếp lửa",
+      "tin": [
+        {
+          "chu": "Ông IT ơi, tay tôi dính nếp rồi!"
+        },
+        {
+          "chu": "Khách hỏi chốt trước 25 tháng Chạp."
+        },
+        {
+          "chu": "Cho họ xếp bánh trên landing được không?"
+        }
+      ],
+      "dur": 9,
+      "loi": "Bà Tư ở ven sông, quanh năm gói bánh chưng lá dong nhận đặt dịp Tết. Cuộc gọi đến khi mình đang nhìn nồi mì, còn bà thì một tay giữ lá, một tay kê điện thoại",
+      "start": 7
+    },
+    {
+      "loai": "ke",
+      "chu": "Tết tới gần, câu hỏi nối nhau",
+      "ten": "Bà Tư · banh-chung-ba-tu",
+      "mo_ta": "landing phải cho khách tự xếp lá dong, gạo nếp, đỗ xanh, thịt vào khuôn gỗ vuông đúng thứ tự; buộc lạt xong bánh mới được vào nồi, đồng hồ luộc mười tiếng chạy tua nhanh, và phải chốt trước hai mươi lăm tháng Chạp.",
+      "dur": 8,
+      "loi": "lên rổ. Khách cứ hỏi nhân bánh gồm gì, mấy cặp, khi nào chốt. Tin nhắn lẫn với tiếng củi reo, bà sợ sót lời dặn. Mình nghe mà tưởng đang nhận đề thi bằng loa ngoài.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "chu": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Yêu cầu quái, gạch ý trước",
+      "y": [
+        {
+          "chu": "Cho sản phẩm tự bay",
+          "bo": true
+        },
+        {
+          "chu": "Bắt khách gọi ba lần",
+          "bo": true
+        },
+        {
+          "chu": "Màn hình làm thay việc thật",
+          "bo": true
+        },
+        {
+          "chu": "Tương tác rõ, thông tin thật",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Mình gạch ba ý: cho bánh tự nhảy vào nồi, nhờ con gà gáy báo giờ, với bắt khách buộc lạt bằng ngón tay trên kính.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác từng khối landing",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh thật bánh chưng và lá dong"
+        },
+        {
+          "khoi": 2,
+          "chu": "Khuôn vuông, kéo lá dong lót đáy"
+        },
+        {
+          "khoi": 3,
+          "chu": "Gạo nếp, đỗ xanh, thịt theo lớp"
+        },
+        {
+          "khoi": 4,
+          "chu": "Buộc lạt, bánh vào nồi tua nhanh"
+        },
+        {
+          "khoi": 8,
+          "chu": "Chọn số cặp, chốt trước 25 tháng Chạp"
+        }
+      ],
+      "dur": 11,
+      "loi": "Đầu trang dùng ảnh thật bánh chưng lá dong. Khối hai là khuôn gỗ vuông, kéo lá lót đáy. Khối ba xếp nếp, đỗ xanh rồi thịt. Khối bốn buộc lạt, đưa bánh vào nồi; đồng hồ mười tiếng tua nhanh, ghi mô phỏng. Khối tám chọn số cặp, hiện hạn chốt trước hai mươi lăm tháng Chạp.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thử trên điện thoại",
+      "dur": 9,
+      "loi": "Mình ráp thao tác kéo thả, để nguyên liệu vào sai thứ tự thì khuôn chưa khép. Buộc lạt xong, bánh trượt vào nồi, đồng hồ quay nhanh qua làn khói vẽ. Bà Tư thử trên điện thoại, còn mình đứng cạnh nhìn như giám thị coi thi gói bánh.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Một buổi xem bản thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Nhìn rõ từng lựa chọn rồi anh ơi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Mình đã ghi phần cần xác nhận."
+        },
+        {
+          "ai": "khach",
+          "chu": "Tết này cả nhà cùng phụ nhé."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Bà Tư chọn hai cặp thử, thấy thứ tự nguyên liệu hiện rõ nên khỏi đọc lại từng tin. Đúng lúc đó, người nhà gọi bà ra canh nồi.",
+      "start": 56
+    }
+  ]
+}

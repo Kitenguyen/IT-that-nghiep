@@ -1,0 +1,140 @@
+{
+  "id": "tt-2027-W07-42-quat-canh-cho-tet",
+  "mau": "quat-canh-cho-tet",
+  "kieu": "bang-trang",
+  "khach": {
+    "ten": "Anh Bảo"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Gặp nhau giữa chợ hoa|cây quất cũng biết lớn?",
+      "dur": 7,
+      "loi": "Tết tới gần, giữa khói bếp và tiếng giục, một câu hỏi làm mình ngẩng lên.",
+      "start": 0
+    },
+    {
+      "loai": "ke",
+      "chu": "Gặp nhau giữa chợ hoa|cây quất cũng biết lớn?",
+      "ten": "Anh Bảo · Vườn Quất Bến Sông",
+      "mo_ta": "Quất cảnh chăm tại vườn, hẹn ngày giao dịp Tết.",
+      "dur": 9,
+      "loi": "Mình gặp anh Bảo giữa chợ hoa, lúc người mua né xe chở chậu, người bán gọi nhau í ới. Anh trồng quất cảnh, đang vừa giữ cành khỏi quệt khách vừa trả lời câu hỏi cây cao bao",
+      "start": 7
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Tin nhắn sau cuộc gặp chợ hoa",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "landing có chậu quất"
+        },
+        {
+          "ai": "minh",
+          "chu": "Làm được, mình phác trước nhé."
+        }
+      ],
+      "dur": 8,
+      "loi": "nhiêu, quả nhiều không, giao ngày nào. Anh bảo mỗi chậu có dáng riêng, giải thích qua vài tấm ảnh thì khách khó hình dung. Mình thì lùi một bước, suýt ôm luôn chậu quất của người bên cạnh.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "chu": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Yêu cầu quái, gạch ý trước",
+      "y": [
+        {
+          "chu": "Cho sản phẩm tự bay",
+          "bo": true
+        },
+        {
+          "chu": "Bắt khách gọi ba lần",
+          "bo": true
+        },
+        {
+          "chu": "Màn hình làm thay việc thật",
+          "bo": true
+        },
+        {
+          "chu": "Tương tác rõ, thông tin thật",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Mình gạch cây tự đi dạo chợ, quả bay theo gió, với chậu quất biết đọc thơ.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác từng khối landing",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh thật chậu quất tại vườn"
+        },
+        {
+          "khoi": 2,
+          "chu": "Thanh chọn chiều cao, tán cây đổi"
+        },
+        {
+          "khoi": 3,
+          "chu": "Quả minh hoạ tăng theo dáng"
+        },
+        {
+          "khoi": 4,
+          "chu": "Chạm quả, hiện lời chúc Tết"
+        },
+        {
+          "khoi": 8,
+          "chu": "Chọn ngày giao, trước 28 Tết"
+        }
+      ],
+      "dur": 11,
+      "loi": "Đầu trang dùng ảnh thật chậu quất. Khối hai có thanh chọn chiều cao, tán minh hoạ nở theo. Khối ba tăng quả minh hoạ theo dáng, không cam kết về cây thật. Khối bốn chạm quả thì rơi lời chúc. Khối tám chọn ngày giao, ghi mốc trước hai mươi tám Tết và giá anh cập nhật.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thử trên điện thoại",
+      "dur": 9,
+      "loi": "Mình ráp thanh kéo để dáng chậu thay đổi theo từng nấc, giá tham khảo cập nhật theo lựa chọn anh Bảo nhập. Chạm quả, lời chúc rơi xuống như tờ giấy nhỏ.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Một buổi xem bản thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Nhìn rõ từng lựa chọn rồi anh ơi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Mình đã ghi phần cần xác nhận."
+        },
+        {
+          "ai": "khach",
+          "chu": "Tết này cả nhà cùng phụ nhé."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Anh Bảo xem bản thử ngay cạnh dãy hoa, chọn một dáng quất thấp rồi bật cười khi lời chúc rơi trúng nút ngày giao. Mình tưởng được mời chụp ảnh, ai dè anh bảo hôm dọn chợ cứ ghé lấy cành quất nhỏ. Ngoài hiên, tiếng giục đếm ngược tới ngày sum họp.",
+      "start": 56
+    }
+  ]
+}

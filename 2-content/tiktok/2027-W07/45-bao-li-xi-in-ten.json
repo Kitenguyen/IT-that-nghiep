@@ -1,0 +1,140 @@
+{
+  "id": "tt-2027-W07-45-bao-li-xi-in-ten",
+  "mau": "bao-li-xi-in-ten",
+  "kieu": "so-tay",
+  "khach": {
+    "ten": "Bạn Vy"
+  },
+  "canh": [
+    {
+      "loai": "hook",
+      "chu": "Comment dưới ảnh bao đỏ|cả nhà mình in chung tên được không?",
+      "dur": 7,
+      "loi": "Tết tới gần, giữa khói bếp và tiếng giục, một câu hỏi làm mình ngẩng lên.",
+      "start": 0
+    },
+    {
+      "loai": "ke",
+      "chu": "Comment dưới ảnh bao đỏ|cả nhà mình in chung tên được không?",
+      "ten": "Bạn Vy · Bao Đỏ Nhà Vy",
+      "mo_ta": "Bình luận hỏi tên gia đình dài thì in ra sao.",
+      "dur": 9,
+      "loi": "Bạn Vy ở đồng bằng làm bao lì xì in tên gia đình. Một bình luận hỏi tên dài có vừa không, bình luận kế hỏi có in tên từng nhà được không. Vy chưa kịp trả lời thì thông báo nối nhau như tiếng",
+      "start": 7
+    },
+    {
+      "loai": "tin-nhan",
+      "trang_thai": "Bình luận dưới ảnh bao đỏ",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "khách gõ họ tên gia đình, bao lì xì đỏ in chữ vàng ngay"
+        },
+        {
+          "ai": "minh",
+          "chu": "Làm được, mình phác trước nhé."
+        }
+      ],
+      "dur": 8,
+      "loi": "pháo giấy trong hộp. Mình đọc thấy ý tưởng hay: để khách tự gõ tên, xem chữ vàng nằm trên bao đỏ ra sao. Chỉ cần đừng ai đòi mình nhét tiền thật vào hình; mình còn đang tiết kiệm tiền mua dây sạc.",
+      "start": 16
+    },
+    {
+      "loai": "cau-tu",
+      "chu": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "dur": 3,
+      "loi": "Mười lăm năm gõ phím, chưa con cá nào lọt lưới.",
+      "start": 24
+    },
+    {
+      "loai": "vo-dau",
+      "chu": "Yêu cầu quái, gạch ý trước",
+      "y": [
+        {
+          "chu": "Cho sản phẩm tự bay",
+          "bo": true
+        },
+        {
+          "chu": "Bắt khách gọi ba lần",
+          "bo": true
+        },
+        {
+          "chu": "Màn hình làm thay việc thật",
+          "bo": true
+        },
+        {
+          "chu": "Tương tác rõ, thông tin thật",
+          "chon": true
+        }
+      ],
+      "dur": 9,
+      "loi": "Mình gạch bao lì xì tự bay tới cửa, chữ vàng biết gọi tên, với lắc màn hình ra tiền.",
+      "start": 27
+    },
+    {
+      "loai": "phac-thao",
+      "chu": "Phác từng khối landing",
+      "khoi": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "ghi_chu": [
+        {
+          "khoi": 1,
+          "chu": "Ảnh thật bao lì xì đỏ, không tiền"
+        },
+        {
+          "khoi": 2,
+          "chu": "Ô gõ họ tên gia đình"
+        },
+        {
+          "khoi": 3,
+          "chu": "Tên hiện chữ vàng trên bao"
+        },
+        {
+          "khoi": 4,
+          "chu": "Bấm hoặc lắc, hiện lời chúc"
+        },
+        {
+          "khoi": 8,
+          "chu": "Chọn số lượng, giá Vy cập nhật"
+        }
+      ],
+      "dur": 11,
+      "loi": "Đầu trang dùng ảnh thật bao đỏ, không vẽ tiền. Khối hai là ô gõ họ tên gia đình. Khối ba in tên chữ vàng, tự xuống dòng nếu dài. Khối bốn bấm hoặc lắc, bao mở hiện lời chúc ngẫu nhiên, bên trong để trống. Khối tám chọn số lượng, hiện giá Vy cập nhật.",
+      "start": 36
+    },
+    {
+      "loai": "dung",
+      "chu": "Dựng landing, thử trên điện thoại",
+      "dur": 9,
+      "loi": "Mình ráp ô tên để chữ vàng đổi ngay theo nội dung nhập, có giới hạn vừa khung và nhắc kiểm tra dấu tiếng Việt. Bấm hoặc lắc thì bao mở, lời chúc thay đổi; phần bên trong chỉ là nền trống.",
+      "start": 47
+    },
+    {
+      "loai": "ket",
+      "nhan": "Một buổi xem bản thử",
+      "tin": [
+        {
+          "ai": "khach",
+          "chu": "Nhìn rõ từng lựa chọn rồi anh ơi."
+        },
+        {
+          "ai": "minh",
+          "chu": "Mình đã ghi phần cần xác nhận."
+        },
+        {
+          "ai": "khach",
+          "chu": "Tết này cả nhà cùng phụ nhé."
+        }
+      ],
+      "chu": "(Câu chuyện minh hoạ)",
+      "dur": 10,
+      "loi": "Vy gửi bản thử cho người nhà xem. Mọi người thay phiên gõ tên rồi lắc điện thoại, mỗi lần lại bật ra lời chúc khác. Người lớn tuổi kéo cả nhà lại sửa dấu, còn mình ngồi im kiểm tra từng chữ.",
+      "start": 56
+    }
+  ]
+}
