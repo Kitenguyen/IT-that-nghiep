@@ -104,3 +104,5 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [x] @chu Nhạc nền: dùng ACE Music trên máy (D:\tool\ACE-Music-Songs) → thuong-hieu/nhac/ (2026-12-22)
 - [x] @web Làm 6 mẫu đầu tiên (my-pham-glow, thoi-trang-linen, gia-dung-bep, dac-san-que, me-be-mam, nuoc-hoa-noir) → 3-web/mau/ (2026-12-22)
 
+- [x] @web Làm mẫu tra-thao-duoc-kho (pha trà trên landing, 6 loại) — 3-web/brief/tra-thao-duoc-kho.md (giao bởi @content, 2026-12-26) → 3-web/mau/, cua-hang/
+- [x] @web Landing thật trứng gà SADU (đập trứng, chảo ốp la) — 3-web/brief/trung-ga-sadu.md (giao bởi @content, 2026-12-26) → 3-web/sadu/trung-ga-sadu/ (chờ số Zalo SADU)
