@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>200 cá — Chọn landing, chuyển khoản, có trang bán hàng</title>
+<meta name="description" content="Kho landing page bán hàng làm sẵn, chỉ từ 200 cá. Chọn mẫu, chuyển khoản, ông IT thay chữ – ảnh – giá – Zalo cho shop bạn.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Be Vietnam Pro',sans-serif;background:#0e0e10;color:#f4f4f5}
+a{color:inherit}button{font:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:rgba(14,14,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid #222}
+nav .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.5px}.logo b{color:#ff2d3d}
+nav .sp{flex:1}nav a.n{font-size:14px;text-decoration:none;opacity:.8}
+.hero{padding:64px 0 36px;text-align:center}
+.hero h1{margin:0;font-size:clamp(32px,6vw,58px);font-weight:900;line-height:1.08;letter-spacing:-1px}
+.hero h1 em{font-style:normal;color:#ff2d3d}
+.hero p{max-width:620px;margin:16px auto 0;color:#b4b4bb;font-size:17px;line-height:1.6}
+.steps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 0}
+.steps span{background:#1a1a1e;border:1px solid #2a2a30;border-radius:999px;padding:9px 16px;font-size:14px}
+.steps b{color:#ff2d3d;margin-right:6px}
+.goi{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:44px 0 10px}
+.goi div{background:#17171a;border:1px solid #2a2a30;border-radius:18px;padding:20px}
+.goi>div:nth-child(2){border:2px solid #ff2d3d;box-shadow:0 0 28px #ff2d3d2b;position:relative}
+.goi .popular{display:inline-block;margin-bottom:8px;background:#ff2d3d;color:white;border-radius:999px;padding:4px 9px;font-size:11px;font-weight:900}
+.goi h3{margin:0;font-size:17px}.goi .g{font-size:28px;font-weight:900;color:#ff2d3d;margin:6px 0}
+.goi p{margin:0;color:#c4c4ca;font-size:14px;line-height:1.5}.goi p + p{margin-top:8px;color:#85858e;font-size:12px}
+.note{color:#71717a;font-size:13px;text-align:center;margin:10px 0 0}
+.reviews{margin:24px auto 0;max-width:900px;text-align:left}.reviews h2{text-align:center;font-size:22px;margin:0 0 14px}.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.review-grid blockquote{margin:0;padding:14px 16px;border:1px solid #2a2a30;background:#17171a;border-radius:14px;color:#d4d4d8;font-size:14px}
+.how{margin:10px auto 0;max-width:900px;text-align:left}.how h2{text-align:center;font-size:22px;margin:0 0 14px}.how ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;padding:0;list-style:none}.how li{padding:14px;border:1px solid #2a2a30;background:#17171a;border-radius:14px;color:#d4d4d8;font-size:14px;line-height:1.5}.how b{color:#ff2d3d}
+.loc{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:46px 0 22px}
+.loc button{background:#1a1a1e;color:#d4d4d8;border:1px solid #2a2a30;border-radius:999px;padding:8px 14px;font-size:14px}
+@media(max-width:640px){.loc{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;scrollbar-width:none}.loc button{flex:none}}
+.loc button.on{background:#ff2d3d;border-color:#ff2d3d;color:#fff}
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));padding-bottom:80px}
+.card{background:#17171a;border:1px solid #26262b;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.frame{height:470px;overflow:hidden;position:relative;background:#fff;border-bottom:4px solid var(--c)}
+.frame iframe{width:390px;height:780px;border:0;transform:scale(.6);transform-origin:0 0;position:absolute;left:50%;margin-left:-117px;pointer-events:none}
+.badge{position:absolute;top:12px;left:12px;background:#ff2d3d;color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;z-index:2}
+.meta{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font-size:12px;font-weight:700;color:var(--c);filter:brightness(1.6);text-transform:uppercase;letter-spacing:.08em}
+.meta h2{margin:0;font-size:19px}.meta p{margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;flex:1}
+.act{display:flex;gap:10px;margin-top:6px}
+.act a,.act button{flex:1;text-align:center;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;font-size:14px;border:0}
+.act a{background:#26262b;color:#fff}.act button{background:#ff2d3d;color:#fff}
+.act .zalo{background:#2559d6;color:white}
+footer{border-top:1px solid #222;padding:28px 0;color:#71717a;font-size:13px;text-align:center}
+/* hộp đặt mua */
+#dlg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.7);display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px}
+#dlg.on{display:flex}
+.box{background:#fff;color:#18181b;border-radius:22px;width:100%;max-width:480px;padding:24px;position:relative}
+.box h3{margin:0 0 4px;font-size:21px}.box .sub{margin:0 0 18px;color:#71717a;font-size:14px}
+.x{position:absolute;top:12px;right:14px;background:none;border:0;font-size:26px;color:#a1a1aa}
+.opt{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.opt label{display:flex;gap:12px;align-items:flex-start;border:2px solid #e4e4e7;border-radius:14px;padding:12px 14px;cursor:pointer}
+.opt label:has(input:checked){border-color:#ff2d3d;background:#fff5f5}
+.opt input{margin-top:4px;accent-color:#ff2d3d}.opt b{display:block}.opt small{color:#71717a;line-height:1.45;display:block}
+.opt .p{margin-left:auto;font-weight:900;color:#ff2d3d;white-space:nowrap}
+.deposit{display:flex;gap:9px;align-items:center;border:1px solid #e4e4e7;border-radius:12px;padding:11px 12px;margin:0 0 14px;font-size:14px}.deposit input{accent-color:#ff2d3d}
+.f{display:flex;flex-direction:column;gap:10px}
+.f input,.f textarea{width:100%;border:1.5px solid #d4d4d8;border-radius:12px;padding:12px;font:inherit;font-size:15px}
+.f textarea{min-height:70px;resize:vertical}
+.btn{width:100%;margin-top:14px;padding:14px;border:0;border-radius:14px;background:#ff2d3d;color:#fff;font-weight:900;font-size:16px}
+.btn.alt{background:#18181b}.btn.ghost{background:#f4f4f5;color:#18181b}
+.err{color:#dc2626;font-size:13px;min-height:18px;margin-top:6px}
+.qr{display:block;width:240px;height:240px;margin:6px auto 10px;border-radius:14px;border:1px solid #e4e4e7;object-fit:contain;background:#fff}
+.tk{background:#f4f4f5;border-radius:14px;padding:4px 14px}
+.tk div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed #d4d4d8;font-size:14px}
+.tk div:last-child{border:0}.tk span{color:#71717a}.tk b{text-align:right}
+.cp{border:0;background:#18181b;color:#fff;border-radius:8px;font-size:12px;padding:4px 8px;margin-left:6px}
+.warn{background:#fff7ed;color:#9a3412;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.5;margin-top:12px}
+.done{text-align:center}.done .ic{font-size:52px}
+</style></head><body>
+<nav><div class="wrap"><div class="logo"><b>200</b> cá</div><div class="sp"></div>
+<a class="n" href="#kho">Kho mẫu</a><a class="n" href="#gia">Bảng giá</a></div></nav>
+
+<section class="hero wrap">
+  <h1>Shop nhỏ cũng có <em>landing</em><br>đẹp như shop lớn</h1>
+  <p>Chọn một mẫu bạn ưng, chuyển khoản, ông IT thay chữ – ảnh – giá – Zalo thành của shop bạn. Không cần biết code.</p>
+  <div class="steps"><span><b>1</b>Chọn mẫu</span><span><b>2</b>Chọn gói & quét QR</span><span><b>3</b>Gửi mã đơn qua Zalo</span><span><b>4</b>Nhận landing</span></div>
+  <div class="goi" id="gia"></div>
+  <p class="note" id="gnote"></p>
+  <p class="note">Gói 500 cá và 1 triệu: có thể đặt cọc 50% trước</p>
+  <section class="reviews" id="reviews"></section>
+  <section class="how"><h2>Mua thế nào?</h2><ol><li><b>1. Chọn mẫu</b><br>Xem thử mẫu hợp với shop bạn.</li><li><b>2. Chọn gói</b><br>Chọn mức chỉnh sửa phù hợp.</li><li><b>3. Chuyển khoản</b><br>Quét QR và gửi mã đơn qua Zalo hoặc Messenger.</li><li><b>4. Gửi tư liệu</b><br>Ông IT nhận chữ, ảnh, giá rồi làm landing cho shop.</li></ol></section>
+</section>
+
+<section class="wrap" id="kho">
+  <div class="loc" id="loc"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer><div class="wrap">200 cá · IT thất nghiệp · <a href="https://www.facebook.com/it.that.nghiep.2026" target="_blank" rel="noopener">Fanpage</a> · Zalo 0969217114<br>Ảnh, chữ, đánh giá trong các mẫu là nội dung mẫu — sẽ được thay bằng thông tin thật của shop bạn.</div></footer>
+
+<div id="dlg"><div class="box" id="box"></div></div>
+
+<script>
+const D = {"goi":[{"id":"g1","ten":"Tàu nhanh","gia":200000,"gom":"Chọn 1 mẫu có sẵn, thay chữ, ảnh, giá, SĐT/Zalo","moTaNgan":"Dùng mẫu có sẵn, thay chữ – ảnh – giá – Zalo của shop bạn"},{"id":"g2","ten":"Thích được phạt","gia":500000,"gom":"design  màu sắc phù hợp với sản phẩm, đặc tính sản phẩm, được bổ sung tính năng landing 1 lần bất kỳ thời gian nào.","moTaNgan":"Thiết kế lại theo sản phẩm của bạn + thêm 1 tính năng bất kỳ lúc nào"},{"id":"g3","ten":"Thích gì chiều nấy","gia":1000000,"gom":"đáp ứng mọi yêu cầu của khách. gói bao gồm các dịch vụ của các gói khác.","moTaNgan":"Làm theo yêu cầu riêng, gồm mọi thứ của 2 gói kia"}],"suaFree":"3","giaoTrong":"","tenMien":"đăng ký hộ khách","phanHoi":["web rẻ giá tốt","ui giá rẻ quá","quá ngon bổ rẻ","sẽ giới thiệu them cho ông IT này"],"tt":{"nh":"VPBank","bin":"970432","stk":"0969217114","ten":"NGUYEN DINH SANG","zalo":"0969217114","mess":"https://m.me/it.that.nghiep.2026","fp":"https://www.facebook.com/it.that.nghiep.2026","sheet":"https://script.google.com/macros/s/AKfycbxkOH_V5NQ8O2irLzedOofdqLsPUvxYeUwZ0CkVRNuHkoBDeNwIhQwLM3tsDn_wYYAL/exec"},"mau":[{"slug":"tra-thao-duoc-kho","ten":"Trà Bếp Mộc","nganh":"Trà thảo dược dạng khô","mo_ta":"Landing trà khô mộc mạc với trải nghiệm pha trà tương tác cho sáu vị.","mau":"#287A68"},{"slug":"thit-gac-bep-ban-may","ten":"Bếp Khói A Páo · Thịt gác bếp","nganh":"Đặc sản Tây Bắc","mo_ta":"Landing đặc sản hun khói ngày Tết, có tương tác chọn món và ghi chú bảo quản cần shop xác nhận.","mau":"#292522"},{"slug":"bao-li-xi-in-ten","ten":"Bao Đỏ Nhà Vy · Bao lì xì in tên","nganh":"Bao lì xì cá nhân hoá","mo_ta":"Xem trước tên gia đình trên bao đỏ, chọn số lượng và gửi yêu cầu shop xác nhận giá.","mau":"#c62835"},{"slug":"mut-tet-khay-bat-giac","ten":"Khay Mứt Cô Hạnh","nganh":"Mứt Tết nhà làm","mo_ta":"Tự phối tám ô mứt Tết, xem thành phần và gửi lựa chọn cho shop xác nhận.","mau":"#7a2948"},{"slug":"gio-qua-tet-cong-ty","ten":"Giỏ Tết Chị Ngân","nganh":"Quà Tết đặt sỉ","mo_ta":"Phối giỏ mây, xem thiệp tên riêng và gửi số lượng cần hỏi giá sỉ.","mau":"#a51f32"},{"slug":"quat-canh-cho-tet","ten":"Vườn Quất Anh Bảo","nganh":"Cây cảnh chợ Tết","mo_ta":"Chọn dáng quất, chạm lời chúc và hẹn ngày giao cùng vườn.","mau":"#315f3e"},{"slug":"banh-chung-ba-tu","ten":"Bánh chưng lá dong Bếp Bà Tư","nganh":"Đồ Tết nhà làm","mo_ta":"Xem nguyên liệu, xếp bánh mô phỏng và gửi yêu cầu đặt bánh chưng theo cặp.","mau":"#2f6b45"},{"slug":"nen-thom-ba-dua","ten":"Ba Đứa Đốt Nến — nến thủ công","nganh":"Nến thơm handmade","mo_ta":"Nến thủ công theo mẻ nhỏ, có thành phần và ghi chú hương.","mau":"#d58a43"},{"slug":"pass-do-cuoi-ky","ten":"Trọ 404 — đồ dùng cuối kỳ","nganh":"Pass đồ sinh viên","mo_ta":"Gom quạt, nồi, sách còn dùng được trước ngày trả phòng.","mau":"#ad805b"},{"slug":"photo-tai-lieu-dem-thi","ten":"Photo Tầng Ba — In Tài Liệu","nganh":"In/photo tài liệu mùa thi","mo_ta":"Chọn số trang, kiểu gáy, xem giá mẫu và hẹn giao tài liệu cùng Bình.","mau":"#31536b"},{"slug":"com-hop-ktx","ten":"Cơm Hành Lang","nganh":"Cơm hộp giao trưa trong ký túc xá","mo_ta":"Chọn món, chạm đúng phòng, nhận cơm trưa nhà nấu ngay trong KTX.","mau":"#e88743"},{"slug":"bac-si-laptop","ten":"Sửa Máy Giờ Ra Chơi","nganh":"Kiểm tra và sửa laptop cho sinh viên","mo_ta":"Chọn triệu chứng, xem phiếu khám minh hoạ và hẹn kiểm tra laptop trực tiếp.","mau":"#3c827f"},{"slug":"anh-the-profile","ten":"Duy Chụp Ảnh Hồ Sơ","nganh":"Chụp ảnh thẻ và ảnh hồ sơ","mo_ta":"Ảnh hồ sơ sinh viên, thử biểu cảm và chọn giờ hẹn cùng Duy.","mau":"#617b8b"},{"slug":"nuong-ngoi-chia-bill","ten":"Nướng Ngói Bếp Hiên","nganh":"Quán nướng ngói","mo_ta":"Bàn nướng ngói ấm, chọn món theo người và chia tiền rõ ràng.","mau":"#9f4937"},{"slug":"lau-nam-soi","ten":"Lẩu Mộc Mưa","nganh":"Quán lẩu nấm","mo_ta":"Một nồi lẩu nấm ấm giữa ngày mưa, chọn món rõ ràng rồi đặt bàn gọn.","mau":"#704b36"},{"slug":"pho-ganh-gio-mo","ten":"Phở Gánh Bà Mận","nganh":"Phở gánh buổi sáng","mo_ta":"Gánh phở buổi sớm, xem giờ mở và giữ suất nóng trước khi ghé.","mau":"#35465d"},{"slug":"bun-cha-quat-than","ten":"Bún Chả Ngõ Gạch","nganh":"Quán bún chả than hoa","mo_ta":"Bún chả than hoa thơm lửa ngõ nhỏ, xem món và giữ bàn theo mẻ chả vừa chín.","mau":"#a93624"},{"slug":"oc-dem-khe","ten":"Ốc Cô Mơ","nganh":"Quán ốc đêm vỉa hè","mo_ta":"Ốc đêm vỉa hè, xem từng món, biết giá bằng một cú khều và gom món vào mẹt.","mau":"#173b3a"},{"slug":"che-tang-tu-chon","ten":"Chè Nhà Bống","nganh":"Quán chè ly","mo_ta":"Tự xếp tầng chè, cộng topping rõ giá rồi khuấy ly theo ý mình.","mau":"#df8b91"},{"slug":"sen-da-mini","ten":"Sen Đá Chậu Gốm Mini Mầm Xinh","nganh":"Cây cảnh mini","mo_ta":"Landing sen đá chậu gốm mini: khách tưới cho cây lớn tới lúc nở hoa mới mở khoá nút đặt hàng.","mau":"#7fb69e"},{"slug":"sticker-tu-ve","ten":"Sticker Tự Vẽ BƠ STUDIO","nganh":"Văn phòng phẩm học sinh","mo_ta":"Landing sticker vẽ tay cho học sinh: kéo sticker dán thử lên khắp trang, nghe tiếng bộp, rồi đặt đúng mấy hình đã dán.","mau":"#ff7eb6"},{"slug":"thu-phap-ten","ten":"Thư Pháp Tên Riêng Nét Mực Nhỏ","nganh":"Thư pháp – quà Tết","mo_ta":"Landing thư pháp tên riêng trên giấy dó: gõ tên xem bút lông chạy từng nét, đóng triện đỏ và treo thử lên tường.","mau":"#b3261e"},{"slug":"do-dung-hoc-tap","ten":"Hộp Bút Khủng Long RẦM RẦM","nganh":"Đồ dùng học tập","mo_ta":"Landing đồ dùng học tập phong cách bút sáp, có khủng long đi theo trang, nhai giá ở bảng giá và gầm RẦM RẦM khi bé chạm vào.","mau":"#4cbb6c"},{"slug":"moc-khoa-len","ten":"Móc Khoá Len NHÍM LEN","nganh":"Đồ handmade học sinh","mo_ta":"Landing móc khoá thú len kiểu học bạ: nhận thú len vào lớp, học bạ chấm điểm, đủ 10 điểm đóng dấu LÊN LỚP.","mau":"#c8423b"},{"slug":"ao-lop-ky-yeu","ten":"Áo Lớp In Theo Yêu Cầu LỚP MÌNH","nganh":"In áo lớp – kỷ yếu","mo_ta":"Landing áo lớp in tên và số từng bạn, có khung chụp ảnh tập thể: gõ tên là bạn chạy vào hàng, bấm CHỤP là điền sẵn danh sách đặt áo.","mau":"#1f4e3d"},{"slug":"nuoc-mam-chum","ten":"Nước Mắm Nhĩ Chum Gỗ Làng Gành","nganh":"Đặc sản vùng biển","mo_ta":"Nước mắm nhĩ ủ chum gỗ với hành trình từng chum được đếm rõ ràng.","mau":"#0e3b53"},{"slug":"banh-flan-chung-cu","ten":"Flan Chú Bảo Vệ Block B","nganh":"Món tủ cá nhân – bán trong chung cư","mo_ta":"Hộp flan caramel mềm mịn, đặt tráng miệng ngay sảnh nhà.","mau":"#f6c453"},{"slug":"xoi-dau-ngo","ten":"Xôi Gánh CÔ TƯ","nganh":"Đồ ăn sáng – đặc sản đầu ngõ","mo_ta":"Xôi xéo, xôi lạc và xôi gà nóng thơm, đặt trước để sáng mai ghé lấy.","mau":"#f2b705"},{"slug":"tuong-ot-bo","ten":"Tương Ớt Ba Kiên","nganh":"Đặc sản nhà làm","mo_ta":"Hũ tương ớt sên chậm, cay thơm kiểu bếp nhà.","mau":"#c1121f"},{"slug":"tra-shan-tuyet","ten":"Trà Shan Tuyết Cổ Thụ Đỉnh Mây","nganh":"Đặc sản vùng núi","mo_ta":"Trà Shan Tuyết cổ thụ trong làn mây, cùng hướng dẫn pha từng lượt.","mau":"#3d6b4f"},{"slug":"banh-trang-hem","ten":"Bánh Tráng Trộn HẺM 47","nganh":"Ăn vặt – đặc sản khu phố","mo_ta":"Tự tay trộn bịch bánh tráng hẻm với topping và vị cay theo gu.","mau":"#ff6b1a"},{"slug":"pate-meo","ten":"Mỡ Màng","nganh":"Thức ăn thú cưng","mo_ta":"Landing pate mèo cá ngừ nguyên miếng, hộp 12 gói cho hội sen.","mau":"#ffcf4a"},{"slug":"li-xi-tet","ten":"Bao Lì Xì In Tên Riêng Phúc Lộc","nganh":"Đồ Tết","mo_ta":"Landing bao lì xì in tên riêng với xem trước tức thì, lắc lộc và gói cho gia đình hoặc doanh nghiệp.","mau":"#c8102e"},{"slug":"banh-bong-lan","ten":"Bánh Bông Lan Trứng Muối Bà Năm","nganh":"Bánh nhà làm","mo_ta":"Bánh bông lan trứng muối nhà làm, hộp sáu cái, vị mặn ngọt thơm mềm.","mau":"#f2b33d"},{"slug":"do-cau-ca","ten":"Cá Không Thoát","nganh":"Đồ câu cá","mo_ta":"Landing bộ cần carbon 2m7 và máy câu 5000 cho chuyến câu cuối tuần.","mau":"#1f4e45"},{"slug":"hoa-tuoi","ten":"Bó Hoa Hồng Kem Dịu Dàng","nganh":"Hoa tươi","mo_ta":"Bó hoa hồng kem 19 bông, kèm thiệp viết tay và câu gợi ý riêng.","mau":"#e8a1a8"},{"slug":"an-vat-cay","ten":"Bánh Tráng Trộn Sốt Me Cay Hỏa Long","nganh":"Đồ ăn vặt","mo_ta":"Landing bánh tráng trộn sốt me cay với thang đo cay tương tác và combo cho hội bạn.","mau":"#e3261b"},{"slug":"decor-nha","ten":"LUMEN","nganh":"Đồ decor / trang trí nhà cửa","mo_ta":"Đèn gỗ để bàn với công tắc ánh sáng lớn, ba chế độ và gợi ý quà tặng.","mau":"#9c7a54"},{"slug":"phu-kien-dien-thoai","ten":"NANO Shield","nganh":"Phụ kiện điện thoại","mo_ta":"Combo ốp trong chống sốc và dán cường lực với bộ chọn dòng máy, màu hợp mệnh.","mau":"#2fd1c4"},{"slug":"my-pham-glow","ten":"LUMIÈRE Glow Serum","nganh":"Mỹ phẩm","mo_ta":"Landing serum dưỡng sáng sang trọng, có thanh kéo trước–sau và combo giá.","mau":"#c7a456"},{"slug":"gia-dung-bep","ten":"KITCHI AirPro 7L","nganh":"Đồ gia dụng / nhà bếp","mo_ta":"Landing page nồi chiên không dầu hiện đại, chỉn chu cho shop gia dụng online.","mau":"#f05a35"},{"slug":"me-be-mam","ten":"Mầm Baby — Địu Trợ Lực MamaHug Ergo","nganh":"Mẹ & Bé","mo_ta":"Landing page bán địu em bé trợ lực phong cách pastel ấm áp, tích hợp 4 tư thế địu, kiểm định an toàn và form đặt hàng COD.","mau":"#eb8f7c"},{"slug":"thoi-trang-linen","ten":"MAISON LIN – Hè dịu dàng","nganh":"Thời trang nữ","mo_ta":"Landing váy linen phong cách tạp chí, chọn màu/size đổi ảnh, bảng size & combo mua 2 giảm 10%.","mau":"#8a6b52"},{"slug":"nuoc-hoa-noir","ten":"MAISON NOIR — Nước Hoa NOIR Élixir 50ml","nganh":"Nước hoa & Phụ kiện cao cấp","mo_ta":"Landing page nước hoa cao cấp nền đen than - vàng ánh kim với hiệu ứng khói mờ, kim tự tháp hương, mini quiz chọn mùi và hộp quà thiệp dấu sáp.","mau":"#d4af68"},{"slug":"noel-qua-tang","ten":"Hộp quà Giáng sinh Ấm Áp","nganh":"Quà tặng Giáng sinh & bánh khúc cây","mo_ta":"Hộp quà mùa lễ gồm bánh khúc cây mini, nến quế và thiệp viết tay.","mau":"#8d2633"},{"slug":"dac-san-que","ten":"Mộc Quê – Đặc sản Tây Bắc","nganh":"Thực phẩm sạch / đặc sản vùng miền","mo_ta":"Landing page hộp quà đặc sản Tây Bắc mộc mạc, chỉn chu cho shop thực phẩm và quà biếu.","mau":"#445b42"},{"slug":"halloween-hoa-trang","ten":"Bộ hoá trang Bí Ngô Nhí","nganh":"Đồ hoá trang & trang trí Halloween","mo_ta":"Bộ áo choàng, mũ bí ngô và giỏ xin kẹo cho bé đi hội Halloween.","mau":"#f47b20"}]};
+const $ = s => document.querySelector(s);
+const vnd = n => n.toLocaleString('vi-VN') + 'đ';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+// bảng giá
+$('#gia').innerHTML = D.goi.map((g, i) => '<div>' + (i === 1 ? '<span class="popular">Nhiều người chọn</span>' : '') + '<h3>' + esc(g.ten) + '</h3><div class="g">' + vnd(g.gia) + '</div><p>' + esc(g.moTaNgan || g.gom) + '</p></div>').join('');
+$('#gnote').textContent = ['Sửa miễn phí ' + D.suaFree + ' lần', D.tenMien && 'Không gồm tên miền (đăng ký hộ nếu cần)', D.giaoTrong && ('Giao trong ' + D.giaoTrong)].filter(Boolean).join(' · ');
+$('#reviews').innerHTML = D.phanHoi.length ? '<h2>Khách nói gì?</h2><div class="review-grid">' + D.phanHoi.map(r => '<blockquote>“' + esc(r) + '”</blockquote>').join('') + '</div>' : '';
+
+// kho mẫu + lọc ngành
+const nganh = ['Tất cả', ...new Set(D.mau.map(m => m.nganh))];
+let loc = 'Tất cả';
+function ve() {
+  $('#loc').innerHTML = nganh.map(n => '<button class="' + (n === loc ? 'on' : '') + '">' + esc(n) + '</button>').join('');
+  [...$('#loc').children].forEach((b, i) => b.onclick = () => { loc = nganh[i]; ve(); });
+  $('#grid').innerHTML = D.mau.filter(m => loc === 'Tất cả' || m.nganh === loc).map((m, i) =>
+    '<article class="card" style="--c:' + esc(m.mau) + '"><div class="frame">' + (D.mau.indexOf(m) < 2 ? '<span class="badge">Mới lên kệ</span>' : '') +
+    '<iframe src="mau/' + esc(m.slug) + '/index.html" loading="lazy" title="' + esc(m.ten) + '"></iframe></div>' +
+    '<div class="meta"><span class="tag">' + esc(m.nganh) + '</span><h2>' + esc(m.ten) + '</h2><p>' + esc(m.mo_ta) + '</p>' +
+    '<div class="act"><a href="mau/' + esc(m.slug) + '/index.html" target="_blank">Xem thử</a><a class="zalo" href="https://zalo.me/' + esc(D.tt.zalo) + '" target="_blank" rel="noopener">Hỏi Zalo</a><button data-s="' + esc(m.slug) + '">Lấy mẫu này</button></div></div></article>').join('');
+  $('#grid').querySelectorAll('button[data-s]').forEach(b => b.onclick = () => mo(b.dataset.s));
+}
+ve();
+
+// đặt mua
+const dlg = $('#dlg'), box = $('#box');
+dlg.onclick = e => { if (e.target === dlg) dong(); };
+function dong() { dlg.classList.remove('on'); document.body.style.overflow = ''; }
+function maDon() { const c = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; let s = ''; for (let i = 0; i < 5; i++) s += c[Math.floor(Math.random() * c.length)]; return 'LP' + s; }
+
+function mo(slug) {
+  const m = D.mau.find(x => x.slug === slug);
+  const cu = JSON.parse(localStorage.getItem('don200ca') || 'null');
+  dlg.classList.add('on'); document.body.style.overflow = 'hidden';
+  box.innerHTML = '<button class="x" onclick="dong()">×</button><h3>Lấy mẫu: ' + esc(m.ten) + '</h3><p class="sub">Bước 1/2 · Chọn gói và để lại thông tin để ông IT liên hệ</p>' +
+    '<div class="opt">' + D.goi.map((g, i) => '<label><input type="radio" name="goi" value="' + g.id + '"' + (i === 0 ? ' checked' : '') + '><span><b>' + esc(g.ten) + (i === 1 ? ' · Nhiều người chọn' : '') + '</b><small>' + esc(g.moTaNgan || g.gom) + '</small></span><span class="p">' + vnd(g.gia) + '</span></label>').join('') + '</div>' +
+    '<label class="deposit" id="depwrap" style="display:none"><input id="deposit" type="checkbox"> Cọc 50% — chuyển trước một nửa</label>' +
+    '<div class="f"><input id="ten" placeholder="Tên của bạn *" value="' + esc(cu?.ten || '') + '"><input id="sdt" inputmode="tel" placeholder="Số Zalo / điện thoại *" value="' + esc(cu?.sdt || '') + '">' +
+    '<input id="shop" placeholder="Tên shop / sản phẩm bạn bán" value="' + esc(cu?.shop || '') + '"><textarea id="ghi" placeholder="Muốn thêm gì? (màu, chữ, tính năng…)"></textarea></div>' +
+    '<div class="err" id="err"></div><button class="btn" id="tiep">Tiếp tục — tới bước chuyển khoản</button>';
+  $('#tiep').onclick = () => {
+    const ten = $('#ten').value.trim(), sdt = $('#sdt').value.replace(/[^\d+]/g, '');
+    if (!ten) return $('#err').textContent = 'Bạn điền tên giúp nhé.';
+    if (sdt.replace(/\D/g, '').length < 9) return $('#err').textContent = 'Số Zalo/điện thoại chưa đúng.';
+    const g = D.goi.find(x => x.id === box.querySelector('input[name=goi]:checked').value);
+    const coc = ['g2', 'g3'].includes(g.id) && $('#deposit').checked;
+    const don = { ma: maDon(), slug, mau: m.ten, goi: g.ten, gia: coc ? g.gia / 2 : g.gia, giaGoi: g.gia, coc, ten, sdt, shop: $('#shop').value.trim(), ghi: $('#ghi').value.trim(), luc: new Date().toLocaleString('vi-VN') };
+    localStorage.setItem('don200ca', JSON.stringify(don));
+    guiSheet(don);
+    traTien(don);
+  };
+  box.querySelectorAll('input[name=goi]').forEach(r => r.onchange = () => { $('#depwrap').style.display = ['g2', 'g3'].includes(r.value) && r.checked ? 'flex' : (box.querySelector('input[name=goi]:checked').value === 'g2' || box.querySelector('input[name=goi]:checked').value === 'g3' ? 'flex' : 'none'); });
+}
+
+function ndCk(d) { return d.ma + ' ' + d.sdt.replace(/\D/g, '').slice(-4); }
+// gửi đơn về Google Sheet của chủ (Apps Script)
+function guiSheet(d) {
+  if (!D.tt.sheet) return;
+  fetch(D.tt.sheet, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(Object.assign({ loai: 'don', nd: ndCk(d) }, d)) }).catch(() => {});
+}
+// hỏi sheet xem tiền đã về chưa (SePay báo về sheet)
+let hoi = null;
+function choTien(d) {
+  clearInterval(hoi); if (!D.tt.sheet) return;
+  const bd = Date.now();
+  hoi = setInterval(() => {
+    if (!dlg.classList.contains('on') || Date.now() - bd > 20 * 60e3) return clearInterval(hoi);
+    fetch(D.tt.sheet + '?ma=' + d.ma).then(r => r.json()).then(r => { if (r.da_tra) { clearInterval(hoi); daNhan(d); } }).catch(() => {});
+  }, 6000);
+}
+function daNhan(d) {
+  box.innerHTML = '<button class="x" onclick="dong()">×</button><div class="done"><div class="ic">✅</div><h3>Đã nhận ' + vnd(d.gia) + '!</h3>' +
+    '<p class="sub">Đơn <b>' + esc(d.ma) + '</b> · ' + esc(d.mau) + ' · Gói ' + esc(d.goi) + '.<br>Ông IT sẽ nhắn Zalo <b>' + esc(d.sdt) + '</b> để lấy chữ, ảnh, giá của shop bạn. Muốn gửi luôn thì bấm dưới.</p></div>' +
+    '<a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://zalo.me/' + esc(D.tt.zalo) + '" target="_blank" rel="noopener">Gửi tư liệu qua Zalo ' + esc(D.tt.zalo) + '</a>';
+}
+function traTien(d) {
+  const nd = ndCk(d);
+  choTien(d);
+  const qr = 'https://img.vietqr.io/image/' + D.tt.bin + '-' + D.tt.stk + '-qr_only.png?amount=' + d.gia + '&addInfo=' + encodeURIComponent(nd) + '&accountName=' + encodeURIComponent(D.tt.ten);
+  box.innerHTML = '<button class="x" onclick="dong()">×</button><h3>Chuyển khoản ' + vnd(d.gia) + '</h3><p class="sub">Bước 2/2 · Mở app ngân hàng, quét mã — số tiền và nội dung đã điền sẵn</p>' +
+    '<img class="qr" src="' + qr + '" alt="Mã QR chuyển khoản" onerror="this.onerror=null;this.src=\'qr.png\';document.getElementById(\'qrw\').style.display=\'block\'">' +
+    '<div class="warn" id="qrw" style="display:none">Mã QR này chưa có sẵn số tiền — bạn nhập tay <b>' + vnd(d.gia) + '</b> và nội dung <b>' + esc(nd) + '</b> nhé.</div>' +
+    '<div class="tk"><div><span>Ngân hàng</span><b>' + esc(D.tt.nh) + '</b></div>' +
+    '<div><span>Số tài khoản</span><b>' + esc(D.tt.stk) + '<button class="cp" data-c="' + esc(D.tt.stk) + '">Chép</button></b></div>' +
+    '<div><span>Chủ tài khoản</span><b>' + esc(D.tt.ten) + '</b></div>' +
+    '<div><span>Số tiền</span><b>' + vnd(d.gia) + '<button class="cp" data-c="' + d.gia + '">Chép</button></b></div>' +
+    '<div><span>Nội dung</span><b>' + esc(nd) + '<button class="cp" data-c="' + esc(nd) + '">Chép</button></b></div></div>' +
+    '<div class="warn">Ghi <b>đúng nội dung ' + esc(nd) + '</b> để ông IT khớp đơn của bạn. Mẫu: ' + esc(d.mau) + ' · Gói ' + esc(d.goi) + '.</div>' +
+    '<button class="btn" id="xong">Mình đã chuyển khoản</button><button class="btn ghost" id="lai">← Đổi gói / thông tin</button>';
+  box.querySelectorAll('.cp').forEach(b => b.onclick = () => { navigator.clipboard?.writeText(b.dataset.c); b.textContent = 'Đã chép'; setTimeout(() => b.textContent = 'Chép', 1500); });
+  $('#lai').onclick = () => mo(d.slug);
+  $('#xong').onclick = () => { clearInterval(hoi); xong(d, nd); };
+  if (D.tt.sheet) box.querySelector('.warn:last-of-type').insertAdjacentHTML('afterend', '<p class="sub" style="text-align:center;margin-top:10px">⏳ Đang chờ tiền về… chuyển xong trang sẽ tự báo.</p>');
+}
+
+function xong(d, nd) {
+  const tin = 'Chào ông IT, mình vừa chuyển khoản ' + (d.coc ? 'CỌC 50% ' : '') + vnd(d.gia) + ' (nội dung: ' + nd + ').\nMẫu: ' + d.mau + ' (' + d.slug + ')\nGói: ' + d.goi + (d.coc ? ' — CỌC 50% của ' + vnd(d.giaGoi) : '') + '\nTên: ' + d.ten + ' · Zalo: ' + d.sdt + (d.shop ? '\nShop: ' + d.shop : '') + (d.ghi ? '\nGhi chú: ' + d.ghi : '');
+  navigator.clipboard?.writeText(tin);
+  box.innerHTML = '<button class="x" onclick="dong()">×</button><div class="done"><div class="ic">🐟</div><h3>Đơn ' + esc(d.ma) + ' đã sẵn sàng</h3>' +
+    '<p class="sub">Tin nhắn đơn hàng đã được chép sẵn. Bấm một nút bên dưới, <b>dán</b> vào khung chat và gửi — ông IT kiểm tra tiền về rồi bắt tay làm landing cho bạn.</p></div>' +
+    '<div class="tk" style="white-space:pre-wrap;font-size:13px;padding:12px 14px;color:#3f3f46">' + esc(tin) + '</div>' +
+    '<a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://zalo.me/' + esc(D.tt.zalo) + '" target="_blank" rel="noopener">Gửi qua Zalo ' + esc(D.tt.zalo) + '</a>' +
+    '<a class="btn alt" style="display:block;text-align:center;text-decoration:none" href="' + esc(D.tt.mess) + '" target="_blank" rel="noopener">Gửi qua Messenger Fanpage</a>' +
+    '<button class="btn ghost" id="cp2">Chép lại tin nhắn</button>';
+  $('#cp2').onclick = () => { navigator.clipboard?.writeText(tin); $('#cp2').textContent = 'Đã chép ✓'; };
+}
+</script>
+</body></html>
