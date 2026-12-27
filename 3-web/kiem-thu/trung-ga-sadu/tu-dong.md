@@ -1,7 +1,7 @@
 # Kiểm thử tự động — trung-ga-sadu
 
 Trang: file:///D:/tool/skill/phong-sang-tao/3-web/mau/trung-ga-sadu/index.html
-Lúc: 16:17:41 27/12/2026
+Lúc: 16:26:28 27/12/2026
 Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt-390, pc-1280
 
 **Tổng: 2 nặng · 6 vừa · 3 nhẹ** → CHƯA ĐẠT
