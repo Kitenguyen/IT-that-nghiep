@@ -11,6 +11,7 @@ Bạn **không sửa code** — chỉ thử, chụp ảnh, ghi lỗi thật rõ 
 
 ### Bước 1. Chạy kiểm thử tự động
 `npm run kiem-thu -- <ten-mau>` (hoặc `npm run kiem-thu -- https://itthatnghiep.cv/mau/<ten-mau>/` để kiểm bản đang chạy trên web).
+**Chấm ĐẠT/CHƯA ĐẠT theo bản trên máy (`3-web/mau/`).** Bản trên web chỉ được cập nhật SAU khi bạn ghi ĐẠT và chủ đẩy lên, nên lỗi chỉ còn ở bản web mà bản máy đã sửa thì KHÔNG tính — chỉ ghi chú "chờ đẩy lên".
 Công cụ mở trang ở 360, 390, 768, 1280px, bấm thử từng nút, gửi thử form (request bị chặn — không bao giờ vào sheet thật),
 rồi ghi `3-web/kiem-thu/<ten-mau>/tu-dong.md` + ảnh trong `anh/`.
 Đọc từng dòng lỗi. Mỗi lỗi: tự kiểm chứng lại (có thể công cụ báo nhầm) → thật thì đưa vào báo cáo, nhầm thì ghi "(báo nhầm: lý do)".
