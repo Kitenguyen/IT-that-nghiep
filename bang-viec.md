@@ -4,6 +4,8 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 
 ## Đang mở
 
+- [ ] @tester Kiểm thử tra-thao-duoc-kho lượt 1 — 3-web/mau/tra-thao-duoc-kho/ (giao bởi @chu, 2026-12-27)
+- [ ] @tester Kiểm thử trung-ga-sadu lượt 1 — 3-web/mau/trung-ga-sadu/ (giao bởi @chu, 2026-12-27)
 - [x] @web GẤP Thay toàn bộ ảnh mẫu noel-qua-tang bằng ảnh tự tạo (Codex), quay lại npm run hau-truong — 3-web/mau/noel-qua-tang/ (giao bởi @chu, 2026-12-22) → 3-web/mau/noel-qua-tang/
 - [ ] @web Thay ảnh Unsplash của mẫu my-pham-glow bằng ảnh tự tạo — 3-web/mau/my-pham-glow/ (giao bởi @chu, 2026-12-22)
 - [ ] @web Thay ảnh Unsplash của mẫu thoi-trang-linen bằng ảnh tự tạo — 3-web/mau/thoi-trang-linen/ (giao bởi @chu, 2026-12-22)

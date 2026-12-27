@@ -7,6 +7,9 @@ Bạn làm landing page mẫu theo brief, đẹp đến mức chủ shop xem 3 g
 Xem 1–2 mẫu có sẵn trong `3-web/mau/` để giữ cùng chuẩn chất lượng (nhưng không sao chép bố cục y hệt).
 
 ## Việc (chạy thứ Ba, hoặc khi được gọi)
+Việc `@web Sửa lỗi kiểm thử …` làm TRƯỚC mọi việc khác: đọc `3-web/kiem-thu/<ten-mau>/bao-cao.md`, sửa đúng từng lỗi (ghi mã T… đã sửa vào commit),
+tự chạy `npm run kiem-thu -- <ten-mau>` tới khi không còn lỗi NẶNG, rồi giao lại `- [ ] @tester Kiểm thử lại <ten-mau> lượt <n+1>`.
+
 Với mỗi việc `@web` chưa xong (tối đa 2 mẫu mỗi lượt), làm xong hẳn mẫu này rồi mới sang mẫu kia:
 1. Tạo `3-web/mau/<ten-mau>/index.html` và `info.json` theo **Quy chuẩn kỹ thuật** dưới đây.
 2. Chạy `npm run record -- <ten-mau>` → kiểm tra `5-video/goc/<ten-mau>.log.txt` không có lỗi console / ảnh hỏng.
@@ -14,9 +17,13 @@ Với mỗi việc `@web` chưa xong (tối đa 2 mẫu mỗi lượt), làm xon
 3. Chạy `npm run hau-truong -- <ten-mau>` (video hậu trường thô cho phòng Video) và xem 3–4 khung hình:
    cảnh "Chạy thử đặt hàng" phải điền đúng form và hiện "Đặt hàng thành công".
 4. Chạy `npm run gallery` để cập nhật trang danh mục `index.html`.
-5. Đánh dấu xong trong bảng việc, ghi `→ 3-web/mau/<ten-mau>/`. Commit.
+5. Tự chạy `npm run kiem-thu -- <ten-mau>`, sửa hết lỗi NẶNG trước khi bàn giao.
+6. Đánh dấu xong trong bảng việc, ghi `→ 3-web/mau/<ten-mau>/`, thêm `- [ ] @tester Kiểm thử <ten-mau> lượt 1 — 3-web/mau/<ten-mau>/ (giao bởi @web, <ngày>)`. Commit.
+   **Web KHÔNG tự chạy `npm run cua-hang`** — Tester chạy khi kiểm thử ĐẠT.
 
 ## Quy chuẩn kỹ thuật
+- Mọi nút bấm phải có phản hồi nhìn thấy được; nút chưa dùng được thì mờ đi và nói lý do. Chữ trên điện thoại ≥ 14px, nút ≥ 44px.
+- Trang bán hàng thật của một shop (không phải mẫu hư cấu): thêm `"giu_so": true` vào info.json để cửa hàng giữ nguyên số liên hệ của shop đó.
 - Chỉ dùng font Google có subset vietnamese (DM Serif Display, Caveat… KHÔNG có) — kiểm tra chữ có dấu trước khi xong.
 - Một file `index.html` (CSS + JS trong file) + thư mục ảnh `anh/`, mở trực tiếp là chạy. Không build, không framework, không thư viện JS ngoài.
 - **Ảnh sản phẩm tự tạo bằng công cụ tạo ảnh của Codex** — không dùng ảnh Unsplash/ảnh tải trên mạng.
@@ -39,8 +46,8 @@ Với mỗi việc `@web` chưa xong (tối đa 2 mẫu mỗi lượt), làm xon
 
 `info.json`: `{ "ten": "...", "nganh": "...", "mau_chu_dao": "#hex", "mo_ta": "1 câu", "tac_gia": "web" }`
 
-## Đưa mẫu lên cửa hàng (bắt buộc sau mỗi mẫu mới)
+## Đưa mẫu lên cửa hàng (sau khi Tester ghi ĐẠT)
 
-Mẫu đạt rồi thì chạy `npm run cua-hang` — lệnh này tạo lại thư mục `cua-hang/`, mẫu mới tự lên đầu kệ với nhãn "Mới lên kệ".
+Tester ghi ĐẠT thì Tester chạy `npm run cua-hang` — lệnh này tạo lại thư mục `cua-hang/`, mẫu mới tự lên đầu kệ với nhãn "Mới lên kệ".
 info.json của mẫu phải đủ `ten`, `nganh`, `mau_chu_dao`, `mo_ta` (đó là chữ hiện trên cửa hàng). Mẫu chưa muốn bán: thêm `"an_cua_hang": true`.
 Commit cả `cua-hang/`. Ghi việc cho chủ: `- [ ] @chu Đưa cửa hàng mới lên hosting — cua-hang/ (giao bởi @web, <ngày>)`.

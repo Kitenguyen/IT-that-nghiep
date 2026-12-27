@@ -9,7 +9,8 @@
     "giong": "node tools/doc-giong.mjs",
     "hau-truong": "node tools/hau-truong.mjs",
     "tiktok": "node tools/tiktok.mjs",
-    "cua-hang": "node tools/cua-hang.mjs"
+    "cua-hang": "node tools/cua-hang.mjs",
+    "kiem-thu": "node tools/kiem-thu.mjs"
   },
   "dependencies": {
     "playwright-core": "^1.49.0"

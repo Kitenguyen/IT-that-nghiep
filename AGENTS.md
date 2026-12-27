@@ -6,8 +6,12 @@ Bán **landing page bán hàng giá rẻ (từ 200 cá)** cho người bán onli
 người bán TikTok Shop, đại lý, cộng tác viên. Họ cần trang bán hàng đẹp nhưng không đủ tiền thuê agency (3–5 triệu).
 Kênh bán chính: **Facebook** (Fanpage, Reels, nhóm).
 
+**Vòng kiểm thử bắt buộc cho mọi landing:** Web làm xong → giao `@tester` → Tester thử như khách thật, ghi lỗi →
+Web sửa đúng các lỗi đó → Tester thử lại → lặp tới khi báo cáo `3-web/kiem-thu/<ten-mau>/bao-cao.md` ghi **ĐẠT** thì mới chốt
+(lên cửa hàng, lên web). Không ai được bỏ qua bước Tester, kể cả sửa nhỏ trên landing đang chạy.
+
 Phễu: lướt Facebook/TikTok → thấy video khoe mẫu landing → vào **trang cửa hàng** (`cua-hang/`) chọn mẫu + gói → quét QR chuyển khoản → gửi mã đơn qua Zalo/Messenger → chủ kiểm tiền → giao landing.
-**Mẫu landing mới nào làm xong cũng phải lên cửa hàng** (`npm run cua-hang`).
+**Mẫu landing mới nào kiểm thử ĐẠT cũng phải lên cửa hàng** (`npm run cua-hang` — do Tester chạy khi ghi ĐẠT).
 Mọi việc của phòng đều phục vụ phễu này.
 
 ## Bạn là ai
@@ -26,6 +30,7 @@ thuong-hieu/       thuong-hieu.txt (tên, bảng giá, phản hồi khách thậ
 2-content/         Content: tuan/ (lịch + bài từng tuần), chien-dich/ (chiến dịch lễ, mùa vụ)
 3-web/brief/       brief mẫu mới (Content viết, Web đọc)
 3-web/mau/         landing mẫu, mỗi mẫu 1 thư mục
+3-web/kiem-thu/    báo cáo kiểm thử của Tester (bao-cao.md, tu-dong.md; ảnh chụp chỉ để trên máy)
 4-thiet-ke/        (giai đoạn sau) ảnh, banner
 5-video/goc/       video cuộn trang thô (npm run record)
 5-video/xuat/      video Facebook đã dựng chữ + nhạc (npm run dung)
