@@ -49,7 +49,8 @@ cpSync(join(root, 'thuong-hieu', 'thanh-toan', tt.anh_qr), join(out, 'qr.png'));
 // Mẫu trưng bày trên cửa hàng: số điện thoại/Zalo giả trong mẫu đổi thành Zalo của chủ (khách bấm là hỏi được ngay). Ô placeholder giữ nguyên.
 const SO = String(tt.zalo).replace(/\D/g, ''), SO_DEP = SO.replace(/^(\d{4})(\d{3})(\d{3})$/, '$1 $2 $3');
 const DT = /(^|[^0-9])(0[35789]\d{1,2}[ .]?\d{3}[ .]?\d{3,4})(?![0-9])/g;
-for (const m of mau) { const f = join(out, 'mau', m.slug, 'index.html'); if (!existsSync(f)) continue;
+// Trang bán hàng thật (info.json có "giu_so": true) giữ nguyên số liên hệ của shop đó.
+for (const m of mau) { const f = join(out, 'mau', m.slug, 'index.html'); if (m.giu_so || !existsSync(f)) continue;
   let h = readFileSync(f, 'utf8');
   h = h.replace(/(zalo\.me\/)\d+/g, '$1' + SO).replace(/(tel:)\+?\d+/g, '$1' + SO);
   const giu = []; h = h.replace(/placeholder="[^"]*"/g, x => (giu.push(x), '\u0000' + (giu.length - 1) + '\u0000'));
