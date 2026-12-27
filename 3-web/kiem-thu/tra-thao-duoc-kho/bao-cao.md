@@ -1,3 +1,20 @@
+## Lượt 3 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
+
+Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit đang kiểm tra: `5fa7015`
+
+Đã chạy `npm run kiem-thu -- tra-thao-duoc-kho` và `npm run kiem-thu -- https://itthatnghiep.cv/mau/tra-thao-duoc-kho/` ở 360, 390, 768, 1280px. Bản máy tự động 0 lỗi nặng/vừa/nhẹ; bản live báo 2 nặng, 3 vừa, 3 nhẹ. Đã tự thử cả hai bản ở 360px và 1280px. Route Playwright chặn mọi request `script.google.com` và trả dữ liệu giả; không gửi đơn vào Sheet.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| T1 | NẶNG | live 360, 1280 | Nút đầu trang “Đặt trà” vẫn trỏ tới `#dat-tra`, phần tử đích `display:none`; khu đặt hàng dùng được là `#ux-dat-hang`. Bản máy đã trỏ đúng. | Mở bản live → bấm “Đặt trà” ở header; kiểm tra href và phần tử đích ở cả hai màn. | CTA cuộn đến form/giỏ đang hiển thị. | `anh/manual-web-360-order.jpg` |
+| T2 | NẶNG | live 360, 1280 | Nút “Thêm vào đơn” của Tía tô không thêm được vào giỏ và không hiện cách hỏi giá. Lỗi im lặng lượt 2 vẫn còn trên live; tự động lượt này cũng báo đúng. Bản máy có link Zalo hỏi giá. | Mở thẻ Tía tô → bấm “Thêm vào đơn” → giỏ vẫn rỗng và không có link Zalo/thông báo. | Hiện ngay CTA hỏi giá qua Zalo 0355532863 hoặc phản hồi rõ ràng có thể thao tác. | `anh/manual-web-360-order.jpg` |
+| T3 | VỪA | live 360, 390, 768 | Ba link điều hướng header “Sáu loại trà”, “Cách pha”, “Đặt trà” cao 18px; khó chạm trên điện thoại. Bản máy đã sửa vùng chạm. | Mở live ở 360px và thử chạm ba link header; kiểm tra kích thước do tự động ghi nhận. | Vùng chạm cao tối thiểu 40px. | `anh/dt-360-man-dau.jpg` |
+| T4 | NHẸ | live 360, 390, 768 | Nhãn loại trà trong hình pha còn 9–10px; chữ phụ quy trình khoảng 11–12px. | Xem khu pha trà và nhãn các loại trà trên live ở 360px. | Tăng cỡ chữ phụ để người lớn tuổi đọc dễ hơn. | `anh/manual-web-360-order.jpg` |
+
+Đã đối chiếu cả 6 loại và hai khối lượng trên bản máy: Cà gai leo/Xạ đen 150.000đ/300.000đ (giá gốc 370.000đ/740.000đ); Dây thìa canh 200.000đ/400.000đ; Lá sen 175.000đ/349.000đ (gốc 250.000đ/500.000đ); Hoa cúc chi 500.000đ/1.000.000đ; Tía tô hiện cách liên hệ. Không có cây xăng xê. Trò pha đã chạy hết chọn trà → thêm lá → rót nước → hãm → tua nhanh → rót chén; trạng thái cuối và phiếu pha hiển thị. Đã xem ảnh 360px bản máy và live: không thấy tràn ngang hay ảnh méo.
+
+Đã thử giỏ nhiều loại: Cà gai leo 1kg × 1 và Xạ đen 1kg × 2 cho 900.000đ. Body JSON mock có đúng hai mặt hàng, giá/số lượng/lineTotal, COD và `subtotal`/`grandTotal` 900000. Form hợp lệ có xác nhận; mock mạng 500 trên cả bản máy và live đều báo lỗi và giữ nút Zalo. Link Zalo quan sát được là `https://zalo.me/0355532863`. Không phát hiện lỗi JS. Lỗi lượt 2 về CTA header, Tía tô và vùng chạm: đã thử lại trên live; cả ba vẫn còn. Các lỗi Tía tô báo trên bản máy trước đó đã được sửa; bản máy hiện có link Zalo.
+
 ## Lượt 2 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
 
 Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit bản máy: `7033b29`

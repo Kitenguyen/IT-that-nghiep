@@ -1,21 +1,14 @@
 # Kiểm thử tự động — tra-thao-duoc-kho
 
 Trang: file:///D:/tool/skill/phong-sang-tao/3-web/mau/tra-thao-duoc-kho/index.html
-Lúc: 16:22:12 27/12/2026
+Lúc: 17:41:57 27/12/2026
 Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt-390, pc-1280
 
-**Tổng: 2 nặng · 3 vừa · 3 nhẹ** → CHƯA ĐẠT
+**Tổng: 0 nặng · 0 vừa · 0 nhẹ** → ĐẠT (phần tự động)
 
 ## Lỗi
 
-1. **[NẶNG] Nút bấm không phản hồi** (dt-390) — "Thêm vào đơn" (button.btn) trong "Tía tô khô"
-2. **[NẶNG] Nút bấm không phản hồi** (pc-1280) — "Đặt trà" (a.btn.head-cta); "Thêm vào đơn" (button.btn) trong "Tía tô khô"
-3. **[VỪA] Nút/ô quá nhỏ khó bấm (< 40px)** (dt-360) — "Sáu loại trà" (a) 61×18px; "Cách pha" (a) 52×18px; "Đặt trà" (a) 39×18px
-4. **[VỪA] Nút/ô quá nhỏ khó bấm (< 40px)** (dt-390) — "Sáu loại trà" (a) 61×18px; "Cách pha" (a) 52×18px; "Đặt trà" (a) 39×18px
-5. **[VỪA] Nút/ô quá nhỏ khó bấm (< 40px)** (tablet-768) — "Sáu loại trà" (a) 61×18px; "Cách pha" (a) 52×18px; "Đặt trà" (a) 39×18px
-6. **[NHẸ] Chữ quá nhỏ (< 13px)** (dt-360) — "Nắng ghé qua, trà vừa kịp ấm" (span.photo-label) 11px; "Tía tô khô" (span) 9px; "Xạ đen" (span) 9px; "Dây thìa canh" (span) 9px; "Hoa cúc chi" (span) 9px; "Lá sen khô" (span) 9px; "Cà gai leo khô" (span) 9px; "Tía tô phơi/sấy khô" (span#brewIngredient) 11px; "Thơm lá, vị thanh dịu" (span#brewTaste) 11px; "Đỏ tím nhạt / hồng tím" (span#brewColor) 11px; "1 thìa nhỏ / 250 ml · nước sôi · 4 phút" (span#brewMethod) 11px; "01 / 04" (span#stageStep) 11px
-7. **[NHẸ] Chữ quá nhỏ (< 13px)** (dt-390) — "Nắng ghé qua, trà vừa kịp ấm" (span.photo-label) 11px; "Tía tô khô" (span) 9px; "Xạ đen" (span) 9px; "Dây thìa canh" (span) 9px; "Hoa cúc chi" (span) 9px; "Lá sen khô" (span) 9px; "Cà gai leo khô" (span) 9px; "Tía tô phơi/sấy khô" (span#brewIngredient) 11px; "Thơm lá, vị thanh dịu" (span#brewTaste) 11px; "Đỏ tím nhạt / hồng tím" (span#brewColor) 11px; "1 thìa nhỏ / 250 ml · nước sôi · 4 phút" (span#brewMethod) 11px; "01 / 04" (span#stageStep) 11px
-8. **[NHẸ] Chữ quá nhỏ (< 13px)** (tablet-768) — "Nắng ghé qua, trà vừa kịp ấm" (span.photo-label) 11px; "Tía tô khô" (span) 10px; "Xạ đen" (span) 10px; "Dây thìa canh" (span) 10px; "Hoa cúc chi" (span) 10px; "Lá sen khô" (span) 10px; "Cà gai leo khô" (span) 10px; "Tía tô phơi/sấy khô" (span#brewIngredient) 12px; "Thơm lá, vị thanh dịu" (span#brewTaste) 12px; "Đỏ tím nhạt / hồng tím" (span#brewColor) 12px; "1 thìa nhỏ / 250 ml · nước sôi · 4 phút" (span#brewMethod) 12px; "01 / 04" (span#stageStep) 11px
+Không thấy lỗi tự động.
 
 ## Bấm thử ở dt-390
 
@@ -52,7 +45,7 @@ Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt
 - ✓ "Thêm vào đơn" (button.btn) trong "Hoa cúc chi"
 - ✓ "500g" (button) trong "Tía tô khô"
 - ✓ "1kg" (button) trong "Tía tô khô"
-- ✗ "Thêm vào đơn" (button.btn) trong "Tía tô khô" — KHÔNG PHẢN HỒI
+- ✓ "Thêm vào đơn" (button.btn) trong "Tía tô khô"
 - ✓ "bank" (input)
 - ✓ "Tiệm Trà Thảo Dược · SADU" (a.foot-brand)
 - ✓ "Sáu loại trà" (a)
@@ -71,7 +64,7 @@ Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt
 - ✓ "Phiếu pha" (a)
 - ✓ "Đặt trà" (a)
 - ↗ "Zalo 0355532863" (a)
-- ✗ "Đặt trà" (a.btn.head-cta) — KHÔNG PHẢN HỒI
+- ✓ "Đặt trà" (a.btn.head-cta)
 - ✓ "Xem giá & đặt mua" (a.btn)
 - ✓ "Thử pha trà" (a.btn.light)
 - ✓ "Tía tô khô" (button.tea-choice)
@@ -103,7 +96,7 @@ Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt
 - ✓ "Thêm vào đơn" (button.btn) trong "Hoa cúc chi"
 - ✓ "500g" (button) trong "Tía tô khô"
 - ✓ "1kg" (button) trong "Tía tô khô"
-- ✗ "Thêm vào đơn" (button.btn) trong "Tía tô khô" — KHÔNG PHẢN HỒI
+- ✓ "Thêm vào đơn" (button.btn) trong "Tía tô khô"
 - ✓ "bank" (input)
 - ✓ "Tiệm Trà Thảo Dược · SADU" (a.foot-brand)
 - ✓ "Sáu loại trà" (a)

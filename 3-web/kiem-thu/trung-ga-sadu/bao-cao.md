@@ -1,3 +1,19 @@
+## Lượt 3 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
+
+Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit đang kiểm tra: `5fa7015`
+
+Đã chạy `npm run kiem-thu -- trung-ga-sadu` và `npm run kiem-thu -- https://itthatnghiep.cv/mau/trung-ga-sadu/` ở 360, 390, 768, 1280px. Cảnh báo tự động “Gõ nhẹ lên trứng” là báo nhầm: đã gõ 3 lần và thấy trạng thái mở. Cảnh báo chữ ảnh “12 quả mỗi hộp” bị cắt cũng là báo nhầm sau khi mở ảnh và xác nhận chữ còn nguyên. Đã tự thử bản máy/live ở 360px và 1280px; tất cả request `script.google.com` bị route chặn và trả JSON giả, không có đơn thật.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| T1 | NẶNG | live 360, 1280 | Bản live vẫn gửi 2 POST giống hệt nhau cho một đơn khi bấm nút hai lần liền; bản máy chỉ gửi 1 POST. Lỗi lượt 2 chưa được sửa trên live. | Điền form hợp lệ → chọn 4 hộp → bấm “Đặt hàng” liên tiếp; đếm POST đã bị chặn và so hai body. | Khóa submit khi đang gửi và sau khi đã nhận thành công; mỗi đơn chỉ tạo 1 POST. | `anh/manual-web-360-order.jpg` |
+| T2 | VỪA | live 360, 390 | Link điều hướng header cao 20px; logo cao 34px; vùng chạm khó dùng. Bản máy đã được chỉnh. | Mở bản live ở 360px → thử các link “Các gói trứng”, “Giao & bảo quản”, “Câu hỏi”, “Đặt hàng”. | Tăng vùng chạm link lên ít nhất 40px, giữ header gọn và dễ bấm. | `anh/dt-360-man-dau.jpg` |
+| T3 | NHẸ | live 360, 390, 768 | Chữ phụ ở mô tả, nhãn trò trứng, đơn vị giá và nút Zalo còn khoảng 12px. | Mở ảnh chụp live 360px; đọc phần hero, trò trứng và giá. | Tăng cỡ chữ phụ để đọc dễ hơn trên điện thoại. | `anh/manual-web-360-order.jpg` |
+
+Đã chơi hết trò đập trứng trên cả hai kích thước: gõ đủ ba lần, chạm lòng đỏ, thử chảo, bật/tắt âm thanh, đặt lại và kéo thanh so sánh. Trò phản hồi đúng; hai cảnh báo tự động về nút trứng và chữ ảnh được xác nhận là báo nhầm. Đã chọn cả 3 gói: 1 hộp 119.500đ + ship 30.000đ = 149.500đ; 4 hộp 358.500đ freeship, tặng bột ớt SADU 50g; 8 hộp 717.000đ freeship. Bản máy và live hiển thị đúng tổng. Form trống báo lỗi từng trường; body JSON mock của gói 4 có `price: 358500`, `shippingFee: 0`, `grandTotal: 358500`, COD và quà trong ghi chú. Mock mạng lỗi hiện thông báo và giữ đường Zalo 0355532863. Không thấy lỗi JS hay tràn ngang khi xem ảnh.
+
+Lỗi lượt 2 về gửi trùng đã thử lại: bản máy sửa xong, live còn gửi trùng. Vùng chạm và chữ phụ nhỏ vẫn còn trên live. Vì T1 NẶNG và T2 VỪA còn tồn tại nên chưa đạt.
+
 ## Lượt 2 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
 
 Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit bản máy: `7033b29`
