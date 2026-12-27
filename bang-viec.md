@@ -4,10 +4,11 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 
 ## Đang mở
 
+- [ ] @tester Kiểm thử lại SADU lượt 2 (giao bởi @web, 2026-12-27)
 - [x] @tester Kiểm thử tra-thao-duoc-kho lượt 1 — 3-web/mau/tra-thao-duoc-kho/ (giao bởi @chu, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (CHƯA ĐẠT; T1 nút Đặt trà trỏ vùng ẩn, T2 target điều hướng nhỏ)
 - [x] @tester Kiểm thử trung-ga-sadu lượt 1 — 3-web/mau/trung-ga-sadu/ (giao bởi @chu, 2026-12-27) → 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (CHƯA ĐẠT; T1 gửi trùng khi bấm liên tiếp)
-- [ ] @web Sửa lỗi kiểm thử lượt 1 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27)
-- [ ] @web Sửa lỗi kiểm thử lượt 1 trung-ga-sadu — 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (giao bởi @tester, 2026-12-27)
+- [x] @web Sửa lỗi kiểm thử lượt 1 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/tra-thao-duoc-kho/
+- [x] @web Sửa lỗi kiểm thử lượt 1 trung-ga-sadu — 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/trung-ga-sadu/
 - [x] @web GẤP Thay toàn bộ ảnh mẫu noel-qua-tang bằng ảnh tự tạo (Codex), quay lại npm run hau-truong — 3-web/mau/noel-qua-tang/ (giao bởi @chu, 2026-12-22) → 3-web/mau/noel-qua-tang/
 - [ ] @web Thay ảnh Unsplash của mẫu my-pham-glow bằng ảnh tự tạo — 3-web/mau/my-pham-glow/ (giao bởi @chu, 2026-12-22)
 - [ ] @web Thay ảnh Unsplash của mẫu thoi-trang-linen bằng ảnh tự tạo — 3-web/mau/thoi-trang-linen/ (giao bởi @chu, 2026-12-22)
