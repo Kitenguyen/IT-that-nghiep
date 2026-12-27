@@ -1,3 +1,22 @@
+## Lượt 2 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
+
+Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit bản máy: `7033b29`
+
+Đã chạy `npm run kiem-thu -- tra-thao-duoc-kho` và `npm run kiem-thu -- https://itthatnghiep.cv/mau/tra-thao-duoc-kho/` (360, 390, 768, 1280px). Đã tự thử bản máy và bản đang chạy ở 360px, 1280px. Mọi request tới `script.google.com` bị chặn bằng route Playwright và chỉ nhận phản hồi giả; không có đơn thật.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| T1 | NẶNG | web 360, 1280 | CTA “Đặt trà” trên header trỏ tới `#dat-tra`, phần tử này `display:none`; vùng đặt hàng thực tế là `#ux-dat-hang`. Bản máy đã sửa và trỏ đúng `#ux-dat-hang`, nhưng bản đang chạy vẫn lỗi. | Mở bản đang chạy → bấm “Đặt trà” → trang không cuộn tới giỏ/form đang dùng. Đã xác nhận `href` và `display:none` ở cả hai kích thước. | Bản đang chạy trỏ tới khu đặt hàng đang hiển thị. | `anh/manual-web-360-order.jpg` |
+| T2 | NẶNG | web 360, 1280 | Tía tô ghi “Giá vui lòng hỏi shop”, nhưng bấm “Thêm vào đơn” không thêm hàng và không hiện đường hỏi giá/thông báo. Trên bản máy, cùng thao tác sinh link “Liên hệ Zalo để hỏi giá”. | Mở bản đang chạy → tới thẻ Tía tô → bấm “Thêm vào đơn” → giỏ vẫn rỗng, không có CTA liên hệ. | Hiện CTA Zalo 0355532863 hoặc phản hồi rõ ràng để khách hỏi/đặt được loại này. | `anh/manual-web-360-order.jpg` |
+| T3 | VỪA | web 360, 390, 768 | Link điều hướng “Sáu loại trà”, “Cách pha”, “Đặt trà” trên header chỉ cao 18px; vùng chạm khó dùng trên điện thoại. Bản máy đã sửa. | Mở bản đang chạy ở 360px → đo/thử chạm các link trên header. | Vùng chạm cao ít nhất 40px. | `anh/dt-360-man-dau.jpg` |
+| T4 | NHẸ | web 360, 390 | Tên các loại trà trong phần minh hoạ pha trà cỡ 9px, chữ phụ quy trình cỡ 11px, khó đọc với người lớn tuổi. | Mở phần “Pha trà bằng ảnh thật” trên bản đang chạy ở 360px. | Tăng chữ nhãn/chú thích để đọc được trên điện thoại. | `anh/manual-web-360-order.jpg` |
+
+Kiểm tra bản máy: đủ 6 loại, không còn “cây xăng”; đã đổi cả 500g/1kg và đối chiếu giá với brief, gồm giá gốc/giá hiện tại hiển thị theo lựa chọn. Tía tô hiện “Giá vui lòng hỏi shop”; bấm “Thêm vào đơn” không thêm hàng nhưng hiện link “Liên hệ Zalo để hỏi giá” (`https://zalo.me/0355532863`). Ở bản đang chạy, thao tác không hiện link hay thông báo nên khách không có phản hồi. Trò pha đã đi đủ chọn trà → thêm trà → rót nước → hãm → tua nhanh → rót chén; trạng thái kết thúc và phiếu pha khớp loại đã chọn. CTA header của bản máy trỏ tới khu giỏ đang hiển thị.
+
+Đã thử giỏ nhiều loại: Cà gai leo 1kg × 1 + Xạ đen 1kg × 2 = 900.000đ. Body JSON bị chặn có đúng hai mặt hàng, đơn giá, số lượng, `lineTotal`, `subtotal`/`grandTotal` 900000 và COD. Form thiếu/sai trường báo lỗi; mock mạng 500 hiện thông báo chưa nhận đơn và giữ đường gửi qua Zalo. Không có lỗi JS hoặc tràn ngang trong lần thử tay.
+
+Đã xem ảnh chụp 360px của bản máy và bản web. Lỗi CTA và vùng chạm lượt 1: **đã sửa trên bản máy, chưa sửa trên bản đang chạy**. Tự động báo Tía tô không phản hồi là báo đúng trên bản đang chạy; báo nhầm trên bản máy vì thao tác sinh link Zalo để hỏi giá.
+
 ## Lượt 1 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
 
 Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit đang kiểm tra: `169cf0d`

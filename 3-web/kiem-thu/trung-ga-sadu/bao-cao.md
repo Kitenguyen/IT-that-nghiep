@@ -1,3 +1,21 @@
+## Lượt 2 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
+
+Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit bản máy: `7033b29`
+
+Đã chạy `npm run kiem-thu -- trung-ga-sadu` và `npm run kiem-thu -- https://itthatnghiep.cv/mau/trung-ga-sadu/` (360, 390, 768, 1280px). Đã tự thử bản máy và bản đang chạy ở 360px, 1280px. Mọi request tới `script.google.com` bị chặn bằng route Playwright và chỉ nhận phản hồi giả; không có đơn thật.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| T1 | NẶNG | web 360, 1280 | Bấm gửi liên tiếp tạo 2 POST giống nhau trên bản đang chạy. Bản máy chỉ gửi 1 POST trong cùng thao tác. | Bản web → nhập thông tin hợp lệ → chọn gói 4 hộp → bấm “Đặt hàng” hai lần liền khi nút hoạt động lại → route chặn ghi 2 body giống nhau. | Chặn submit lần hai sau khi đã gửi/đang gửi; một xác nhận chỉ tạo một đơn. | `anh/manual-web-360-order.jpg` |
+| T2 | VỪA | web 360, 390 | Header có link cao 20px; logo cao 34px. Khó bấm chính xác trên điện thoại. Bản máy đã sửa vùng chạm. | Mở bản đang chạy ở 360px → thử link “Các gói trứng”, “Giao & bảo quản”, “Câu hỏi”, “Đặt hàng”. | Link cao ít nhất 40px, logo có vùng chạm thoải mái. | `anh/dt-360-man-dau.jpg` |
+| T3 | NHẸ | web 360, 390 | Chữ phụ như nhãn trò trứng, đơn vị giá và ghi chú còn khoảng 11–12px. | Xem hero, trò đập trứng và chú thích trên bản đang chạy ở 360px. | Tăng cỡ nhãn/chú thích để đọc dễ hơn. | `anh/manual-web-360-order.jpg` |
+
+Đã chơi trò đập trứng từ đầu tới cuối ở 360px và 1280px: gõ đủ 3 lần, xác nhận trứng mở, chạm lòng đỏ, thử chảo, bật/tắt âm thanh, làm lại; thanh so sánh đổi được. Cảnh báo tự động “nút trứng không phản hồi” là báo nhầm do chỉ thử một lần trong khi trò cần ba lần. Nhãn “Ảnh minh hoạ 12 quả mỗi hộp” hiển thị đầy đủ khi mở ảnh; cảnh báo cắt chữ là báo nhầm.
+
+Đã chọn lần lượt cả 3 gói ở bản máy và bản web. Tổng tóm tắt/sticky khớp brief: 1 hộp 119.500đ + ship 30.000đ = 149.500đ; 4 hộp 358.500đ freeship và tặng bột ớt 50g; 8 hộp 717.000đ freeship. Body JSON gói 4 bị chặn có `price:358500`, `shippingFee:0`, `grandTotal:358500`, COD và quà trong ghi chú. Form trống báo lỗi rõ ngay dưới trường; mock mạng 500 báo lỗi và còn link Zalo 0355532863. Không có lỗi JS.
+
+Đã xem ảnh chụp 360px bản máy và web; không thấy tràn ngang. Lỗi gửi trùng lượt 1: **đã sửa trên bản máy, chưa sửa trên bản đang chạy**. Bản đang chạy còn lỗi T1/T2 nên chưa đạt.
+
 ## Lượt 1 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
 
 Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit đang kiểm tra: `169cf0d`
