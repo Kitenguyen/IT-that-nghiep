@@ -17,3 +17,5 @@ thuong-hieu/nhac/
 thuong-hieu/thanh-toan/apps-script.gs
 .tam-kiem-tra/
 3-web/kiem-thu/*/anh/
+3-web/kiem-thu/**/*.json
+3-web/kiem-thu/*-web/
