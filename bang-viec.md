@@ -13,7 +13,9 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [x] @tester Kiểm thử lại SADU lượt 4 (giao bởi @web, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (CHƯA ĐẠT: live CTA ẩn/Tía tô im lặng; thêm lỗi +/- giỏ và submit trùng); 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (CHƯA ĐẠT: live submit trùng, vùng chạm nhỏ, chữ phụ nhỏ)
 - [x] @web Sửa lỗi kiểm thử lượt 4 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/tra-thao-duoc-kho/ (T1 CTA tới giỏ/form đang hiển thị; T2 Tía tô có đường hỏi Zalo 0355532863; T3 +/- truy theo mã mặt hàng; T4 khóa gửi trùng; T5 vùng chạm nav ≥40px, T6 tăng chữ phụ; tự động 0 lỗi nặng)
 - [x] @web Sửa lỗi kiểm thử lượt 4 trung-ga-sadu — 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/trung-ga-sadu/ (T1 khóa gửi trùng; T2 vùng chạm logo/link ≥40px; T3 tăng chữ phụ; tự động 0 lỗi nặng)
-- [ ] @tester Kiểm thử lại SADU lượt 5 (giao bởi @web, 2026-12-27)
+- [x] @tester Kiểm thử lại SADU lượt 5 (giao bởi @web, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md; 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (cả hai ĐẠT trên bản local; tự động 0 lỗi, payload/giá/luồng tương tác đúng, request bị chặn)
+- [ ] @chu Đưa tra-thao-duoc-kho lên web — đã kiểm thử ĐẠT lượt 5
+- [ ] @chu Đưa trung-ga-sadu lên web — đã kiểm thử ĐẠT lượt 5
 - [x] @tester Kiểm thử tra-thao-duoc-kho lượt 1 — 3-web/mau/tra-thao-duoc-kho/ (giao bởi @chu, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (CHƯA ĐẠT; T1 nút Đặt trà trỏ vùng ẩn, T2 target điều hướng nhỏ)
 - [x] @tester Kiểm thử trung-ga-sadu lượt 1 — 3-web/mau/trung-ga-sadu/ (giao bởi @chu, 2026-12-27) → 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (CHƯA ĐẠT; T1 gửi trùng khi bấm liên tiếp)
 - [x] @web Sửa lỗi kiểm thử lượt 1 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/tra-thao-duoc-kho/

@@ -72,3 +72,20 @@ Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-d
 Kết quả tự động đánh dấu “Thêm vào đơn” của Tía tô là không phản hồi: **báo nhầm về chức năng**, vì thao tác mở alert yêu cầu liên hệ Zalo; nút vẫn cần CTA rõ hơn. Không ghi lỗi JS. Không thấy tràn ngang ở 360px.
 
 Lỗi lượt trước đã sửa: không có.
+## Lượt 5 — 2026-12-27 — KẾT LUẬN: ĐẠT
+
+Trang: `3-web/mau/tra-thao-duoc-kho/` (chỉ kiểm bản local)   Commit đang kiểm: `fcecbcf`
+
+Đã chạy `npm run kiem-thu -- tra-thao-duoc-kho`: 0 lỗi nặng, 0 vừa, 0 nhẹ trên 360, 390, 768, 1280px. Đã tự thử bản local ở 360px và 1280px; route chặn mọi request tới Google Apps Script/POST và trả JSON giả, không gửi đơn thật.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| — | — | — | Không phát hiện lỗi cần sửa trên bản local lượt này. | — | — | `anh/luot5-360.jpg` |
+
+Đã xem ảnh chụp bản local 360px. Không thấy tràn ngang; chữ, thẻ sản phẩm, giỏ và form nằm trong khung. Đã thử lại lỗi cũ: CTA “Đặt trà” tới vùng đặt hàng đang hiển thị; Tía tô có CTA Zalo 0355532863; +/- cập nhật đúng từng mặt hàng; bấm gửi hai lần liên tiếp chỉ tạo 1 request mock. Các link điều hướng có kết quả, tự động không ghi lỗi giao diện/vùng chạm.
+
+Đã đổi 500g/1kg của đủ 6 loại và so giá: Cà gai leo, Xạ đen 150.000đ/300.000đ; Dây thìa canh 200.000đ/400.000đ; Lá sen 175.000đ/349.000đ; Hoa cúc chi 500.000đ/1.000.000đ; Tía tô hiện giá liên hệ. Không còn cây xăng xê. Chơi trọn pha trà qua chọn từng loại, thêm trà, rót nước, hãm, tua nhanh, rót chén; phiếu pha cập nhật đúng loại.
+
+Giỏ nhiều mặt hàng Dây thìa canh 1kg × 1 + Xạ đen 1kg × 2 cho tạm tính/tổng 1.000.000đ. Body JSON mock có đúng hai mặt hàng, đơn giá, số lượng, line total, COD và tổng; một lần gửi duy nhất. HTTP 500 hiện thông báo chưa nhận đơn và vẫn có CTA Zalo. Không có lỗi JS trong lượt Playwright.
+
+Lỗi lượt 4 trên bản máy (CTA tới form, đường hỏi giá Tía tô, +/- dòng thứ hai, submit trùng, vùng chạm/chữ nhỏ) đã thử lại trên local: đã sửa, không tái hiện. Lỗi chỉ còn trên bản đang chạy không được kiểm trong lượt này theo phạm vi giao việc.\n

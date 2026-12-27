@@ -65,3 +65,18 @@ Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/
 Đã chọn lần lượt cả ba gói. Tóm tắt và sticky khớp brief: 1 hộp 119.500đ + ship 30.000đ = 149.500đ; 4 hộp 358.500đ freeship, tặng bột ớt 50g; 8 hộp 717.000đ freeship. Form thiếu trường hiện lỗi ngay dưới ô. Payload mock của gói 4 có `price:358500`, `shippingFee:0`, `grandTotal:358500`, COD và quà trong ghi chú. Khi mock mạng trả 500, trang báo lỗi mạng và giữ nút gửi đơn qua Zalo 0355532863. Không có đơn thật gửi vào Sheet.
 
 Lỗi lượt trước đã sửa: không có.
+## Lượt 5 — 2026-12-27 — KẾT LUẬN: ĐẠT
+
+Trang: `3-web/mau/trung-ga-sadu/` (chỉ kiểm bản local)   Commit đang kiểm: `fcecbcf`
+
+Đã chạy `npm run kiem-thu -- trung-ga-sadu`: 0 lỗi nặng, 0 vừa, 0 nhẹ trên 360, 390, 768, 1280px. Đã tự thử bản local ở 360px và 1280px; route chặn mọi request tới Google Apps Script/POST và trả JSON giả, không gửi đơn thật.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| — | — | — | Không phát hiện lỗi cần sửa trên bản local lượt này. | — | — | `anh/luot5-360.jpg` |
+
+Đã mở xem ảnh 360px bản local; không thấy tràn ngang, các khối chính và vùng đặt hàng nằm trong khung. Đã chơi trọn trò: gõ 3 lần để mở trứng, chạm lòng đỏ thấy phản hồi nảy, thử chảo và trở lại chén, bật/tắt âm thanh, kéo thanh so sánh, bắt đầu lại rồi chơi lại. Các điều khiển phản hồi trên cả 360px và 1280px.
+
+Đã đổi đủ gói: 1 hộp 119.500đ + ship 30.000đ = 149.500đ; 4 hộp 358.500đ freeship, tặng bột ớt 50g; 8 hộp 717.000đ freeship. Body JSON mock gói 4 có đúng SKU, giá, số lượng, quà trong ghi chú, ship 0, COD và tổng 358.500đ. Bấm gửi hai lần liên tiếp chỉ tạo 1 request mock và hiện xác nhận. HTTP 500 hiện thông báo chưa nhận được đơn và vẫn có CTA Zalo 0355532863. Không có lỗi JS.
+
+Lỗi lượt 4 trên bản máy (submit trùng, vùng chạm nhỏ, chữ phụ nhỏ) đã thử lại trên local: không tái hiện; tự động báo 0 lỗi. Lỗi chỉ còn trên bản đang chạy không được kiểm trong lượt này theo phạm vi giao việc.\n
