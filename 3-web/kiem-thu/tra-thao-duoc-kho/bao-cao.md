@@ -1,6 +1,25 @@
+## Lượt 4 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
+
+Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit đang kiểm tra: `b18af8a`
+
+Đã chạy tự động cho bản máy và live ở 360, 390, 768, 1280px. Bản máy: 0 lỗi tự động. Live: 2 lỗi nặng, 3 vừa, 3 nhẹ. Đã tự thử bằng Playwright ở 360px và 1280px; route chặn `script.google.com` và trả JSON giả, không gửi đơn vào Sheet. Đã mở xem ảnh chụp 360px của bản máy và live.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| T1 | NẶNG | live 360, 1280 | Header “Đặt trà” trỏ tới `#dat-tra`, vùng này bị ẩn; khu đặt hàng thực tế là `#ux-dat-hang`. Bản máy trỏ đúng. | Mở live → bấm “Đặt trà” trên header → không tới giỏ/form. | CTA tới khu đặt hàng đang hiển thị. | `anh/manual-live-360.jpg` |
+| T2 | NẶNG | live 360, 1280 | Tía tô ghi “Giá vui lòng hỏi shop”; bấm “Thêm vào đơn” không thêm hàng và không hiện Zalo hay thông báo. Trên bản máy có link Zalo. | Mở thẻ Tía tô → bấm “Thêm vào đơn”. | Hiện link Zalo 0355532863/ phản hồi rõ để khách hỏi giá. | `anh/manual-live-360.jpg` |
+| T3 | NẶNG | máy và live 360, 1280 | Tăng số lượng ở dòng hàng thứ hai trong giỏ gây lỗi JS `Cannot read properties of undefined (reading 'quantity')`; số lượng không tăng. | Thêm Cà gai leo 1kg và Xạ đen 1kg → bấm “+” ở dòng Xạ đen. | Mỗi nút +/- cập nhật đúng mặt hàng, không phát sinh lỗi JS. | `anh/manual-local-360.jpg` |
+| T4 | NẶNG | live 360, 1280 | Bấm gửi hai lần liên tiếp tạo 2 POST cùng payload (đã chặn, không vào Sheet). Bản máy cũng tạo 2 POST trong lượt này. | Thêm hai mặt hàng, điền form hợp lệ, bấm “ĐẶT MUA” liên tiếp; đếm request. | Khóa gửi khi đang xử lý và sau xác nhận; một lần đặt chỉ tạo một POST. | `anh/manual-live-360.jpg` |
+| T5 | VỪA | live 360, 390, 768 | Link header “Sáu loại trà”, “Cách pha”, “Đặt trà” cao 18px. | Mở live trên điện thoại và đo/thử chạm link header. | Vùng chạm cao tối thiểu 40px. | `anh/dt-360-man-dau.jpg` |
+| T6 | NHẸ | live 360, 390, 768 | Nhãn loại trà trong ảnh pha còn khoảng 9–10px, chữ phụ khoảng 11–12px. | Mở phần pha trà trên live ở 360px. | Tăng chữ phụ để người lớn tuổi đọc dễ hơn. | `anh/manual-live-360.jpg` |
+
+Đã kiểm tra ma trận giá đủ 6 loại × 500g/1kg, đúng brief; không còn cây xăng xê. Chơi luồng pha hết chọn trà → thêm trà → rót nước → hãm → tua nhanh → rót chén; phiếu pha xuất hiện. Tía tô bản máy dẫn Zalo `https://zalo.me/0355532863`, live im lặng. Giỏ hai loại được tạo đúng; payload mock có COD và tổng 600.000đ cho Cà gai leo 1kg + Xạ đen 1kg. Form trống báo lỗi dưới trường. Double submit tạo hai POST. Không thấy tràn ngang ở 360px; ảnh đã mở kiểm tra, không méo. Đã mock HTTP 500 cho bản máy và live trong lượt này; đều hiện lỗi nhận đơn, giữ link Zalo 0355532863.
+
+Lỗi lượt 3 trên live (T1 CTA ẩn, T2 Tía tô im lặng, T3 vùng chạm nhỏ) đều đã thử lại và vẫn còn. Lượt này phát hiện thêm lỗi +/- dòng hàng thứ hai và gửi trùng. Bản máy cũng chưa đạt vì lỗi +/- và gửi trùng.
+
 ## Lượt 3 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
 
-Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit đang kiểm tra: `5fa7015`
+Trang: `3-web/mau/tra-thao-duoc-kho/` và https://itthatnghiep.cv/mau/tra-thao-duoc-kho/   Commit đang kiểm tra: `b18af8a`
 
 Đã chạy `npm run kiem-thu -- tra-thao-duoc-kho` và `npm run kiem-thu -- https://itthatnghiep.cv/mau/tra-thao-duoc-kho/` ở 360, 390, 768, 1280px. Bản máy tự động 0 lỗi nặng/vừa/nhẹ; bản live báo 2 nặng, 3 vừa, 3 nhẹ. Đã tự thử cả hai bản ở 360px và 1280px. Route Playwright chặn mọi request `script.google.com` và trả dữ liệu giả; không gửi đơn vào Sheet.
 

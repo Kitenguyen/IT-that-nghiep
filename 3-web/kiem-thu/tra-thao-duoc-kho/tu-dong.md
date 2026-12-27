@@ -1,7 +1,7 @@
 # Kiểm thử tự động — tra-thao-duoc-kho
 
 Trang: file:///D:/tool/skill/phong-sang-tao/3-web/mau/tra-thao-duoc-kho/index.html
-Lúc: 17:41:57 27/12/2026
+Lúc: 18:16:46 27/12/2026
 Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt-390, pc-1280
 
 **Tổng: 0 nặng · 0 vừa · 0 nhẹ** → ĐẠT (phần tự động)

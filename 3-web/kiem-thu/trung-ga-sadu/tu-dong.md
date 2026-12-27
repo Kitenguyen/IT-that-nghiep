@@ -1,18 +1,14 @@
 # Kiểm thử tự động — trung-ga-sadu
 
 Trang: file:///D:/tool/skill/phong-sang-tao/3-web/mau/trung-ga-sadu/index.html
-Lúc: 17:41:42 27/12/2026
+Lúc: 18:18:51 27/12/2026
 Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt-390, pc-1280
 
-**Tổng: 2 nặng · 0 vừa · 3 nhẹ** → CHƯA ĐẠT
+**Tổng: 0 nặng · 0 vừa · 0 nhẹ** → ĐẠT (phần tự động)
 
 ## Lỗi
 
-1. **[NẶNG] Nút bấm không phản hồi** (dt-390) — "Gõ nhẹ lên trứng, 0 trên 3 lần" (button#eggButton)
-2. **[NẶNG] Nút bấm không phản hồi** (pc-1280) — "Gõ nhẹ lên trứng, 0 trên 3 lần" (button#eggButton)
-3. **[NHẸ] Chữ quá nhỏ (< 13px)** (dt-360) — "Lòng đỏ đỏ cam, bữa nhà thêm ngon mắt." (p) 12.32px; "Trả tiền khi nhận" (span) 12px; "Zalo" (a.ux-zalo) 12.32px
-4. **[NHẸ] Chữ quá nhỏ (< 13px)** (dt-390) — "Lòng đỏ đỏ cam, bữa nhà thêm ngon mắt." (p) 12.32px; "Trả tiền khi nhận" (span) 12px; "Zalo" (a.ux-zalo) 12.32px
-5. **[NHẸ] Chữ quá nhỏ (< 13px)** (tablet-768) — "Lòng đỏ đỏ cam, bữa nhà thêm ngon mắt." (p) 12.32px
+Không thấy lỗi tự động.
 
 ## Bấm thử ở dt-390
 
@@ -22,7 +18,7 @@ Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt
 - ✓ "Đập trứng thử" (a.btn.ghost)
 - ✓ "Thử chảo nóng" (button#panBtn)
 - ✓ "Âm thanh: tắt" (button#soundBtn)
-- ✗ "Gõ nhẹ lên trứng, 0 trên 3 lần" (button#eggButton) — KHÔNG PHẢN HỒI
+- ✓ "Gõ nhẹ lên trứng, 0 trên 3 lần" (button#eggButton)
 - ✓ "Bắt đầu lại" (button#resetEgg)
 - ✓ "Xem các gói trứng" (a.btn.alt)
 - ✓ "Tính thử" (button#calcBtn)
@@ -60,7 +56,7 @@ Cỡ màn: dt-360, dt-390, tablet-768, pc-1280 · bấm thử từng nút ở dt
 - ✓ "Đập trứng thử" (a.btn.ghost)
 - ✓ "Thử chảo nóng" (button#panBtn)
 - ✓ "Âm thanh: tắt" (button#soundBtn)
-- ✗ "Gõ nhẹ lên trứng, 0 trên 3 lần" (button#eggButton) — KHÔNG PHẢN HỒI
+- ✓ "Gõ nhẹ lên trứng, 0 trên 3 lần" (button#eggButton)
 - ✓ "Bắt đầu lại" (button#resetEgg)
 - ✓ "Xem các gói trứng" (a.btn.alt)
 - ✓ "Tính thử" (button#calcBtn)

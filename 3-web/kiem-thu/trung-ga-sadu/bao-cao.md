@@ -1,6 +1,22 @@
+## Lượt 4 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
+
+Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit đang kiểm tra: `b18af8a`
+
+Đã chạy tự động bản máy và live ở 360, 390, 768, 1280px. Bản máy: 0 lỗi tự động. Live: 2 cảnh báo nặng, 6 vừa, 3 nhẹ; cảnh báo nút trứng là báo nhầm vì trò cần ba lần gõ. Đã mở xem ảnh 360px bản máy và live. Playwright chặn `script.google.com` và trả JSON giả; không gửi đơn vào Sheet.
+
+| # | Mức | Màn | Lỗi | Cách tái hiện | Mong muốn | Ảnh |
+|---|---|---|---|---|---|---|
+| T1 | NẶNG | live 360, 1280 | Bấm gửi hai lần liên tiếp tạo hai POST giống nhau cho gói 4 hộp. Bản máy chỉ tạo một POST. | Điền form hợp lệ, chọn gói 4 hộp, bấm “Đặt hàng” liên tiếp; đếm request bị chặn. | Khóa submit trong lúc gửi/đã nhận; mỗi xác nhận chỉ gửi một POST. | `anh/manual-live-360.jpg` |
+| T2 | VỪA | live 360, 390, 768 | Link header cao 20px; logo cao 34px, khó chạm trên điện thoại. | Mở live ở 360px → thử link “Các gói trứng”, “Giao & bảo quản”, “Câu hỏi”, “Đặt hàng”. | Vùng chạm link và logo tối thiểu 40px. | `anh/dt-360-man-dau.jpg` |
+| T3 | NHẸ | live 360, 390, 768 | Một số chữ phụ/nhãn game khoảng 11–12px. | Xem hero, trò trứng và chú thích trên live 360px. | Tăng cỡ chữ phụ để đọc dễ trên điện thoại. | `anh/manual-live-360.jpg` |
+
+Đã chơi trò trứng: gõ đủ ba lần (mở trứng), thử chảo nóng, bật/tắt âm thanh, đặt lại. Cảnh báo tự động nút “Gõ nhẹ lên trứng” không phản hồi là báo nhầm; một lần gõ chỉ làm tăng đếm, đủ ba lần thì `data-state=open`. Đã đổi qua cả ba gói: 1 hộp 119.500đ + ship 30.000đ = 149.500đ; 4 hộp 358.500đ freeship + bột ớt 50g; 8 hộp 717.000đ freeship. Form trống báo đủ ba lỗi dễ hiểu. Payload gói 4 hộp đúng giá, phí ship 0, tổng 358.500đ, COD và quà. Live gửi hai POST cho hai lần bấm; local gửi một. Không thấy tràn ngang ở 360px. Đã mock HTTP 500 cho bản máy và live trong lượt này; đều hiện lỗi nhận đơn, giữ link Zalo 0355532863.
+
+Lỗi lượt 3 về gửi trùng và vùng chạm nhỏ: gửi trùng vẫn còn trên live; vùng chạm vẫn dưới 40px. Bản máy đã chặn gửi trùng.
+
 ## Lượt 3 — 2026-12-27 — KẾT LUẬN: CHƯA ĐẠT
 
-Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit đang kiểm tra: `5fa7015`
+Trang: `3-web/mau/trung-ga-sadu/` và https://itthatnghiep.cv/mau/trung-ga-sadu/   Commit đang kiểm tra: `b18af8a`
 
 Đã chạy `npm run kiem-thu -- trung-ga-sadu` và `npm run kiem-thu -- https://itthatnghiep.cv/mau/trung-ga-sadu/` ở 360, 390, 768, 1280px. Cảnh báo tự động “Gõ nhẹ lên trứng” là báo nhầm: đã gõ 3 lần và thấy trạng thái mở. Cảnh báo chữ ảnh “12 quả mỗi hộp” bị cắt cũng là báo nhầm sau khi mở ảnh và xác nhận chữ còn nguyên. Đã tự thử bản máy/live ở 360px và 1280px; tất cả request `script.google.com` bị route chặn và trả JSON giả, không có đơn thật.
 

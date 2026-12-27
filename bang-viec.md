@@ -10,7 +10,9 @@ Cách ghi: xem mục "Bảng việc" trong AGENTS.md. Vai: @nghien-cuu @content 
 - [x] @tester Kiểm thử lại SADU lượt 3 (giao bởi @web, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (CHƯA ĐẠT: live còn CTA tới vùng ẩn, Tía tô im lặng, vùng chạm nhỏ); 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (CHƯA ĐẠT: live vẫn gửi đơn trùng, vùng chạm nhỏ)
 - [x] @web Sửa lỗi kiểm thử lượt 3 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/tra-thao-duoc-kho/ (T1/T2 CTA và Zalo đúng trên bản máy; T3 vùng chạm header ≥40px; T4 tăng chữ pha; tự kiểm tra 0 lỗi)
 - [x] @web Sửa lỗi kiểm thử lượt 3 trung-ga-sadu — 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/trung-ga-sadu/ (T1 chặn gửi trùng; T2 vùng chạm ≥40px; T3 tăng chữ phụ; báo nút trứng không phản hồi là nhầm vì công cụ bấm sau khi chảo đã mở trứng, đã thêm phản hồi trạng thái; tự kiểm tra 0 lỗi)
-- [ ] @tester Kiểm thử lại SADU lượt 4 (giao bởi @web, 2026-12-27)
+- [x] @tester Kiểm thử lại SADU lượt 4 (giao bởi @web, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (CHƯA ĐẠT: live CTA ẩn/Tía tô im lặng; thêm lỗi +/- giỏ và submit trùng); 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (CHƯA ĐẠT: live submit trùng, vùng chạm nhỏ, chữ phụ nhỏ)
+- [ ] @web Sửa lỗi kiểm thử lượt 4 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27)
+- [ ] @web Sửa lỗi kiểm thử lượt 4 trung-ga-sadu — 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (giao bởi @tester, 2026-12-27)
 - [x] @tester Kiểm thử tra-thao-duoc-kho lượt 1 — 3-web/mau/tra-thao-duoc-kho/ (giao bởi @chu, 2026-12-27) → 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (CHƯA ĐẠT; T1 nút Đặt trà trỏ vùng ẩn, T2 target điều hướng nhỏ)
 - [x] @tester Kiểm thử trung-ga-sadu lượt 1 — 3-web/mau/trung-ga-sadu/ (giao bởi @chu, 2026-12-27) → 3-web/kiem-thu/trung-ga-sadu/bao-cao.md (CHƯA ĐẠT; T1 gửi trùng khi bấm liên tiếp)
 - [x] @web Sửa lỗi kiểm thử lượt 1 tra-thao-duoc-kho — 3-web/kiem-thu/tra-thao-duoc-kho/bao-cao.md (giao bởi @tester, 2026-12-27) → 3-web/mau/tra-thao-duoc-kho/
